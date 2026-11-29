@@ -379,6 +379,9 @@ func _anatomy_material(key: String, system_id: String) -> StandardMaterial3D:
 			else:
 				color = Color("#b83c43")
 			material.roughness = 0.48
+		"sensory":
+			color = Color("#9d8aab")
+			material.roughness = 0.6
 		"organs":
 			color = _organ_color(lower_key)
 			material.roughness = 0.66
