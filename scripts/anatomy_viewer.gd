@@ -30,16 +30,10 @@ var catalog_keys: Dictionary = {}
 var source_system_by_key: Dictionary = {}
 var external_node_to_key: Dictionary = {}
 var external_atlas_id := ""
-var external_download_atlas_id := ""
-var external_pack_request: HTTPRequest
 
 func _ready() -> void:
 	_load_catalog_key_index()
 	_build_world()
-	external_pack_request = HTTPRequest.new()
-	external_pack_request.timeout = 600.0
-	external_pack_request.request_completed.connect(_on_external_pack_download_completed)
-	add_child(external_pack_request)
 	highlight_material = StandardMaterial3D.new()
 	highlight_material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	highlight_material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
@@ -80,9 +74,6 @@ func _build_world() -> void:
 	camera.look_at(Vector3.ZERO, Vector3.UP)
 
 func load_body(mode: String) -> bool:
-	if external_pack_request != null and external_pack_request.get_http_client_status() != HTTPClient.STATUS_DISCONNECTED:
-		external_pack_request.cancel_request()
-	external_download_atlas_id = ""
 	_clear_model()
 	external_atlas_id = ""
 	external_node_to_key.clear()
@@ -147,10 +138,19 @@ func load_external_atlas(atlas_id: String) -> bool:
 		if not mesh_file.is_empty():
 			model_files[mesh_file] = true
 	var runtime_directory := "user://external_atlases/" + atlas_id + "/"
+	var missing_runtime_files := false
 	for filename in model_files:
 		var runtime_path := runtime_directory + str(filename).replace(".glb", ".godot.glb")
 		if not FileAccess.file_exists(runtime_path):
-			_begin_external_pack_download(atlas_id)
+			missing_runtime_files = true
+			break
+	if missing_runtime_files and not _extract_bundled_external_pack(atlas_id):
+		model_status_changed.emit("El paquete offline de este atlas no está incluido o no se pudo extraer. Reinstala una compilación completa del atlas.", false)
+		return false
+	for filename in model_files:
+		var required_path := runtime_directory + str(filename).replace(".glb", ".godot.glb")
+		if not FileAccess.file_exists(required_path):
+			model_status_changed.emit("Falta una malla del paquete offline: " + str(filename), false)
 			return false
 	current_model = Node3D.new()
 	current_model.name = "ExternalAtlas_" + atlas_id
@@ -177,51 +177,43 @@ func load_external_atlas(atlas_id: String) -> bool:
 	model_status_changed.emit("Atlas " + ("Z-Anatomy" if atlas_id == "z_anatomy_male" else "HuBMAP") + " cargado sin conexión: " + str(meshes_by_key.size()) + " estructuras indexadas en " + str(loaded_count) + " modelos.", true)
 	return true
 
-func _begin_external_pack_download(atlas_id: String) -> void:
-	if external_download_atlas_id == atlas_id and external_pack_request.get_http_client_status() != HTTPClient.STATUS_DISCONNECTED:
-		return
-	if external_pack_request.get_http_client_status() != HTTPClient.STATUS_DISCONNECTED:
-		external_pack_request.cancel_request()
-	external_download_atlas_id = atlas_id
-	var pack_directory := "user://external_atlas_packs/"
-	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(pack_directory))
-	var zip_path := pack_directory + atlas_id + ".zip"
-	external_pack_request.download_file = zip_path
-	var pack_name := "z_anatomy_male" if atlas_id == "z_anatomy_male" else "hubmap_hra_female"
-	var url := "https://raw.githubusercontent.com/Roxell44444/Atlas-de-Anatomia/atlas-model-assets/packs/" + pack_name + ".zip"
-	model_status_changed.emit("Descargando atlas " + ("Z-Anatomy" if atlas_id == "z_anatomy_male" else "HuBMAP") + ". Se guardará para usarlo sin internet.", false)
-	var error := external_pack_request.request(url)
-	if error != OK:
-		external_download_atlas_id = ""
-		model_status_changed.emit("No se pudo iniciar la descarga del atlas. Comprueba tu conexión.", false)
-
-func _on_external_pack_download_completed(result: int, response_code: int, _headers: PackedStringArray, _body: PackedByteArray) -> void:
-	var atlas_id := external_download_atlas_id
-	external_download_atlas_id = ""
-	if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300:
-		model_status_changed.emit("Falló la descarga del atlas. Puedes volver a seleccionarlo para reintentar.", false)
-		return
-	var zip_path := "user://external_atlas_packs/" + atlas_id + ".zip"
+func _extract_bundled_external_pack(atlas_id: String) -> bool:
+	# Complete atlases are bundled inside the APK. Extraction is local and never
+	# contacts a server, so the first use works in airplane mode.
+	var bundled_zip_path := "res://assets/offline_packs/" + atlas_id + ".zip"
+	if not FileAccess.file_exists(bundled_zip_path):
+		push_error("No se encontró el atlas integrado: " + bundled_zip_path)
+		return false
 	var reader := ZIPReader.new()
-	if reader.open(zip_path) != OK:
-		model_status_changed.emit("El paquete descargado no se pudo abrir.", false)
-		return
+	if reader.open(bundled_zip_path) != OK:
+		push_error("El paquete offline no es un ZIP válido: " + bundled_zip_path)
+		return false
 	var destination := "user://external_atlases/" + atlas_id + "/"
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(destination))
+	var extracted_models := 0
 	for file_name in reader.get_files():
-		if not (str(file_name).ends_with(".godot.glb") or str(file_name) in ["NOTICE", "LICENSE"]):
+		var archive_name := str(file_name)
+		if not (archive_name.ends_with(".godot.glb") or archive_name.get_file() in ["NOTICE", "LICENSE"]):
 			continue
 		var data := reader.read_file(file_name)
-		var output := FileAccess.open(destination + str(file_name).get_file(), FileAccess.WRITE)
+		if data.is_empty():
+			reader.close()
+			push_error("Archivo vacío dentro del paquete offline: " + archive_name)
+			return false
+		var output := FileAccess.open(destination + archive_name.get_file(), FileAccess.WRITE)
 		if output == null:
 			reader.close()
-			model_status_changed.emit("No se pudo guardar un archivo del atlas descargado.", false)
-			return
+			push_error("No se pudo extraer un archivo offline: " + archive_name)
+			return false
 		output.store_buffer(data)
 		output.close()
+		if archive_name.ends_with(".godot.glb"):
+			extracted_models += 1
 	reader.close()
-	if external_atlas_id == atlas_id:
-		load_external_atlas(atlas_id)
+	if extracted_models == 0:
+		push_error("El paquete offline no contiene modelos GLB preparados: " + bundled_zip_path)
+		return false
+	return true
 
 func _fit_external_model_to_camera() -> void:
 	if current_model == null or camera == null:
