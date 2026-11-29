@@ -367,7 +367,7 @@ func _build_interface() -> void:
 	depth_previous.pressed.connect(func(): _apply_depth_step(depth_step_index - 1))
 	depth_controls.add_child(depth_previous)
 	depth_status_label = Label.new()
-	depth_status_label.text = "Capa 1 de 16 · Piel"
+	depth_status_label.text = "Capa 1 de 15 · Piel"
 	depth_status_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	depth_status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	depth_status_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
@@ -490,6 +490,8 @@ func _external_system_label(system_id: String) -> String:
 		"muscular": "Músculos",
 		"nervous": "Sistema nervioso",
 		"renal": "Sistema urinario",
+		"urinary": "Sistema urinario",
+		"organs": "Órganos internos",
 		"reproductive": "Sistema reproductor",
 		"respiratory": "Sistema respiratorio",
 		"sensory": "Órganos de los sentidos",
