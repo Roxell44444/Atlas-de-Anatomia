@@ -47,8 +47,10 @@ def main() -> None:
                 raise SystemExit(f"FALLO: catálogo {atlas_id} demasiado pequeño ({len(structures)} estructuras)")
             if metadata["models"] is not None and len(expected_files) != metadata["models"]:
                 raise SystemExit(f"FALLO: {atlas_id} referencia {len(expected_files)} modelos; se esperaban {metadata['models']}")
-            if metadata["models"] is None and len(expected_files) < 15:
-                raise SystemExit(f"FALLO: {atlas_id} contiene muy pocos modelos ({len(expected_files)})")
+            if metadata["models"] is None:
+                unified = "VH_F_United.godot.glb" if atlas_id.endswith("_female") else "VH_M_United.godot.glb"
+                if unified not in expected_files:
+                    raise SystemExit(f"FALLO: falta el modelo HRA unificado {unified} en {atlas_id}")
 
             candidates = [
                 name for name in names
