@@ -36,6 +36,9 @@ jobs:
       - name: Install model conversion dependencies
         run: npm install --ignore-scripts
 
+      - name: Build expanded HRA v1.2 male and female reference atlases
+        run: python tools/download_hra_v12_atlases.py
+
       - name: Validate offline catalog, detailed fiches and Spanish TA2 nomenclature
         run: python tools/validate_catalog.py
 
@@ -48,7 +51,10 @@ jobs:
       - name: Download and verify separate Z-Anatomy and HRA atlas assets
         run: python tools/download_third_party_atlases.py
 
-      - name: Publish optional offline atlas packs to the asset branch
+      - name: Download and verify licensed male and female GLB models
+        run: python tools/download_anatomy_models.py
+
+      - name: Publish all offline anatomy atlas packs to the asset branch
         if: github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -68,6 +74,7 @@ jobs:
           
           - z_anatomy_male.zip: Z-Anatomy / BodyParts3D, CC BY-SA 4.0.
           - hubmap_hra_female.zip: HuBMAP / Human Reference Atlas, CC BY 4.0.
+          - hra_v12_male.zip and hra_v12_female.zip: HuBMAP CCF HRA v1.2 reference object library, CC BY 4.0; Allen Institute brain assets are excluded.
           
           Cada paquete incluye los avisos de licencia y atribución originales.
           EOF
@@ -76,9 +83,6 @@ jobs:
           git -C "$publish_dir" add -f packs README.md
           git -C "$publish_dir" commit -m "Publish optional offline anatomy model packs [skip ci]"
           git -C "$publish_dir" push origin HEAD:refs/heads/atlas-model-assets --force
-
-      - name: Download and verify licensed male and female GLB models
-        run: python tools/download_anatomy_models.py
 
       - name: Set up Java 17
         uses: actions/setup-java@v4
@@ -130,6 +134,8 @@ jobs:
           mkdir -p assets/offline_packs
           cp build/model-packs/z_anatomy_male.zip assets/offline_packs/
           cp build/model-packs/hubmap_hra_female.zip assets/offline_packs/
+          cp build/model-packs/hra_v12_male.zip assets/offline_packs/
+          cp build/model-packs/hra_v12_female.zip assets/offline_packs/
           # Keep only the compressed, license-preserving packages in the APK.
           # The GLBs remain separate inside each ZIP and are extracted to user://
           # on first use, avoiding duplicate copies in the install package.
