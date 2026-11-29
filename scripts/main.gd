@@ -42,9 +42,14 @@ var tutor_output: RichTextLabel
 var tutor_http: HTTPRequest
 var layer_controls: Dictionary = {}
 var progress := ConfigFile.new()
+var ta2_es_by_english: Dictionary = {}
+var ta2_es_by_latin: Dictionary = {}
+var ontology_enrichment: Dictionary = {}
 
 func _ready() -> void:
 	catalog = AnatomyCatalogScript.new()
+	_load_ta2_spanish_dictionary()
+	_load_ontology_enrichment()
 	_build_interface()
 	_load_progress()
 	if not catalog.load_all():
@@ -513,20 +518,27 @@ func _load_selected_atlas(atlas_id: String) -> void:
 			continue
 		var names: Dictionary = {
 			"es": str(source_entry.get("names", {}).get("es", "")),
-			"en": str(source_entry.get("names", {}).get("en", "")),
-			"la": str(source_entry.get("names", {}).get("la", ""))
+			"en": str(source_entry.get("names", {}).get("en", source_entry.get("name_en", ""))),
+			"la": str(source_entry.get("names", {}).get("la", source_entry.get("ta2_latin", "")))
 		}
+		var translation_status := "source_spanish"
 		if names["es"].is_empty():
-			names["es"] = names["en"]
+			names["es"] = _translate_ta2_name(str(names["en"]), str(names["la"]))
+			translation_status = "ta2_cc_by_sa_4_0" if not names["es"].is_empty() else "latin_or_english_fallback"
+		var display_name := str(names["es"])
+		if display_name.is_empty():
+			display_name = str(names["la"]) if not str(names["la"]).is_empty() else str(names["en"])
 		external_entries.append({
-			"key": str(source_entry.get("key", "")),
+			"key": str(source_entry.get("key", source_entry.get("organ_id", ""))),
 			"names": names,
-			"label": names["en"],
-			"system": str(source_entry.get("system_id", "")),
-			"atlas_system_id": str(source_entry.get("system_id", "")),
+			"label": display_name,
+			"translation_status": translation_status,
+			"system": str(source_entry.get("system_id", source_entry.get("system", ""))),
+			"atlas_system_id": str(source_entry.get("system_id", source_entry.get("system", ""))),
 			"sex": mode,
 			"external_mesh_file": str(source_entry.get("mesh_file", "")),
-			"external_node_name": str(source_entry.get("node_name", "")),
+			"external_node_name": str(source_entry.get("node_name", source_entry.get("node", ""))),
+			"hierarchy_path": source_entry.get("path", []),
 			"external_atlas_id": atlas_id
 		})
 	_populate_system_filter()
@@ -761,6 +773,8 @@ func _update_detail(entry: Dictionary) -> void:
 			output += "\n\n[color=#91a7c3]Punto de referencia: no es una malla independiente en esta fuente.[/color]"
 		else:
 			output += "\n\n[color=#e6bd76]La malla no se ha localizado en el modelo actual.[/color]"
+	var ontology_record := _get_ontology_record(key)
+	output += _ontology_detail_text(ontology_record)
 	details.clear()
 	details.append_text(output)
 
@@ -773,12 +787,110 @@ func _update_external_detail(entry: Dictionary) -> void:
 	output += "[b]Atlas:[/b] " + ("Z-Anatomy / BodyParts3D" if active_atlas_id == "z_anatomy_male" else "HuBMAP / Human Reference Atlas") + "\n"
 	output += "[b]Clave:[/b] " + _escape_bbcode(str(entry.get("key", ""))) + "\n"
 	output += "[b]Nombre original (EN):[/b] " + _escape_bbcode(str(names.get("en", ""))) + "\n"
-	output += "[b]Nodo 3D:[/b] " + _escape_bbcode(str(entry.get("external_node_name", ""))) + "\n\n"
-	output += "[color=#79d6ad]Estructura indexada en el atlas de origen. La geometría conserva los materiales originales de la fuente.[/color]\n\n"
-	output += "[b]Licencia:[/b] " + _escape_bbcode(str(external_catalog.get("license", ""))) + "\n"
-	output += "[b]Atribución:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
+	output += "[b]Nodo 3D:[/b] " + _escape_bbcode(str(entry.get("external_node_name", ""))) + "\n"
+	var translation_status := str(entry.get("translation_status", "source_spanish"))
+	if translation_status == "latin_or_english_fallback":
+		output += "[color=#e6bd76]Nombre español pendiente de equivalencia verificada; se muestra el término de origen.[/color]\n"
+	else:
+		output += "[color=#79d6ad]Nomenclatura española vinculada a Terminologia Anatomica 2.[/color]\n"
+	var hierarchy: Array = entry.get("hierarchy_path", [])
+	if not hierarchy.is_empty():
+		output += "[b]Jerarquía anatómica:[/b] " + _escape_bbcode(" › ".join(PackedStringArray(hierarchy))) + "\n"
+	output += "\n[b]Licencia del modelo:[/b] " + _escape_bbcode(str(external_catalog.get("license", ""))) + "\n"
+	output += "[b]Atribución del modelo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
+	var local_detail := catalog.get_detail(str(entry.get("key", "")))
+	if not local_detail.is_empty():
+		output += "\n\n[b]Ficha anatómica ampliada[/b]\n"
+		output += _escape_bbcode(str(local_detail.get("description", "")))
+		for section in local_detail.get("sections", []):
+			output += "\n\n[b]" + _escape_bbcode(str(section.get("title", ""))) + "[/b]\n"
+			for line in section.get("items", []):
+				output += "• " + _escape_bbcode(str(line)) + "\n"
+	else:
+		output += "\n\n[color=#e6bd76]La ficha anatómica profunda de esta estructura todavía necesita documentación específica y revisión. La jerarquía y nomenclatura sí están disponibles offline.[/color]"
+	var ontology_record := _get_ontology_record(str(entry.get("key", "")))
+	output += _ontology_detail_text(ontology_record)
 	details.clear()
 	details.append_text(output)
+
+func _load_ta2_spanish_dictionary() -> void:
+	ta2_es_by_english.clear()
+	ta2_es_by_latin.clear()
+	var path := "res://data/ta2_spanish_terms.json"
+	if not FileAccess.file_exists(path):
+		push_warning("No está disponible el diccionario español TA2 offline.")
+		return
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	if not parsed is Dictionary:
+		push_warning("El diccionario TA2 tiene un formato no válido.")
+		return
+	for row in parsed.get("rows", []):
+		if not row is Dictionary:
+			continue
+		var spanish := str(row.get("es", "")).strip_edges()
+		if spanish.is_empty():
+			continue
+		var english_key := _normalize_term_key(str(row.get("en", "")))
+		var latin_key := _normalize_term_key(str(row.get("la", "")))
+		if not english_key.is_empty():
+			ta2_es_by_english[english_key] = spanish
+		if not latin_key.is_empty() and not ta2_es_by_latin.has(latin_key):
+			ta2_es_by_latin[latin_key] = spanish
+
+func _normalize_term_key(value: String) -> String:
+	var normalized := value.to_lower().strip_edges()
+	for character in [".", ",", ";", ":", "-", "_", "(", ")", "[", "]", "'", "/", "\\"]:
+		normalized = normalized.replace(character, " ")
+	while normalized.contains("  "):
+		normalized = normalized.replace("  ", " ")
+	return normalized.strip_edges()
+
+func _translate_ta2_name(english: String, latin: String) -> String:
+	var result := str(ta2_es_by_english.get(_normalize_term_key(english), ""))
+	if result.is_empty():
+		result = str(ta2_es_by_latin.get(_normalize_term_key(latin), ""))
+	if result.is_empty():
+		return ""
+	var lower_english := english.to_lower()
+	if lower_english.contains("(left)") or lower_english.ends_with(" left"):
+		result += " (lado izquierdo)"
+	elif lower_english.contains("(right)") or lower_english.ends_with(" right"):
+		result += " (lado derecho)"
+	return result
+
+func _load_ontology_enrichment() -> void:
+	ontology_enrichment.clear()
+	var path := "res://data/anatomy_ontology_enrichment.json"
+	if not FileAccess.file_exists(path):
+		return
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	if parsed is Dictionary:
+		ontology_enrichment = parsed.get("atlas_records", {})
+
+func _get_ontology_record(key: String) -> Dictionary:
+	var atlas_key := active_atlas_id
+	if active_atlas_id == "base":
+		atlas_key = "base_male" if mode == "male" else "base_female"
+	var atlas_records: Dictionary = ontology_enrichment.get(atlas_key, {})
+	var record: Variant = atlas_records.get(key, {})
+	return record if record is Dictionary else {}
+
+func _ontology_detail_text(record: Dictionary) -> String:
+	if record.is_empty():
+		return ""
+	var output := "\n\n[b]Referencia anatómica UBERON[/b]\n"
+	output += "[b]ID:[/b] " + _escape_bbcode(str(record.get("uberon_id", ""))) + "\n"
+	var definition := str(record.get("definition_en", ""))
+	if not definition.is_empty():
+		output += "[b]Definición original (EN):[/b] " + _escape_bbcode(definition) + "\n"
+	var parents: Array = record.get("parents", [])
+	if not parents.is_empty():
+		output += "[b]Relaciones jerárquicas verificadas:[/b]\n"
+		for parent in parents.slice(0, 6):
+			output += "• " + _escape_bbcode(str(parent.get("relation", "is_a"))) + ": "
+			output += _escape_bbcode(str(parent.get("name", parent.get("id", "")))) + "\n"
+	output += "[color=#91a7c3]Fuente: Uberon multi-species anatomy ontology · CC BY 3.0. La definición se conserva en su idioma original; no se presenta como traducción española revisada.[/color]"
+	return output
 
 func _set_detail_text(text_value: String) -> void:
 	if details == null:
