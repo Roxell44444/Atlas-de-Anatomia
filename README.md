@@ -71,10 +71,35 @@ Los paquetes se extraen localmente a `user://external_atlases/`; la primera sele
 VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human etiquetado y requieren extracción de superficies y validación espacial antes de incorporarse al visor.
 
 
+## Ampliación anatómica A/B en curso
+
+### Modelos y selección 3D
+
+- Se mantiene el modelo corporal base masculino y femenino de Open Anatomy 3D.
+- Z-Anatomy permanece como atlas masculino independiente, CC BY-SA 4.0.
+- HuBMAP/HRA v1.5 femenino anterior permanece como conjunto independiente de órganos de referencia, CC BY 4.0; no representa un cuerpo femenino completo.
+- Se incorpora una segunda opción de referencia HRA CCF v1.2 masculina y otra femenina, basadas en la biblioteca oficial 3D Reference Object Library y su tabla ASCT+B 3D Models Mapping v1.2 (DOI 10.48539/HBM858.DNFV.736), ambas CC BY 4.0.
+- El registro de HRA v1.2 identifica 78 modelos originales (41 femeninos y 37 masculinos). La tabla de mapeo tiene 2.058 filas de origen; la cantidad final de estructuras seleccionables se calcula después de comprobar cada nodo y su malla, y no debe equipararse automáticamente al número de filas.
+- Se excluyen los modelos cerebrales de Allen Institute porque sus metadatos de objeto indican condiciones distintas a CC BY 4.0.
+- Los atlas se mantienen en espacios de coordenadas separados. No se superponen ni se combinan geometrías de fuentes distintas sin una validación independiente de ejes, unidades, orientación, escala y registro anatómico.
+- El visor aplica una paleta anatómica cuando una malla carece de material o trae un material prácticamente blanco. Conserva materiales originales útiles y texturas; la paleta no se anuncia como textura fotográfica ni como sustituto de una revisión anatómica.
+
+### Nomenclatura y fichas
+
+- `data/ta2_spanish_terms.json` contiene 7.298 términos de Terminologia Anatomica 2 con identificador, inglés, latín y español. La nomenclatura TA2 se distribuye bajo CC BY-SA 4.0 y conserva su atribución separada.
+- Los catálogos externos usan TA2 solo cuando hay una equivalencia exacta; si no existe, muestran el término latino o inglés de origen y marcan la traducción española como pendiente.
+- La construcción UBERON genera un índice offline de definiciones originales en inglés, identificadores y relaciones jerárquicas, con licencia CC BY 3.0. Estas relaciones ontológicas no se presentan como inserciones, irrigación o inervación.
+- La ficha externa muestra la fuente, nombre del nodo, identificador ontológico y datos del mapeo oficial cuando están disponibles.
+- El catálogo local mantiene 263 entradas y 25 fichas profundas revisadas. Las 116 entradas informativas sin malla y las estructuras de los atlas que todavía no tengan contenido profundo siguen marcadas como pendientes; la nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
+
+### Distribución sin conexión
+
+La instalación Android incluye cuatro paquetes offline separados: Z-Anatomy masculino, HRA/HuBMAP femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. Cada paquete conserva su licencia, avisos, y, cuando corresponda, la tabla de mapeo ASCT+B. La primera extracción y la carga posterior se realizan desde el almacenamiento privado, sin descargar modelos desde internet.
+
 ## Estado y límites actuales
 
 - El proyecto Godot y su interfaz inicial ya están en el repositorio.
-- Los modelos base masculino y femenino y los paquetes externos completos Z-Anatomy y HuBMAP se incluyen en la APK. La aplicación extrae cada paquete de forma local al seleccionarlo por primera vez.
+- Los modelos base masculino y femenino y los paquetes externos Z-Anatomy, HuBMAP y HRA CCF v1.2 para ambos sexos se incluyen en la APK. La aplicación extrae cada paquete de forma local al seleccionarlo por primera vez.
 - La prueba de CI confirmó 128 estructuras seleccionables del modelo base masculino y 133 del femenino, además de la correspondencia de los 3.478 nodos Z-Anatomy y los 264 nodos HuBMAP con geometría 3D.
 - La prueba offline comprueba que los ZIP integrados existan en `res://`, que contengan todos los GLB requeridos y sus licencias, y que Godot pueda reconstruir las escenas sin solicitar archivos por internet.
 - APK Android de depuración generada y validada por CI el 26 de noviembre de 2026: ejecución [45896481734](https://github.com/Roxell44444/Atlas-de-Anatomia/actions/runs/45896481734), artefacto `atlas-anatomia-android-debug`, APK de aproximadamente 90 MB. El artefacto temporal se conserva durante 14 días.
