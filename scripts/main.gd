@@ -527,9 +527,9 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		if names["es"].is_empty():
 			names["es"] = _translate_ta2_name(str(names["en"]), str(names["la"]))
 			translation_status = "ta2_cc_by_sa_4_0" if not names["es"].is_empty() else "latin_or_english_fallback"
+		if names["es"].is_empty():
+			names["es"] = str(names["la"]) if not str(names["la"]).is_empty() else str(names["en"])
 		var display_name := str(names["es"])
-		if display_name.is_empty():
-			display_name = str(names["la"]) if not str(names["la"]).is_empty() else str(names["en"])
 		external_entries.append({
 			"key": str(source_entry.get("key", source_entry.get("organ_id", ""))),
 			"names": names,
