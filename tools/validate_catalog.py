@@ -18,6 +18,47 @@ def main() -> None:
     localized = read_json("data/anatomy_catalog_es.json")
     details = read_json("data/anatomy_entries.json")
     manifest = read_json("data/open_anatomy_3d_manifest.json")
+    ta2 = read_json("data/ta2_spanish_terms.json")
+
+    assert ta2.get("dataset") == "Terminologia Anatomica 2 (TA2)"
+    assert ta2.get("license") == "CC BY-SA 4.0"
+    assert ta2.get("source_url", "").startswith("https://")
+    ta2_rows = ta2.get("rows", [])
+    assert len(ta2_rows) >= 7000, f"TA2 español incompleto: {len(ta2_rows)} términos"
+    ta2_en = {str(row.get("en", "")).strip().lower(): str(row.get("es", "")).strip()
+              for row in ta2_rows if str(row.get("en", "")).strip() and str(row.get("es", "")).strip()}
+    ta2_la = {str(row.get("la", "")).strip().lower(): str(row.get("es", "")).strip()
+              for row in ta2_rows if str(row.get("la", "")).strip() and str(row.get("es", "")).strip()}
+
+    def normalized_term(value: str) -> str:
+        import re
+        import unicodedata
+        value = unicodedata.normalize("NFKD", value or "")
+        value = "".join(ch for ch in value if not unicodedata.combining(ch))
+        return " ".join(re.sub(r"[^a-z0-9]+", " ", value.lower()).split())
+
+    ta2_en_norm = {normalized_term(k): v for k, v in ta2_en.items()}
+    ta2_la_norm = {normalized_term(k): v for k, v in ta2_la.items()}
+    for atlas_id, catalog_path, expected in (
+        ("z_anatomy_male", "data/external_atlas_catalog_male_zanatomy.json", 3478),
+        ("hubmap_hra_female", "data/external_atlas_catalog_female_hra.json", 264),
+    ):
+        atlas = read_json(catalog_path)
+        structures = atlas.get("structures", [])
+        assert len(structures) == expected, f"Recuento distinto en {atlas_id}: {len(structures)}"
+        matched = 0
+        for item in structures:
+            names = item.get("names", {})
+            english = str(names.get("en", item.get("name_en", "")))
+            latin = str(names.get("la", item.get("ta2_latin", "")))
+            if ta2_en_norm.get(normalized_term(english)) or ta2_la_norm.get(normalized_term(latin)):
+                matched += 1
+        coverage = matched / max(1, len(structures))
+        print(f"TA2 español {atlas_id}: {matched}/{len(structures)} ({coverage:.1%})")
+        if atlas_id == "hubmap_hra_female":
+            assert matched == 264, "El atlas HuBMAP femenino debe tener equivalente español TA2 en sus 264 entradas."
+        else:
+            assert coverage >= 0.80, "La cobertura de nomenclatura española TA2 de Z-Anatomy es inesperadamente baja."
 
     external_sources = read_json("data/third_party_anatomy_sources.json")
     source_by_id = {item["id"]: item for item in external_sources["sources"]}
