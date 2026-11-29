@@ -849,6 +849,8 @@ func _update_external_detail(entry: Dictionary) -> void:
 	if not str(external_catalog.get("terminology_license", "")).is_empty():
 		output += "[b]Licencia de la nomenclatura española:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_license", ""))) + "\n"
 	output += "[b]Atribución de modelos y mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
+	if translation_status == "ta2_cc_by_sa_4_0":
+		output += "\\n[b]Atribución de la nomenclatura TA2:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_attribution", "Z-Anatomy Terminologia Anatomica 2 (TA2.csv), CC BY-SA 4.0.")))
 	var local_detail := catalog.get_detail(str(entry.get("key", "")))
 	if not local_detail.is_empty():
 		output += "\n\n[b]Ficha anatómica ampliada[/b]\n"
