@@ -263,11 +263,11 @@ func _fit_external_model_to_camera() -> void:
 
 func _external_layer_id(source_id: String) -> String:
 	match source_id:
-		"skeletal", "skeletal_system":
+		"skeletal", "skeletal_system", "articular", "joints":
 			return "skeleton"
 		"muscular", "muscular_system":
 			return "muscles"
-			"cardiovascular", "circulatory", "hematologic", "blood":
+		"cardiovascular", "circulatory", "hematologic", "blood":
 			return "vessels"
 		"nervous", "nervous_system":
 			return "nerves"
@@ -277,8 +277,6 @@ func _external_layer_id(source_id: String) -> String:
 			return "skin"
 		"lymphatic", "lymphatic_immune", "immune":
 			return "lymphatic"
-		"articular", "joints":
-			return "skeleton"
 		_:
 			return "organs"
 
