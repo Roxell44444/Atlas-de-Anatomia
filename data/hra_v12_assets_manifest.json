@@ -1,0 +1,736 @@
+{
+  "schema_version": 1,
+  "atlas_id": "hra_v12_reference_organs",
+  "version": "1.2",
+  "license": "CC BY 4.0",
+  "source_repository": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library",
+  "mapping_source": {
+    "title": "ASCT+B 3D Models Mapping v1.2",
+    "repository": "https://github.com/hubmapconsortium/ccf-releases",
+    "path": "v1.2/models/ASCT-B_3D_Models_Mapping.csv",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/main/v1.2/models/ASCT-B_3D_Models_Mapping.csv",
+    "size_bytes": 272624,
+    "git_blob_sha1": "52ba2b45ea4f3d6d995424b5339ca098c37eec25",
+    "doi": "https://doi.org/10.48539/HBM858.DNFV.736",
+    "license": "CC BY 4.0",
+    "creators": "Ellen M. Quardokus; Heidi Schlehlein; Bruce W. Herr II; Katy Börner"
+  },
+  "attribution": "HuBMAP CCF 3D Reference Object Library v1.2, CC BY 4.0. Mapping: ASCT+B 3D Models Mapping v1.2 by Ellen M. Quardokus, Heidi Schlehlein, Bruce W. Herr II and Katy Börner, DOI 10.48539/HBM858.DNFV.736. Derived from Visible Human Male/Female and other credited contributors. All included GLB files are CC BY 4.0; Allen Institute brain models with separate terms are excluded from this package.",
+  "excluded_models": [
+    {
+      "name": "Allen_F_Brain",
+      "reason": "The official object metadata specifies Allen Institute Terms of Use rather than CC BY 4.0."
+    },
+    {
+      "name": "Allen_M_Brain",
+      "reason": "The official object metadata specifies Allen Institute Terms of Use rather than CC BY 4.0."
+    }
+  ],
+  "model_count": 78,
+  "female_model_count": 41,
+  "male_model_count": 37,
+  "models": [
+    {
+      "model_name": "VH_F_United",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_United.glb.zip",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_United.glb.zip",
+      "source_bytes": 68348995,
+      "git_blob_sha1": "a52ad0fad109b6eaadadea1c7cca5d50d801d2dc",
+      "archive": true
+    },
+    {
+      "model_name": "VH_F_Skin",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Skin.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Skin.glb",
+      "source_bytes": 22959832,
+      "git_blob_sha1": "cbbe2b63e739d2466f10227c047a478f6f878798",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Eye_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Eye_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Eye_L.glb",
+      "source_bytes": 9610916,
+      "git_blob_sha1": "71e7bfef9b3fba1936d08d8c047c71cadff38d3f",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Eye_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Eye_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Eye_R.glb",
+      "source_bytes": 9511360,
+      "git_blob_sha1": "6d07e686c58a8ce6104131829d98e2068ca7d44f",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Nerves_Eye_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.1/VH_F_Nerves_Eye_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.1/VH_F_Nerves_Eye_R.glb",
+      "source_bytes": 251296,
+      "git_blob_sha1": "1822f414e0e90dac30bbe814e99524dbcc2f6512",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Nerves_Eye_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.1/VH_F_Nerves_Eye_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.1/VH_F_Nerves_Eye_L.glb",
+      "source_bytes": 260908,
+      "git_blob_sha1": "f7b826ae4e660e56bab4a9d19b99e11d5092cbb5",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Spinal_Cord",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Spinal_Cord.glb",
+      "source_bytes": 7656588,
+      "git_blob_sha1": "b7fe688162b02c9023f7de4ca2a78636282d404c",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Muscles_Eye_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Muscles_Eye_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Muscles_Eye_L.glb",
+      "source_bytes": 247156,
+      "git_blob_sha1": "17932803b67dbe8c47564348aa8496e785369bb2",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Muscles_Eye_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Muscles_Eye_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Muscles_Eye_R.glb",
+      "source_bytes": 247184,
+      "git_blob_sha1": "46202215c6b36cbdbe7d0681ba72311534158182",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Muscles_Knee_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Muscles_Knee_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Muscles_Knee_L.glb",
+      "source_bytes": 231720,
+      "git_blob_sha1": "375cc0bb7831c88c452d68eec8a609184fd21f62",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Muscles_Knee_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Muscles_Knee_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Muscles_Knee_R.glb",
+      "source_bytes": 231732,
+      "git_blob_sha1": "72a938e8a9523e90d4264994123cf29b4631610f",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Placenta",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Placenta.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Placenta.glb",
+      "source_bytes": 4917240,
+      "git_blob_sha1": "22e0fa26bd50da263dd70e9d5abede007b543830",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Vagina",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Vagina.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Vagina.glb",
+      "source_bytes": 231392,
+      "git_blob_sha1": "29cbb27146381494f0a0d618b43b3c2319b95f72",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Uterus",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Uterus.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Uterus.glb",
+      "source_bytes": 909772,
+      "git_blob_sha1": "05284300f02da90b7321a0dcf6a7d6d21e774770",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Fallopian_Tube_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Fallopian_Tube_R.glb",
+      "source_bytes": 327448,
+      "git_blob_sha1": "d653750c7bd1a112a6c9ed6f51be59cd2a6bc2a8",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Fallopian_Tube_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Fallopian_Tube_L.glb",
+      "source_bytes": 336676,
+      "git_blob_sha1": "560433afd71368c354d97b8e40e80cb255db04f7",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Ligaments_Uterus_Ovaries",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Ligaments_Uterus_Ovaries.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Ligaments_Uterus_Ovaries.glb",
+      "source_bytes": 1395596,
+      "git_blob_sha1": "43717fd5364179ae325c6ce1e24686a083ed4ddf",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Ovary_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Ovary_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Ovary_L.glb",
+      "source_bytes": 8984,
+      "git_blob_sha1": "1f83e9ce3a58bc0de6c5a9cc1a5126867e43dfbc",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Ovary_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Ovary_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Ovary_R.glb",
+      "source_bytes": 8744,
+      "git_blob_sha1": "9af44606e833b9dd3a035e2a1d5698ae001302fd",
+      "archive": false
+    },
+    {
+      "model_name": "SBU_F_Intestine_Large",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/SBU_F_Intestine_Large.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/SBU_F_Intestine_Large.glb",
+      "source_bytes": 387184,
+      "git_blob_sha1": "0eb339ecc96642d02c54e43717a78c8dcc87bd9e",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Small_Intestine",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Small_Intestine.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Small_Intestine.glb",
+      "source_bytes": 856388,
+      "git_blob_sha1": "6ca631189a55dcd5fe625be2f139048a36c11339",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Biliary_Tree",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Biliary_Tree.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Biliary_Tree.glb",
+      "source_bytes": 206340,
+      "git_blob_sha1": "01d65b72610618795e55e03a5f1af96a04dc7923",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Liver",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Liver.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Liver.glb",
+      "source_bytes": 1738032,
+      "git_blob_sha1": "c24c6fbcd37162e26d43a6870afc238aa27f09c1",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Pancreas",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Pancreas.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Pancreas.glb",
+      "source_bytes": 216380,
+      "git_blob_sha1": "e3e32b07cee1e1c84689c603f8b8373180dd9bd3",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Gallbladder",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Gallbladder.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Gallbladder.glb",
+      "source_bytes": 44596,
+      "git_blob_sha1": "f3953ac44ef99e749699b2dd224fbf2cec3defaf",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Kidney_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Kidney_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Kidney_L.glb",
+      "source_bytes": 1330900,
+      "git_blob_sha1": "03a86aa33b02608ede00b41d4dc68b0680a268f4",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Kidney_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Kidney_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Kidney_R.glb",
+      "source_bytes": 1356976,
+      "git_blob_sha1": "f2dc4787682c1b355f17674a6069dd21001f896a",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Ureter_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Ureter_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Ureter_R.glb",
+      "source_bytes": 637764,
+      "git_blob_sha1": "e7cf8de3a1afbe4dc44bb736922a38079278398f",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Ureter_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Ureter_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Ureter_L.glb",
+      "source_bytes": 707996,
+      "git_blob_sha1": "6d1b5084eef08232a519e53cd244cf8f0f030483",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Urinary_Bladder",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Urinary_Bladder.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Urinary_Bladder.glb",
+      "source_bytes": 765100,
+      "git_blob_sha1": "fb121cf1c9c6b3a1deddb1640120cd0dd7929d7c",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_United",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_United.glb.zip",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_United.glb.zip",
+      "source_bytes": 82940753,
+      "git_blob_sha1": "79f916b66a95a203f7534c8ecbb4a28016223a0f",
+      "archive": true
+    },
+    {
+      "model_name": "VH_F_Heart",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Heart.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Heart.glb",
+      "source_bytes": 1745284,
+      "git_blob_sha1": "7e4709ac174f4f43bedb80ed488fdcb62d02aac3",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Blood_Vasculature",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Blood_Vasculature.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Blood_Vasculature.glb",
+      "source_bytes": 7262232,
+      "git_blob_sha1": "e5ee60b7c3e58b913e00fb0d860a93667db166e3",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Spleen",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Spleen.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Spleen.glb",
+      "source_bytes": 276712,
+      "git_blob_sha1": "acba45ef717cd8cca488fd17cbf8dd988df68420",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Thymus",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Thymus.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Thymus.glb",
+      "source_bytes": 71928,
+      "git_blob_sha1": "14eac0d3ceb4d007de52237763a0819d7e21a4dc",
+      "archive": false
+    },
+    {
+      "model_name": "NIH_F_Lymph_Node",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/NIH_F_Lymph_Node.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/NIH_F_Lymph_Node.glb",
+      "source_bytes": 4542832,
+      "git_blob_sha1": "fddecfec57b79db1c91faf65209129e2fb9f22cc",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Pelvis",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Pelvis.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Pelvis.glb",
+      "source_bytes": 1593336,
+      "git_blob_sha1": "eb6e1ae3743c1d30250f2771e7185b4324b217e5",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Ligaments_of_Knee_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.1/VH_F_Ligaments_of_Knee_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.1/VH_F_Ligaments_of_Knee_R.glb",
+      "source_bytes": 152580,
+      "git_blob_sha1": "55b3dd687a77c549aa7edb35f33e9db356ac34c6",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Knee_R",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Knee_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Knee_R.glb",
+      "source_bytes": 347996,
+      "git_blob_sha1": "21c6783356b10448f2b53405fb9df3b0945f3c89",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Ligaments_of_Knee_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.1/VH_F_Ligaments_of_Knee_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.1/VH_F_Ligaments_of_Knee_L.glb",
+      "source_bytes": 152552,
+      "git_blob_sha1": "ddb049f22a87f787ee0206151f82206e35315741",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Knee_L",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Knee_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Knee_L.glb",
+      "source_bytes": 347952,
+      "git_blob_sha1": "93a0754dfc8888aeb1dd94eb78c0f186b1ff190c",
+      "archive": false
+    },
+    {
+      "model_name": "VH_F_Vertebrae",
+      "sex": "female",
+      "source_path": "VH_Female/v1.2/VH_F_Vertebrae.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Female/v1.2/VH_F_Vertebrae.glb",
+      "source_bytes": 7700856,
+      "git_blob_sha1": "69a586b82bed63fabf69ba1445a137ccc562bade",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Skin",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Skin.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Skin.glb",
+      "source_bytes": 5931700,
+      "git_blob_sha1": "57b4af235eb34e2dce104b619c55b09ec44dae63",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Heart",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Heart.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Heart.glb",
+      "source_bytes": 4071500,
+      "git_blob_sha1": "7efc2cf858b4434249a48c6f104842e1662c9043",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Blood_Vasculature",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Blood_Vasculature.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Blood_Vasculature.glb",
+      "source_bytes": 7436204,
+      "git_blob_sha1": "90016b0b5f8028ad0afa9d39672352ffce625498",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Lung",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Lung.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Lung.glb",
+      "source_bytes": 6355840,
+      "git_blob_sha1": "80262031f1f90abfd1287ce70aa1290657d68087",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Pelvis",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Pelvis.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Pelvis.glb",
+      "source_bytes": 1348060,
+      "git_blob_sha1": "395bebeaa1313225704b1786aa433243b66e1652",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Ligaments_of_Knee_R",
+      "sex": "male",
+      "source_path": "VH_Male/v1.1/VH_M_Ligaments_of_Knee_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.1/VH_M_Ligaments_of_Knee_R.glb",
+      "source_bytes": 95964,
+      "git_blob_sha1": "10e7141a579aa63de9247223c688dc5554a7486b",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Knee_R",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Knee_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Knee_R.glb",
+      "source_bytes": 439704,
+      "git_blob_sha1": "fc70ceeb3039cdc8b1e6c4d4face5b305784bf54",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Ligaments_of_Knee_L",
+      "sex": "male",
+      "source_path": "VH_Male/v1.1/VH_M_Ligaments_of_Knee_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.1/VH_M_Ligaments_of_Knee_L.glb",
+      "source_bytes": 95940,
+      "git_blob_sha1": "d33ef18be8a3ff7328a2a076ed287ef733544b30",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Knee_L",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Knee_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Knee_L.glb",
+      "source_bytes": 439644,
+      "git_blob_sha1": "5bb27b98c6839a906681f128ef7ccf0adbc212ee",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Vertebrae",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Vertebrae.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Vertebrae.glb",
+      "source_bytes": 12578172,
+      "git_blob_sha1": "c1e72ec815bad4754d702c9d0cd2324f87e6e566",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Prostate",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Prostate.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Prostate.glb",
+      "source_bytes": 4086328,
+      "git_blob_sha1": "4b6b933ff2940e7f4008e57473a06e4f84358be1",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Liver",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Liver.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Liver.glb",
+      "source_bytes": 1135892,
+      "git_blob_sha1": "7a140a4d527b6364ee6486a540e9927dffacfe29",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Pancreas",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Pancreas.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Pancreas.glb",
+      "source_bytes": 265276,
+      "git_blob_sha1": "911cb272dc9e2ee781fa5af48fbb54730a9c94e0",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Biliary_Tree",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Biliary_Tree.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Biliary_Tree.glb",
+      "source_bytes": 575152,
+      "git_blob_sha1": "1e9d67f331185836ac84a230e18102addf4c8b42",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Ducts_of_Pancreas",
+      "sex": "male",
+      "source_path": "VH_Male/v1.1/VH_M_Ducts_of_Pancreas.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.1/VH_M_Ducts_of_Pancreas.glb",
+      "source_bytes": 381172,
+      "git_blob_sha1": "70a683cd932254dc3c3a0a4292d678e2104c5a4d",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Ducts_of_Liver",
+      "sex": "male",
+      "source_path": "VH_Male/v1.1/VH_M_Ducts_of_Liver.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.1/VH_M_Ducts_of_Liver.glb",
+      "source_bytes": 153608,
+      "git_blob_sha1": "61bc936e50ee1d0872827ab6bfea981b7cd042cc",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Ducts_of_Gallbladder",
+      "sex": "male",
+      "source_path": "VH_Male/v1.1/VH_M_Ducts_of_Gallbladder.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.1/VH_M_Ducts_of_Gallbladder.glb",
+      "source_bytes": 41492,
+      "git_blob_sha1": "9f652c98ea1a6ac0b9f0db8493c4d2da9e1c28b5",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Small_Intestine",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Small_Intestine.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Small_Intestine.glb",
+      "source_bytes": 618560,
+      "git_blob_sha1": "aa882262ba5c25541bef6987acafe00182ec3266",
+      "archive": false
+    },
+    {
+      "model_name": "SBU_M_Intestine_Large",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/SBU_M_Intestine_Large.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/SBU_M_Intestine_Large.glb",
+      "source_bytes": 686888,
+      "git_blob_sha1": "a36ab258f8e3179d82da12b08c1f4a5149db0418",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Gallbladder",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Gallbladder.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Gallbladder.glb",
+      "source_bytes": 64152,
+      "git_blob_sha1": "fafbb7b1c66ed578c053461a29230f0176aa13b1",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Kidney_L",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Kidney_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Kidney_L.glb",
+      "source_bytes": 1536532,
+      "git_blob_sha1": "b243680fe62520242cabfa55a8d29a57dac5dcb7",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Kidney_R",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Kidney_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Kidney_R.glb",
+      "source_bytes": 1546868,
+      "git_blob_sha1": "5c3330722f238d480571aff608411c9404d33b83",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Urinary_Bladder",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Urinary_Bladder.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Urinary_Bladder.glb",
+      "source_bytes": 198936,
+      "git_blob_sha1": "e61c58959555f2c47755b46af64614aec7e031da",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Ureter_R",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Ureter_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Ureter_R.glb",
+      "source_bytes": 540712,
+      "git_blob_sha1": "2bbc2ffed77fc590568e60177b415d72fd1ee558",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Ureter_L",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Ureter_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Ureter_L.glb",
+      "source_bytes": 682796,
+      "git_blob_sha1": "0c0e9585b5aacefa8bd52a5b1cc6ee8795499cd1",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Urethra",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Urethra.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Urethra.glb",
+      "source_bytes": 176688,
+      "git_blob_sha1": "a7ea134891dd3c09950fe4eb6c0e6d656f7aea42",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Spleen",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Spleen.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Spleen.glb",
+      "source_bytes": 540236,
+      "git_blob_sha1": "096b1800255c56ce0fb06b2f2da97d9d8d868937",
+      "archive": false
+    },
+    {
+      "model_name": "NIH_M_Lymph_Node",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/NIH_M_Lymph_Node.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/NIH_M_Lymph_Node.glb",
+      "source_bytes": 7413900,
+      "git_blob_sha1": "5c8fd0b2c61cf5e5f1434c7043d8bb92ec7d2a0a",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Thymus",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Thymus.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Thymus.glb",
+      "source_bytes": 74876,
+      "git_blob_sha1": "3cebb701e86e8bbe8ba90b801c77a29b3e70980c",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Spinal_Cord",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Spinal_Cord.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Spinal_Cord.glb",
+      "source_bytes": 489992,
+      "git_blob_sha1": "70ae7aaff86cf529df3da67600acac42bd5e82a7",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Eye_L",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Eye_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Eye_L.glb",
+      "source_bytes": 9610816,
+      "git_blob_sha1": "c4cecec60f945508bc5a513caf4ddca34b07f44a",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Eye_R",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Eye_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Eye_R.glb",
+      "source_bytes": 9511464,
+      "git_blob_sha1": "1a6a40174cd3e55c03b1f8cc00ef0acf41578115",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Muscles_Eye_L",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Muscles_Eye_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Muscles_Eye_L.glb",
+      "source_bytes": 247112,
+      "git_blob_sha1": "1c675eb8185b61c29f02a7ecaaf01fe2e428e773",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Muscles_Eye_R",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Muscles_Eye_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Muscles_Eye_R.glb",
+      "source_bytes": 247148,
+      "git_blob_sha1": "cbe4a419452f5a4187cef7a04146a75a960d6b30",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Muscles_Knee_L",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Muscles_Knee_L.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Muscles_Knee_L.glb",
+      "source_bytes": 75668,
+      "git_blob_sha1": "4d3ae8a130f37eadebd44f89787ab545470eb8fe",
+      "archive": false
+    },
+    {
+      "model_name": "VH_M_Muscles_Knee_R",
+      "sex": "male",
+      "source_path": "VH_Male/v1.2/VH_M_Muscles_Knee_R.glb",
+      "source_url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/VH_Male/v1.2/VH_M_Muscles_Knee_R.glb",
+      "source_bytes": 75688,
+      "git_blob_sha1": "3ffd6c93b80e8b4cd7a77c713458297c384b3ca5",
+      "archive": false
+    }
+  ]
+}
