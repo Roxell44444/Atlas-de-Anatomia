@@ -251,6 +251,64 @@ func _build_interface() -> void:
 		layer_controls[system_id] = toggle
 		layers_bar.add_child(toggle)
 
+	# Direct controls for studying an individual anatomical structure.
+	var anatomy_actions := HBoxContainer.new()
+	anatomy_actions.add_theme_constant_override("separation", 8)
+	layout.add_child(anatomy_actions)
+	var hide_selected_button := Button.new()
+	hide_selected_button.text = "Ocultar"
+	hide_selected_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	hide_selected_button.custom_minimum_size.y = 44
+	_style_button(hide_selected_button, false)
+	hide_selected_button.pressed.connect(func():
+		if viewer != null and viewer.hide_selected_structure():
+			model_status.text = "Estructura ocultada. Usa Restaurar para recuperar la vista."
+	)
+	anatomy_actions.add_child(hide_selected_button)
+	var isolate_button := Button.new()
+	isolate_button.text = "Aislar"
+	isolate_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	isolate_button.custom_minimum_size.y = 44
+	_style_button(isolate_button, true)
+	isolate_button.pressed.connect(func():
+		if viewer != null and not selected_key.is_empty():
+			if viewer.isolate_structure(selected_key):
+				model_status.text = "Mostrando únicamente la estructura seleccionada."
+	)
+	anatomy_actions.add_child(isolate_button)
+	var restore_button := Button.new()
+	restore_button.text = "Restaurar"
+	restore_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	restore_button.custom_minimum_size.y = 44
+	_style_button(restore_button, false)
+	restore_button.pressed.connect(func():
+		if viewer != null:
+			viewer.restore_structure_visibility()
+			model_status.text = "Se restauró la visibilidad anterior de las estructuras."
+	)
+	anatomy_actions.add_child(restore_button)
+
+	var transparency_row := HBoxContainer.new()
+	transparency_row.add_theme_constant_override("separation", 10)
+	layout.add_child(transparency_row)
+	var transparency_label := Label.new()
+	transparency_label.text = "Transparencia de selección"
+	transparency_label.custom_minimum_size.x = 168
+	transparency_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	transparency_row.add_child(transparency_label)
+	var transparency_slider := HSlider.new()
+	transparency_slider.min_value = 0.0
+	transparency_slider.max_value = 0.85
+	transparency_slider.step = 0.05
+	transparency_slider.value = 0.0
+	transparency_slider.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	transparency_slider.custom_minimum_size.y = 30
+	transparency_slider.value_changed.connect(func(value: float):
+		if viewer != null:
+			viewer.set_selected_transparency(value)
+	)
+	transparency_row.add_child(transparency_slider)
+
 	viewer = AnatomyViewerScript.new()
 	viewer.structure_selected.connect(_on_viewer_structure_selected)
 	viewer.model_status_changed.connect(_on_model_status_changed)
@@ -718,11 +776,12 @@ func _ask_tutor() -> void:
 	var question := tutor_input.text.strip_edges()
 	if question.is_empty():
 		return
-	var selected: Dictionary = catalog.get_entry(selected_key)
+	var selected: Dictionary = catalog.get_entry(selected_key) if active_atlas_id == "base" else _find_external_entry(selected_key)
 	var payload := {
 		"question": question,
 		"selected_structure": selected,
 		"local_detail": catalog.get_detail(selected_key),
+		"atlas_id": active_atlas_id,
 		"language": "es"
 	}
 	if not TUTOR_BACKEND_URL.is_empty():
@@ -749,18 +808,62 @@ func _on_tutor_http_completed(result: int, response_code: int, _headers: PackedS
 		_show_local_tutor_answer(tutor_input.text)
 
 func _show_local_tutor_answer(question: String) -> void:
-	var matches: Array[Dictionary] = catalog.filter_entries(mode, "all", question)
-	var lines := PackedStringArray()
-	for entry in matches.slice(0, 8):
-		lines.append("• " + catalog.get_name(entry) + " (" + str(entry.get("system_label_es", "")) + ")")
-	var answer := "[b]Tutor local[/b]\n"
+	# Offline tutor: search local names first, then quote only reviewed local
+	# fiche content. It never fabricates missing anatomical facts.
+	var stop_words := ["que", "qué", "como", "cómo", "tiene", "son", "del", "las", "los", "una", "uno", "para", "sobre", "partes", "funcion", "función", "donde", "dónde", "esta", "está", "cual", "cuál"]
+	var normalized := question.to_lower().replace("¿", "").replace("?", "").replace(",", "").replace(".", "")
+	var tokens := normalized.split(" ", false)
+	var matches: Array[Dictionary] = []
+	var seen: Dictionary = {}
+	for token in tokens:
+		var term := str(token).strip_edges()
+		if term.length() < 3 or stop_words.has(term):
+			continue
+		for entry in catalog.filter_entries(mode, "all", term):
+			var key := str(entry.get("key", ""))
+			if not seen.has(key):
+				seen[key] = true
+				matches.append(entry)
+
+	var answer := "[b]Tutor local · modo sin conexión[/b]\n"
 	if not selected_key.is_empty():
-		answer += "Estructura seleccionada: " + catalog.get_name(catalog.get_entry(selected_key)) + ".\n"
-	if not lines.is_empty():
-		answer += "\nEncontré estas entradas relacionadas en el catálogo:\n" + "\n".join(lines)
-	else:
-		answer += "No encontré una coincidencia directa en el índice local. Prueba con el nombre de un órgano, hueso, músculo o sistema."
-	answer += "\n\n[color=#dcb979]La explicación generativa de Gemini requiere configurar un servicio seguro en línea. Este modo local no inventa respuestas ni sustituye una ficha anatómica revisada.[/color]"
+		var selected_entry: Dictionary = catalog.get_entry(selected_key) if active_atlas_id == "base" else _find_external_entry(selected_key)
+		var selected_names: Dictionary = selected_entry.get("names", {})
+		var selected_title := catalog.get_name(selected_entry) if active_atlas_id == "base" else str(selected_names.get("es", selected_names.get("en", selected_key)))
+		answer += "Estructura seleccionada: [b]" + _escape_bbcode(selected_title) + "[/b].\n"
+		var selected_detail := catalog.get_detail(selected_key)
+		if not selected_detail.is_empty():
+			answer += "\n" + _escape_bbcode(str(selected_detail.get("description", ""))) + "\n"
+			for section in selected_detail.get("sections", []):
+				answer += "\n[b]" + _escape_bbcode(str(section.get("title", ""))) + "[/b]\n"
+				for line in section.get("items", []):
+					answer += "• " + _escape_bbcode(str(line)) + "\n"
+
+	var detailed_results := 0
+	for entry in matches:
+		if detailed_results >= 5:
+			break
+		var key := str(entry.get("key", ""))
+		var detail := catalog.get_detail(key)
+		if detail.is_empty():
+			continue
+		if key == selected_key:
+			continue
+		answer += "\n[b]" + _escape_bbcode(catalog.get_name(entry)) + "[/b]\n"
+		answer += _escape_bbcode(str(detail.get("description", ""))) + "\n"
+		for section in detail.get("sections", []):
+			answer += "[b]" + _escape_bbcode(str(section.get("title", ""))) + ":[/b] "
+			answer += _escape_bbcode(" · ".join(PackedStringArray(section.get("items", [])))) + "\n"
+		detailed_results += 1
+
+	if detailed_results == 0 and selected_key.is_empty():
+		if not matches.is_empty():
+			answer += "\nEncontré estas estructuras en el índice local, pero todavía no tienen una ficha profunda revisada:\n"
+			for entry in matches.slice(0, 8):
+				answer += "• " + _escape_bbcode(catalog.get_name(entry)) + " (" + _escape_bbcode(str(entry.get("system_label_es", ""))) + ")\n"
+		else:
+			answer += "\nNo encontré información coincidente en el contenido local. Prueba con el nombre de una estructura o sistema."
+	answer += "\n\n[color=#dcb979]El tutor sin conexión solo utiliza fichas revisadas que están guardadas en el dispositivo. Las respuestas generativas de Gemini requieren conexión y un servicio seguro.[/color]"
 	tutor_output.text = answer
 
 func _show_about() -> void:
