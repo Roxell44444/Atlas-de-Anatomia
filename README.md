@@ -7,13 +7,13 @@ Atlas anatómico educativo e interactivo, Android primero, desarrollado con Godo
 - Proyecto Godot real: `project.godot`, escena principal y scripts GDScript.
 - Interfaz en español rediseñada para móvil vertical: navegación en una sola columna, tarjetas claras, controles táctiles amplios, selector masculino/femenino y búsqueda visible.
 - Identidad visual propia: icono vectorial principal y capas adaptativas de Android (fondo, primer plano y monocromo), generadas a PNG de alta resolución durante CI.
-- Visor 3D con cámara más cercana, giro horizontal continuo de 360°, inclinación vertical, zoom por gesto y selección táctil/clic con resaltado.
+- Visor 3D con giro de 360°, inclinación, zoom, selección táctil y resaltado. Permite ocultar o aislar una estructura, restaurar la visibilidad previa y ajustar su transparencia.
 - Materiales diferenciados por piel, huesos, músculos, órganos (tinte por órgano cuando la clave lo permite), vasos y nervios. La piel se muestra por defecto y los sistemas profundos se activan como capas. Es una paleta anatómica base, no texturas fotográficas ni una sustitución de modelos médicos especializados.
 - Filtros por sistema y controles de visibilidad de piel, esqueleto, músculos, órganos, vasos y nervios.
 - Índice local con 263 entradas: 147 entradas originales de Open Anatomy 3D y 116 entradas informativas adicionales sin malla 3D, con nombres en español e inglés, claves estables y cobertura organizada en 13 categorías de sistemas.
 - Panel de ficha y guardado local de modo/selección.
 - Veinticinco fichas anatómicas profundas iniciales: corazón, ambos fémures, ambos riñones, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor, testículos, útero, ovarios, vagina, clítoris y articulación de la cadera. Están redactadas como paráfrasis en español, con fuente CC BY 4.0 y atribución específica en cada una.
-- Panel tutor con búsqueda local. La integración generativa Gemini requiere un servicio seguro configurado; no se incluye ninguna clave en la aplicación.
+- Tutor anatómico local que busca en los índices y consulta las fichas profundas guardadas en el dispositivo. No necesita internet para ese contenido. La generación de respuestas con Gemini sigue siendo una función online opcional.
 - Dedicatoria en Información: “para amorcito de parte de motito que te ama mucho”.
 
 ## Modelos 3D y licencias
@@ -49,7 +49,7 @@ El flujo `.github/workflows/android-build.yml` realiza estos pasos:
 7. Retira los paquetes externos del APK de instalación y vuelve a importar solo los recursos base.
 8. Exporta la APK Android de depuración y la publica como artefacto.
 
-La aplicación instala primero el atlas base. Al seleccionar Z-Anatomy o HuBMAP, descarga el paquete correspondiente una sola vez y lo guarda en el almacenamiento local de la aplicación. Después puede cargarlo sin conexión. La prueba de CI comprueba la descarga y la reconstrucción de ambos paquetes.
+La instalación Android incluye los paquetes completos de Z-Anatomy y HuBMAP dentro de la APK, junto con sus licencias y avisos. En el primer uso de cada atlas, la aplicación extrae localmente sus GLB optimizados a user://external_atlases/; después los carga desde el almacenamiento privado. La selección inicial de estos atlas no requiere conexión ni descarga. La APK será considerablemente más grande para priorizar el funcionamiento offline.
 
 ## Atlas externos y licencias independientes
 
@@ -59,13 +59,13 @@ Se incorporó un registro verificable de tres fuentes externas en `data/third_pa
 - HuBMAP / Human Reference Atlas: 264 estructuras del tronco femenino, siete GLB por sistema, CC BY 4.0. No es un cuerpo femenino completo.
 - VOXEL-MAN / Visible Human Male: 232 objetos de torso, CC BY 4.0; la fuente original es un volumen TIFF etiquetado, no una malla lista para importar.
 
-El selector del visor permite elegir el modelo base, Z-Anatomy masculino o HuBMAP femenino. Los catálogos externos se pueden buscar y filtrar por sistema; cada estructura enlaza con el nombre del nodo 3D del modelo de origen. El visor conserva los materiales originales de estos atlas y centra automáticamente el modelo.
+El selector del visor permite elegir el modelo base, Z-Anatomy masculino o HuBMAP femenino. Los catálogos externos se pueden buscar y filtrar por sistema; cada estructura enlaza con el nombre del nodo 3D del modelo de origen. Los paquetes completos están incluidos en la instalación y se extraen localmente. El visor conserva los materiales originales de estos atlas y centra automáticamente el modelo.
 
-Los paquetes descargables están publicados en la rama `atlas-model-assets`:
+Los paquetes completos están publicados también en la rama `atlas-model-assets` y se incluyen dentro de la APK para funcionamiento offline:
 - Z-Anatomy masculino: 3.478 estructuras, 13 GLB por sistema, paquete ZIP de aproximadamente 88,9 MB, CC BY-SA 4.0.
 - HuBMAP femenino: 264 estructuras, siete GLB por sistema, paquete ZIP de aproximadamente 26,3 MB, CC BY 4.0.
 
-Los paquetes se descargan bajo demanda y se guardan en `user://external_atlases/`; una vez descargados, su carga no necesita conexión. No se incluyen en la APK para mantener razonable su tamaño. Cada paquete conserva sus avisos de licencia y atribución. Las fuentes no se fusionan ni se relicencian como una sola obra.
+Los paquetes se extraen localmente a `user://external_atlases/`; la primera selección y los usos posteriores no dependen de conexión. Cada paquete conserva sus avisos de licencia y atribución. Las fuentes no se fusionan ni se relicencian como una sola obra.
 
 VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human etiquetado y requieren extracción de superficies y validación espacial antes de incorporarse al visor.
 
@@ -73,13 +73,13 @@ VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human 
 ## Estado y límites actuales
 
 - El proyecto Godot y su interfaz inicial ya están en el repositorio.
-- Los modelos base masculino y femenino se incluyen en la APK. Los atlas externos no se incluyen: sus paquetes se descargan cuando el usuario los selecciona y quedan guardados para uso offline.
+- Los modelos base masculino y femenino y los paquetes externos completos Z-Anatomy y HuBMAP se incluyen en la APK. La aplicación extrae cada paquete de forma local al seleccionarlo por primera vez.
 - La prueba de CI confirmó 128 estructuras seleccionables del modelo base masculino y 133 del femenino, además de la correspondencia de los 3.478 nodos Z-Anatomy y los 264 nodos HuBMAP con geometría 3D.
-- La descarga, extracción ZIP y reconstrucción GLTF en tiempo de ejecución se prueban automáticamente para ambos paquetes externos.
+- La prueba offline comprueba que los ZIP integrados existan en `res://`, que contengan todos los GLB requeridos y sus licencias, y que Godot pueda reconstruir las escenas sin solicitar archivos por internet.
 - APK Android de depuración generada y validada por CI el 26 de noviembre de 2026: ejecución [45896481734](https://github.com/Roxell44444/Atlas-de-Anatomia/actions/runs/45896481734), artefacto `atlas-anatomia-android-debug`, APK de aproximadamente 90 MB. El artefacto temporal se conserva durante 14 días.
 - Hay 25 fichas profundas con fuente y atribución CC BY 4.0. Las demás entradas del índice continúan pendientes de documentación anatómica profunda.
-- VOXEL-MAN aún no está integrado; el paquete Visible Human previo contiene 20 mallas óseas piloto, no un esqueleto completo.
-- La interfaz está orientada a móvil y el proyecto configura orientación vertical. Todavía falta validar gestos, calidad visual y rendimiento en un teléfono Android físico. Tutor Gemini no está conectado: la búsqueda local funciona sin red y la generación requiere backend y conexión.
+- VOXEL-MAN aún no está integrado: sus 232 objetos están disponibles como volumen etiquetado y requieren conversión a superficies, asignación anatómica y validación antes de incorporarse. El paquete previo de 20 STL óseos es solo piloto.
+- La interfaz está orientada a móvil y el proyecto configura orientación vertical. Todavía falta validar gestos, calidad visual, navegación táctil y rendimiento en un teléfono Android físico. El tutor local funciona sin red sobre los índices y fichas incorporados; Gemini no está conectado y requerirá backend y conexión.
 
 ## Regla de calidad
 
