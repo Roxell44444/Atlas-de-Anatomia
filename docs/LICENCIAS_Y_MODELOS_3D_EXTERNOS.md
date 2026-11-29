@@ -27,6 +27,21 @@
 - DOI: https://doi.org/10.5281/zenodo.15882019
 - Referencia y descripción técnica: https://www.virtual-body.org/segmented-internal-organs/
 
+### 4. HuBMAP CCF — HRA 3D Reference Object Library v1.2
+
+- Se ha registrado la biblioteca de modelos GLB v1.2 del repositorio oficial `hubmapconsortium/ccf-3d-reference-object-library`.
+- El manifiesto local `data/hra_v12_assets_manifest.json` registra 78 archivos fuente: 41 asociados al conjunto femenino y 37 al masculino. Se comprueban el tamaño y el Git blob SHA-1 de cada archivo antes de convertirlo.
+- La tabla oficial `ASCT-B_3D_Models_Mapping.csv` v1.2 tiene 2.058 filas de origen, enlaza etiquetas anatómicas, nombres de nodo, identificadores ontológicos y archivos GLB, y declara CC BY 4.0. DOI: https://doi.org/10.48539/HBM858.DNFV.736.
+- Los catálogos finales solo incluyen las filas cuyo GLB está disponible y cuyo nodo correspondiente tiene geometría comprobable. Por ello, 2.058 filas de mapeo no significa 2.058 estructuras seleccionables.
+- Se excluyen `Allen_F_Brain` y `Allen_M_Brain`: la documentación de esos modelos especifica términos de uso de Allen Institute distintos de la licencia CC BY 4.0 de los demás activos incluidos.
+- Los paquetes HRA v1.2 conservan el archivo LICENSE del repositorio de modelos, la atribución NOTICE y la tabla de mapeo ASCT+B utilizada.
+- Los modelos unificados y los modelos de órganos individuales se mantienen dentro de su propia opción HRA v1.2. No se fusionan con Open Anatomy 3D ni con Z-Anatomy.
+
+### Licencias de nomenclatura y ontología usadas por los catálogos
+
+- **Terminologia Anatomica 2 (TA2.csv): CC BY-SA 4.0.** El proyecto incorpora 7.298 términos con identificador, inglés, latín y español en `data/ta2_spanish_terms.json`. La equivalencia española se asigna por coincidencia exacta con el inglés o latín del término fuente; cuando no se encuentra, el atlas conserva el nombre latino/inglés y marca la traducción como pendiente. Las traducciones TA2 mantienen su atribución/licencia separada y no cambian la licencia de las mallas HRA.
+- **Uberon: CC BY 3.0.** El flujo de compilación genera un índice local de identificadores, definiciones originales en inglés y relaciones jerárquicas para las estructuras que se pueden asociar sin ambigüedad. No se presentan las relaciones `is_a` o relaciones ontológicas como inserciones musculares, irrigación o inervación.
+
 ## Regla de integración
 
 Los tres atlas no comparten necesariamente origen, escala, orientación, anatomía de referencia ni cobertura. No se superponen en el mismo cuerpo hasta verificar:
@@ -46,7 +61,7 @@ Los paquetes preparados se publican en la rama `atlas-model-assets` del reposito
 - `packs/z_anatomy_male.zip` — 88.951.779 bytes, Z-Anatomy, CC BY-SA 4.0.
 - `packs/hubmap_hra_female.zip` — 26.262.344 bytes, Human Reference Atlas, CC BY 4.0.
 
-La aplicación descarga el paquete seleccionado, extrae los GLB preparados en el almacenamiento privado `user://external_atlases/` y carga sus escenas mediante `GLTFDocument`. El primer uso necesita internet; los siguientes pueden funcionar sin conexión. Los paquetes no se incluyen en la APK para evitar que el instalador pese más de lo necesario. Cada ZIP conserva `NOTICE` y `LICENSE`.
+La APK integra cuatro paquetes independientes: Z-Anatomy masculino, HuBMAP/HRA femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. La aplicación extrae los GLB preparados en `user://external_atlases/<atlas_id>/` al seleccionar cada atlas por primera vez y carga las escenas mediante `GLTFDocument`. La extracción y la carga posteriores no requieren internet. Cada ZIP conserva `NOTICE`, `LICENSE` y, para HRA v1.2, la tabla oficial ASCT+B usada para vincular estructuras y modelos.
 
 ## Estado
 
