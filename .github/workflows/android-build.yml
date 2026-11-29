@@ -141,6 +141,9 @@ jobs:
           mkdir -p build
           godot --headless --path . --export-debug "Android" build/atlas-anatomia-debug.apk
 
+      - name: Verify offline atlas archives are inside the exported APK
+        run: python tools/validate_apk_offline_assets.py build/atlas-anatomia-debug.apk
+
       - name: Upload Android APK
         uses: actions/upload-artifact@v4
         with:
