@@ -355,7 +355,7 @@ func _build_interface() -> void:
 	depth_previous.pressed.connect(func(): _apply_depth_step(depth_step_index - 1))
 	depth_controls.add_child(depth_previous)
 	depth_status_label = Label.new()
-	depth_status_label.text = "Capa 1 de 7 · Piel"
+	depth_status_label.text = "Capa 1 de 9 · Piel"
 	depth_status_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	depth_status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	depth_status_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
@@ -1084,7 +1084,7 @@ func _show_local_tutor_answer(question: String) -> void:
 func _show_about() -> void:
 	var dialog := AcceptDialog.new()
 	dialog.title = "Información de la aplicación"
-	dialog.dialog_text = "ATLAS DE ANATOMÍA\n\npara amorcito de parte de motito que te ama mucho\n\nAtlas educativo en desarrollo. No diagnostica ni sustituye una evaluación profesional.\n\nModelos Open Anatomy 3D: BodyParts3D © DBCLS (CC BY 4.0); órganos femeninos: Human Reference Atlas / HuBMAP (CC BY 4.0); superficie femenina: MakeHuman (CC0). Adaptación: Open Anatomy 3D (CC BY 4.0)."
+	dialog.dialog_text = "ATLAS DE ANATOMÍA\n\npara amorcito de parte de motito que te ama mucho\n\nAtlas educativo en desarrollo. No diagnostica ni sustituye una evaluación profesional.\n\nModelos base Open Anatomy 3D: BodyParts3D © DBCLS (CC BY 4.0); órganos femeninos HRA/HuBMAP (CC BY 4.0); superficie MakeHuman (CC0). Z-Anatomy / BodyParts3D: CC BY-SA 4.0. HRA CCF Reference Object Library v1.2 y su mapeo ASCT+B: CC BY 4.0. Nomenclatura española TA2: Z-Anatomy, CC BY-SA 4.0. Definiciones y relaciones de Uberon: CC BY 3.0. Cada conjunto conserva su licencia y atribución por separado."
 	add_child(dialog)
 	dialog.confirmed.connect(func(): dialog.queue_free())
 	dialog.close_requested.connect(func(): dialog.queue_free())
