@@ -1,7 +1,7 @@
 extends SceneTree
 
-# Comprueba los paquetes dentro de res://, es decir, dentro de la APK exportada.
-# No hay peticiones HTTP: toda la prueba se ejecuta con los archivos locales.
+# Verifica los cuatro paquetes offline y la correspondencia entre los nodos
+# del índice de estructuras y las mallas reales de cada GLB.
 const PACKS := [
 	{
 		"id": "z_anatomy_male",
@@ -14,11 +14,27 @@ const PACKS := [
 		"catalog": "res://data/external_atlas_catalog_female_hra.json",
 		"expected_structures": 264,
 		"expected_models": 7
+	},
+	{
+		"id": "hra_v12_male",
+		"catalog": "res://data/external_atlas_catalog_hra_v12_male.json",
+		"minimum_structures": 200
+	},
+	{
+		"id": "hra_v12_female",
+		"catalog": "res://data/external_atlas_catalog_hra_v12_female.json",
+		"minimum_structures": 200
 	}
 ]
 
 func _initialize() -> void:
 	call_deferred("_run")
+
+func _normalize_node_name(value: String) -> String:
+	var normalized := value.to_lower()
+	for character in [" ", ".", "_", "-", "+", "'", "(", ")", ",", "/"]:
+		normalized = normalized.replace(character, "")
+	return normalized
 
 func _run() -> void:
 	for pack in PACKS:
@@ -35,19 +51,33 @@ func _run() -> void:
 			quit(1)
 			return
 		var structures: Array = parsed.get("structures", [])
-		if structures.size() != int(pack["expected_structures"]):
+		if pack.has("expected_structures") and structures.size() != int(pack["expected_structures"]):
 			push_error("FALLO: recuento de estructuras incorrecto en " + pack_id)
+			quit(1)
+			return
+		if structures.size() < int(pack.get("minimum_structures", 1)):
+			push_error("FALLO: catálogo demasiado pequeño en " + pack_id + ": " + str(structures.size()))
 			quit(1)
 			return
 
 		var expected_files: Dictionary = {}
 		for entry in structures:
 			var filename := str(entry.get("mesh_file", "")).replace(".glb", ".godot.glb")
-			if filename.is_empty():
+			if filename.is_empty() or filename == ".godot.glb":
 				push_error("FALLO: estructura sin archivo GLB en " + pack_id)
 				quit(1)
 				return
 			expected_files[filename] = true
+
+		var models_metadata: Array = parsed.get("models", [])
+		if not models_metadata.is_empty():
+			var declared_models: Dictionary = {}
+			for model_name in models_metadata:
+				declared_models[str(model_name).replace(".glb", ".godot.glb")] = true
+			if declared_models.size() != expected_files.size() or not declared_models.keys().all(func(k): return expected_files.has(k)):
+				push_error("FALLO: lista de modelos y estructuras no coinciden en " + pack_id)
+				quit(1)
+				return
 
 		var reader := ZIPReader.new()
 		if reader.open(zip_path) != OK:
@@ -62,7 +92,7 @@ func _run() -> void:
 			push_error("FALLO: faltan los avisos de licencia en " + pack_id)
 			quit(1)
 			return
-		if expected_files.size() != int(pack["expected_models"]):
+		if pack.has("expected_models") and expected_files.size() != int(pack["expected_models"]):
 			reader.close()
 			push_error("FALLO: el catálogo referencia un número inesperado de modelos en " + pack_id)
 			quit(1)
@@ -74,9 +104,17 @@ func _run() -> void:
 				quit(1)
 				return
 
+		var node_mappings_by_file: Dictionary = {}
+		for entry in structures:
+			var filename := str(entry.get("mesh_file", "")).replace(".glb", ".godot.glb")
+			var values: Array = node_mappings_by_file.get(filename, [])
+			values.append(entry)
+			node_mappings_by_file[filename] = values
+
 		var output_dir := "user://offline_pack_validation/" + pack_id + "/"
 		DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(output_dir))
 		var validated_meshes := 0
+		var validated_nodes := 0
 		for filename in expected_files:
 			var bytes := reader.read_file(str(filename))
 			if bytes.is_empty():
@@ -107,17 +145,48 @@ func _run() -> void:
 				push_error("FALLO: no se reconstruyó la escena " + str(filename))
 				quit(1)
 				return
-			var mesh_count := scene.find_children("*", "MeshInstance3D", true, false).size()
-			scene.free()
-			if mesh_count < 1:
+			var mesh_nodes := scene.find_children("*", "MeshInstance3D", true, false)
+			if scene is MeshInstance3D:
+				mesh_nodes.append(scene)
+			if mesh_nodes.is_empty():
 				reader.close()
 				push_error("FALLO: GLB sin mallas renderizables " + str(filename))
 				quit(1)
 				return
-			validated_meshes += mesh_count
+			validated_meshes += mesh_nodes.size()
+
+			var node_index: Dictionary = {}
+			var stack: Array[Node] = [scene]
+			while not stack.is_empty():
+				var current: Node = stack.pop_back()
+				node_index[_normalize_node_name(str(current.name))] = current
+				for child in current.get_children():
+					stack.append(child)
+			for entry in node_mappings_by_file.get(filename, []):
+				var node_name := str(entry.get("node_name", ""))
+				var node_key := _normalize_node_name(node_name)
+				if not node_index.has(node_key):
+					scene.free()
+					reader.close()
+					push_error("FALLO: nodo de mapeo HRA ausente " + node_name + " en " + str(filename))
+					quit(1)
+					return
+				var anatomy_node := node_index[node_key] as Node
+				var anatomy_meshes := anatomy_node.find_children("*", "MeshInstance3D", true, false)
+				if anatomy_node is MeshInstance3D:
+					anatomy_meshes.append(anatomy_node)
+				if anatomy_meshes.is_empty():
+					scene.free()
+					reader.close()
+					push_error("FALLO: nodo mapeado sin geometría " + node_name + " en " + str(filename))
+					quit(1)
+					return
+				validated_nodes += 1
+
+			scene.free()
 
 		reader.close()
-		print("OK paquete integrado ", pack_id, ": ", expected_files.size(), " modelos, ", validated_meshes, " mallas reconstruidas, ", structures.size(), " estructuras indexadas y licencias incluidas.")
+		print("OK paquete ", pack_id, ": ", expected_files.size(), " GLB; ", validated_meshes, " MeshInstance3D; ", validated_nodes, " nodos de mapeo con geometría; ", structures.size(), " estructuras; licencias incluidas.")
 
-	print("VALIDACIÓN OFFLINE CORRECTA: Z-Anatomy y HuBMAP están empaquetados y se abren sin internet.")
+	print("VALIDACIÓN OFFLINE CORRECTA: los cuatro atlas están empaquetados y sus mallas/nodos se reconstruyen sin internet.")
 	quit(0)
