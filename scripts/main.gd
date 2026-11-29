@@ -12,7 +12,8 @@ const DEPTH_STEPS := [
 	{"label": "Órganos", "system": "organs", "available": true},
 	{"label": "Vasos sanguíneos", "system": "vessels", "available": true},
 	{"label": "Sistema linfático", "system": "lymphatic", "available": true},
-	{"label": "Nervios", "system": "nerves", "available": true}
+	{"label": "Nervios", "system": "nerves", "available": true},
+	{"label": "Órganos de los sentidos", "system": "sensory", "available": true}
 ]
 
 var depth_step_index := 0
@@ -167,6 +168,10 @@ func _build_interface() -> void:
 	atlas_dropdown.set_item_metadata(1, "z_anatomy_male")
 	atlas_dropdown.add_item("HuBMAP · órganos femeninos")
 	atlas_dropdown.set_item_metadata(2, "hubmap_hra_female")
+	atlas_dropdown.add_item("HRA v1.2 · referencia masculina")
+	atlas_dropdown.set_item_metadata(3, "hra_v12_male")
+	atlas_dropdown.add_item("HRA v1.2 · referencia femenina")
+	atlas_dropdown.set_item_metadata(4, "hra_v12_female")
 	atlas_dropdown.item_selected.connect(_on_atlas_changed)
 	layout.add_child(atlas_dropdown)
 
@@ -253,7 +258,8 @@ func _build_interface() -> void:
 		["organs", "Órganos", false],
 		["vessels", "Vasos", false],
 		["lymphatic", "Linfático", false],
-		["nerves", "Nervios", false]
+		["nerves", "Nervios", false],
+		["sensory", "Sentidos", false]
 	]
 	for spec in layer_specs:
 		var toggle := CheckButton.new()
@@ -474,8 +480,11 @@ func _external_system_label(system_id: String) -> String:
 		"renal": "Sistema urinario",
 		"reproductive": "Sistema reproductor",
 		"respiratory": "Sistema respiratorio",
+		"sensory": "Órganos de los sentidos",
 		"skeletal": "Esqueleto",
-		"visceral": "Órganos internos"
+		"visceral": "Órganos internos",
+		"hematologic": "Sistema sanguíneo",
+		"lymphatic_immune": "Sistema linfático e inmunitario"
 	}
 	return str(labels.get(system_id, system_id.capitalize()))
 
@@ -506,7 +515,16 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		_apply_depth_step(0)
 		_refresh_list()
 		return
-	var path := "res://data/external_atlas_catalog_male_zanatomy.json" if atlas_id == "z_anatomy_male" else "res://data/external_atlas_catalog_female_hra.json"
+	var catalog_paths := {
+		"z_anatomy_male": "res://data/external_atlas_catalog_male_zanatomy.json",
+		"hubmap_hra_female": "res://data/external_atlas_catalog_female_hra.json",
+		"hra_v12_male": "res://data/external_atlas_catalog_hra_v12_male.json",
+		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json"
+	}
+	if not catalog_paths.has(atlas_id):
+		model_status.text = "Atlas anatómico desconocido."
+		return
+	var path := str(catalog_paths[atlas_id])
 	if not FileAccess.file_exists(path):
 		model_status.text = "El índice del atlas externo no está disponible."
 		return
@@ -523,10 +541,12 @@ func _load_selected_atlas(atlas_id: String) -> void:
 			"en": str(source_entry.get("names", {}).get("en", source_entry.get("name_en", ""))),
 			"la": str(source_entry.get("names", {}).get("la", source_entry.get("ta2_latin", "")))
 		}
-		var translation_status := "source_spanish"
+		var translation_status := str(source_entry.get("translation_status", ""))
 		if names["es"].is_empty():
 			names["es"] = _translate_ta2_name(str(names["en"]), str(names["la"]))
 			translation_status = "ta2_cc_by_sa_4_0" if not names["es"].is_empty() else "latin_or_english_fallback"
+		elif translation_status.is_empty():
+			translation_status = "source_spanish"
 		if names["es"].is_empty():
 			names["es"] = str(names["la"]) if not str(names["la"]).is_empty() else str(names["en"])
 		var display_name := str(names["es"])
@@ -571,10 +591,12 @@ func _set_mode(next_mode: String, save: bool) -> void:
 	female_button.text = "✓ Femenino" if mode == "female" else "Femenino"
 	atlas_dropdown.set_item_disabled(1, mode != "male")
 	atlas_dropdown.set_item_disabled(2, mode != "female")
-	if active_atlas_id == "z_anatomy_male" and mode != "male":
+	atlas_dropdown.set_item_disabled(3, mode != "male")
+	atlas_dropdown.set_item_disabled(4, mode != "female")
+	if active_atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male":
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
-	if active_atlas_id == "hubmap_hra_female" and mode != "female":
+	if active_atlas_id in ["hubmap_hra_female", "hra_v12_female"] and mode != "female":
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 	if viewer != null:
@@ -624,7 +646,8 @@ func _apply_default_layers() -> void:
 		"organs": false,
 		"vessels": false,
 		"lymphatic": false,
-		"nerves": false
+		"nerves": false,
+		"sensory": false
 	}
 	for system_id in defaults:
 		var enabled: bool = defaults[system_id]
@@ -787,15 +810,23 @@ func _update_external_detail(entry: Dictionary) -> void:
 	var output := "[font_size=19][b]" + _escape_bbcode(title) + "[/b][/font_size]\n"
 	output += "[color=#91a7c3]" + _escape_bbcode(str(names.get("la", ""))) + " · " + _escape_bbcode(str(names.get("en", ""))) + "[/color]\n\n"
 	output += "[b]Sistema:[/b] " + _escape_bbcode(_external_system_label(str(entry.get("system", "")))) + "\n"
-	output += "[b]Atlas:[/b] " + ("Z-Anatomy / BodyParts3D" if active_atlas_id == "z_anatomy_male" else "HuBMAP / Human Reference Atlas") + "\n"
+	var atlas_labels := {
+		"z_anatomy_male": "Z-Anatomy / BodyParts3D",
+		"hubmap_hra_female": "HuBMAP / Human Reference Atlas",
+		"hra_v12_male": "HRA 3D Reference Object Library v1.2 · masculino",
+		"hra_v12_female": "HRA 3D Reference Object Library v1.2 · femenino"
+	}
+	output += "[b]Atlas:[/b] " + _escape_bbcode(str(atlas_labels.get(active_atlas_id, active_atlas_id))) + "\n"
 	output += "[b]Clave:[/b] " + _escape_bbcode(str(entry.get("key", ""))) + "\n"
 	output += "[b]Nombre original (EN):[/b] " + _escape_bbcode(str(names.get("en", ""))) + "\n"
 	output += "[b]Nodo 3D:[/b] " + _escape_bbcode(str(entry.get("external_node_name", ""))) + "\n"
 	var translation_status := str(entry.get("translation_status", "source_spanish"))
-	if translation_status == "latin_or_english_fallback":
+	if translation_status in ["latin_or_english_fallback", "english_fallback"]:
 		output += "[color=#e6bd76]Nombre español pendiente de equivalencia verificada; se muestra el término de origen.[/color]\n"
-	else:
+	elif translation_status == "ta2_cc_by_sa_4_0":
 		output += "[color=#79d6ad]Nomenclatura española vinculada a Terminologia Anatomica 2.[/color]\n"
+	elif translation_status == "source_spanish":
+		output += "[color=#79d6ad]Nombre español proporcionado por la fuente.[/color]\n"
 	var hierarchy: Array = entry.get("hierarchy_path", [])
 	if not hierarchy.is_empty():
 		output += "[b]Jerarquía anatómica:[/b] " + _escape_bbcode(" › ".join(PackedStringArray(hierarchy))) + "\n"
