@@ -158,6 +158,40 @@ def load_ta2() -> tuple[dict[str, dict], dict[str, dict]]:
     return by_english, by_latin
 
 
+def find_ta2_entry(label: str, by_english: dict[str, dict], by_latin: dict[str, dict]) -> tuple[dict | None, str]:
+    """Resolve exact TA2 labels and common left/right variants without guessing."""
+    direct = normalize_term(label)
+    entry = by_english.get(direct) or by_latin.get(direct)
+    if entry:
+        return entry, ""
+
+    variants = [
+        (" (left)", "left"),
+        (" left", "left"),
+        (", left", "left"),
+        (" (right)", "right"),
+        (" right", "right"),
+        (", right", "right"),
+        (" (l)", "left"),
+        (" (r)", "right"),
+    ]
+    lowered = label.lower().strip()
+    for suffix, side in variants:
+        if lowered.endswith(suffix):
+            base = lowered[:-len(suffix)].strip()
+            entry = by_english.get(normalize_term(base)) or by_latin.get(normalize_term(base))
+            if entry:
+                return entry, side
+
+    for prefix, side in (("left ", "left"), ("right ", "right")):
+        if lowered.startswith(prefix):
+            base = lowered[len(prefix):].strip()
+            entry = by_english.get(normalize_term(base)) or by_latin.get(normalize_term(base))
+            if entry:
+                return entry, side
+    return None, ""
+
+
 def main() -> None:
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     models = manifest.get("models", [])
@@ -272,10 +306,14 @@ def main() -> None:
             continue
         seen_nodes[sex][node_name] = model_name
 
-        ta2 = ta2_en.get(normalize_term(label)) or ta2_la.get(normalize_term(label))
+        ta2, side = find_ta2_entry(label, ta2_en, ta2_la)
         english = label
         spanish = str(ta2.get("es", "")) if ta2 else ""
         latin = str(ta2.get("la", "")) if ta2 else ""
+        if spanish and side == "left":
+            spanish += " (lado izquierdo)"
+        elif spanish and side == "right":
+            spanish += " (lado derecho)"
         system_id = infer_system(model_name, node_name, label)
         key = f"hra_v12_{sex}_{normalized_node}"
         catalogs[sex].append({
