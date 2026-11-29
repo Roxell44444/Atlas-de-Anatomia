@@ -472,6 +472,16 @@ func set_system_visibility(system_id: String, enabled: bool) -> void:
 func hide_selected_structure() -> bool:
 	if selected_key.is_empty() or not meshes_by_key.has(selected_key):
 		return false
+	restore_structure_visibility()
+	visibility_snapshot.clear()
+	for value in meshes_by_key[selected_key]:
+		var mesh_instance := value as MeshInstance3D
+		if mesh_instance == null or not is_instance_valid(mesh_instance):
+			continue
+		visibility_snapshot[mesh_instance.get_instance_id()] = {
+			"mesh": mesh_instance,
+			"visible": mesh_instance.visible
+		}
 	_restore_selected_meshes()
 	for value in meshes_by_key[selected_key]:
 		var mesh_instance := value as MeshInstance3D
