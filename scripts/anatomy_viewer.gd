@@ -8,7 +8,7 @@ const MODEL_PATHS := {
 	"male": "res://assets/anatomy/open_anatomy_3d/anatomy-male.glb",
 	"female": "res://assets/anatomy/open_anatomy_3d/anatomy-female.glb"
 }
-const SYSTEM_IDS := ["skin", "skeleton", "muscles", "organs", "vessels", "nerves"]
+const SYSTEM_IDS := ["skin", "skeleton", "muscles", "organs", "vessels", "nerves", "lymphatic"]
 
 var pivot: Node3D
 var camera: Camera3D
@@ -174,7 +174,7 @@ func load_external_atlas(atlas_id: String) -> bool:
 			return false
 		current_model.add_child(instance)
 		loaded_count += 1
-	_index_model(true)
+	_index_model(false)
 	_fit_external_model_to_camera()
 	model_status_changed.emit("Atlas " + ("Z-Anatomy" if atlas_id == "z_anatomy_male" else "HuBMAP") + " cargado sin conexión: " + str(meshes_by_key.size()) + " estructuras indexadas en " + str(loaded_count) + " modelos.", true)
 	return true
@@ -254,17 +254,19 @@ func _fit_external_model_to_camera() -> void:
 
 func _external_layer_id(source_id: String) -> String:
 	match source_id:
-		"skeletal":
+		"skeletal", "skeletal_system":
 			return "skeleton"
-		"muscular":
+		"muscular", "muscular_system":
 			return "muscles"
-		"cardiovascular":
+		"cardiovascular", "circulatory":
 			return "vessels"
-		"nervous":
+		"nervous", "nervous_system":
 			return "nerves"
-		"integumentary":
+		"integumentary", "integumentary_system":
 			return "skin"
-		"articular":
+		"lymphatic", "lymphatic_immune", "immune":
+			return "lymphatic"
+		"articular", "joints":
 			return "skeleton"
 		_:
 			return "organs"
@@ -313,8 +315,10 @@ func _index_model(preserve_source_materials: bool = false) -> void:
 			assigned_system = str(source_system_by_key.get(key, ""))
 		if not assigned_system.is_empty():
 			mesh_systems[key] = assigned_system
-		# Explicit tissue palette because the supplied GLBs import nearly white.
-		if not preserve_source_materials:
+		# Preserve meaningful source textures/materials. The current external
+		# exports and base GLBs often contain no material or only white material,
+		# so assign a tissue-specific educational palette in those cases.
+		if not preserve_source_materials and _needs_anatomy_material(mesh_instance):
 			mesh_instance.material_override = _anatomy_material(key, assigned_system)
 
 		mesh_instance.create_trimesh_collision()
@@ -324,62 +328,89 @@ func _index_model(preserve_source_materials: bool = false) -> void:
 				child.collision_layer = 1
 				child.collision_mask = 0
 
+func _needs_anatomy_material(mesh_instance: MeshInstance3D) -> bool:
+	if mesh_instance.mesh == null or mesh_instance.mesh.get_surface_count() == 0:
+		return true
+	var source_material := mesh_instance.get_active_material(0)
+	if source_material == null:
+		return true
+	if source_material is StandardMaterial3D:
+		var standard := source_material as StandardMaterial3D
+		if standard.albedo_texture != null:
+			return false
+		var c := standard.albedo_color
+		return c.r > 0.88 and c.g > 0.88 and c.b > 0.88
+	return false
+
 func _anatomy_material(key: String, system_id: String) -> StandardMaterial3D:
 	var material := StandardMaterial3D.new()
-	material.roughness = 0.78
 	material.metallic = 0.0
+	material.roughness = 0.72
 	var lower_key := key.to_lower()
-	var color := Color("#d7a17f")
+	var color := Color("#c98078")
 	match system_id:
 		"skin":
-			color = Color("#d7a17f")
+			color = Color("#d6a27e")
+			material.roughness = 0.62
 		"skeleton":
-			color = Color("#e7dcc5")
+			color = Color("#e8ddc8")
+			material.roughness = 0.88
 		"muscles":
-			color = Color("#a94f55")
+			color = Color("#a94750")
+			material.roughness = 0.82
 		"nerves":
-			color = Color("#e3bd56")
+			color = Color("#e7c45c")
+			material.roughness = 0.58
+		"lymphatic":
+			color = Color("#7ea77a")
+			material.roughness = 0.68
 		"vessels":
 			if lower_key.contains("vein") or lower_key.contains("vena"):
-				color = Color("#486fae")
+				color = Color("#426fa8")
 			else:
-				color = Color("#b83d43")
+				color = Color("#b83c43")
+			material.roughness = 0.48
 		"organs":
 			color = _organ_color(lower_key)
+			material.roughness = 0.66
 		_:
-			color = Color("#c58f79")
+			color = Color("#c98078")
 	material.albedo_color = color
 	return material
 
 func _organ_color(key: String) -> Color:
-	if key.contains("heart"):
+	if key.contains("heart") or key.contains("ventricle") or key.contains("atrium") or key.contains("myocard"):
 		return Color("#a72e3d")
-	if key.contains("brain") or key.contains("cerebell") or key.contains("cerebr"):
+	if key.contains("brain") or key.contains("cerebell") or key.contains("cerebr") or key.contains("mening"):
 		return Color("#c78b9b")
-	if key.contains("lung"):
+	if key.contains("lung") or key.contains("pulmonary") or key.contains("bronch"):
 		return Color("#d88991")
-	if key.contains("liver"):
+	if key.contains("liver") or key.contains("hepatic"):
 		return Color("#75453d")
-	if key.contains("kidney"):
+	if key.contains("kidney") or key.contains("renal") or key.contains("nephro"):
 		return Color("#91464b")
-	if key.contains("stomach"):
+	if key.contains("stomach") or key.contains("gastric"):
 		return Color("#d48b83")
-	if key.contains("intestin") or key.contains("colon") or key.contains("rectum"):
+	if key.contains("intestin") or key.contains("colon") or key.contains("rectum") or key.contains("caecum") or key.contains("ileum") or key.contains("jejunum"):
 		return Color("#d69a91")
 	if key.contains("pancreas"):
 		return Color("#d9ad7d")
 	if key.contains("spleen"):
 		return Color("#76506d")
-	if key.contains("bladder"):
+	if key.contains("bladder") or key.contains("ureter") or key.contains("urethra"):
 		return Color("#c9828d")
-	if key.contains("thyroid"):
+	if key.contains("thyroid") or key.contains("parathyroid"):
 		return Color("#b9655e")
-	if key.contains("uterus") or key.contains("ovary") or key.contains("vagina") or key.contains("testis") or key.contains("prostate") or key.contains("reproductive"):
+	if key.contains("uterus") or key.contains("ovary") or key.contains("vagina") or key.contains("testis") or key.contains("prostate") or key.contains("reproductive") or key.contains("mammary") or key.contains("breast"):
 		return Color("#b96d7f")
-	if key.contains("gallbladder"):
+	if key.contains("gallbladder") or key.contains("bile") or key.contains("cystic"):
 		return Color("#81934c")
-	if key.contains("adrenal") or key.contains("pituitary"):
+	if key.contains("adrenal") or key.contains("pituitary") or key.contains("hypophys"):
 		return Color("#c58f69")
+	if key.contains("thymus"):
+		return Color("#c78c72")
+	if key.contains("esophagus") or key.contains("oesophagus"):
+		return Color("#c67f72")
 	return Color("#c98078")
 
 func _find_catalog_key(node: Node) -> String:
@@ -412,7 +443,7 @@ func _load_catalog_key_index() -> void:
 			catalog_keys[key] = true
 			var model_mapping := str(item.get("model_mapping_status", ""))
 			if model_mapping != "info_only_no_mesh" and model_mapping != "anchor_only_no_independent_mesh":
-				source_system_by_key[key] = str(item.get("system", ""))
+				source_system_by_key[key] = _external_layer_id(str(item.get("atlas_system_id", item.get("system", ""))))
 
 func _normalize_node_name(value: String) -> String:
 	var normalized := value.to_lower()
