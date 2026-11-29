@@ -88,13 +88,13 @@ def validate_glb(data: bytes, label: str) -> dict:
 
 def node_mesh_index(document: dict) -> tuple[dict[str, int], dict[int, bool]]:
     nodes = document.get("nodes", [])
-    by_name: dict[str, int] = {}
+    name_candidates: dict[str, list[int]] = {}
     children = {i: node.get("children", []) for i, node in enumerate(nodes)}
     own_mesh = {i: "mesh" in node for i, node in enumerate(nodes)}
     for i, node in enumerate(nodes):
         name = normalize_node(str(node.get("name", "")))
         if name:
-            by_name.setdefault(name, i)
+            name_candidates.setdefault(name, []).append(i)
 
     memo: dict[int, bool] = {}
 
@@ -116,6 +116,12 @@ def node_mesh_index(document: dict) -> tuple[dict[str, int], dict[int, bool]]:
 
     for index in range(len(nodes)):
         has_mesh(index)
+
+    # Prefer the same-name node that actually has a mesh or mesh descendants.
+    # Some GLBs repeat a semantic label at more than one hierarchy level.
+    by_name: dict[str, int] = {}
+    for name, candidates in name_candidates.items():
+        by_name[name] = next((idx for idx in candidates if memo.get(idx, False)), candidates[0])
     return by_name, memo
 
 
@@ -294,17 +300,28 @@ def main() -> None:
             continue
 
         normalized_node = normalize_node(node_name)
-        node_index = node_maps[model_name].get(normalized_node)
-        if node_index is None:
+        # Prefer the sex-matched unified reference GLB if it contains this
+        # semantic node. This prevents duplicate organ surfaces from being
+        # rendered over a second copy of the same structure from the single-
+        # organ collection. Fall back to the individual GLB only if absent.
+        unified_model = "VH_F_United" if sex == "female" else "VH_M_United"
+        selected_model_name = model_name
+        selected_node_index = node_maps[model_name].get(normalized_node)
+        unified_node_index = node_maps.get(unified_model, {}).get(normalized_node)
+        if unified_node_index is not None and mesh_flags.get(unified_model, {}).get(unified_node_index, False):
+            selected_model_name = unified_model
+            selected_node_index = unified_node_index
+
+        if selected_node_index is None:
             skipped["missing_node"] += 1
             continue
-        if not mesh_flags[model_name].get(node_index, False):
+        if not mesh_flags[selected_model_name].get(selected_node_index, False):
             skipped["no_mesh"] += 1
             continue
-        if node_name in seen_nodes[sex] and seen_nodes[sex][node_name] != model_name:
+        if node_name in seen_nodes[sex]:
             skipped["duplicate_node"] += 1
             continue
-        seen_nodes[sex][node_name] = model_name
+        seen_nodes[sex][node_name] = selected_model_name
 
         ta2, side = find_ta2_entry(label, ta2_en, ta2_la)
         english = label
@@ -321,7 +338,8 @@ def main() -> None:
             "names": {"es": spanish, "en": english, "la": latin},
             "label": spanish or latin or english,
             "system_id": system_id,
-            "mesh_file": model_name + ".glb",
+            "mesh_file": selected_model_name + ".glb",
+            "source_model_in_mapping": model_name + ".glb",
             "node_name": node_name,
             "ontology_id": str(row.get("OntologyID", "")).strip(),
             "representation_of": str(row.get("representation_of", "")).strip(),
