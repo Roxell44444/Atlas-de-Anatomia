@@ -159,26 +159,28 @@ func _run() -> void:
 			var stack: Array[Node] = [scene]
 			while not stack.is_empty():
 				var current: Node = stack.pop_back()
-				node_index[_normalize_node_name(str(current.name))] = current
+				var node_key := _normalize_node_name(str(current.name))
+				var candidates: Array = node_index.get(node_key, [])
+				candidates.append(current)
+				node_index[node_key] = candidates
 				for child in current.get_children():
 					stack.append(child)
 			for entry in node_mappings_by_file.get(filename, []):
 				var node_name := str(entry.get("node_name", ""))
 				var node_key := _normalize_node_name(node_name)
-				if not node_index.has(node_key):
+				var found_geometry := false
+				for candidate_value in node_index.get(node_key, []):
+					var anatomy_node := candidate_value as Node
+					var anatomy_meshes := anatomy_node.find_children("*", "MeshInstance3D", true, false)
+					if anatomy_node is MeshInstance3D:
+						anatomy_meshes.append(anatomy_node)
+					if not anatomy_meshes.is_empty():
+						found_geometry = true
+						break
+				if not found_geometry:
 					scene.free()
 					reader.close()
-					push_error("FALLO: nodo de mapeo HRA ausente " + node_name + " en " + str(filename))
-					quit(1)
-					return
-				var anatomy_node := node_index[node_key] as Node
-				var anatomy_meshes := anatomy_node.find_children("*", "MeshInstance3D", true, false)
-				if anatomy_node is MeshInstance3D:
-					anatomy_meshes.append(anatomy_node)
-				if anatomy_meshes.is_empty():
-					scene.free()
-					reader.close()
-					push_error("FALLO: nodo mapeado sin geometría " + node_name + " en " + str(filename))
+					push_error("FALLO: nodo del mapeo ausente o sin geometría " + node_name + " en " + str(filename))
 					quit(1)
 					return
 				validated_nodes += 1
