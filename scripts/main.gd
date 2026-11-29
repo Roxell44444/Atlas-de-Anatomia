@@ -506,7 +506,7 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		_apply_depth_step(0)
 		_refresh_list()
 		return
-	if (atlas_id == "z_anatomy_male" and mode != "male") or (atlas_id == "hubmap_hra_female" and mode != "female"):
+	if (atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male") or (atlas_id in ["hubmap_hra_female", "hra_v12_female"] and mode != "female"):
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 		_populate_system_filter()
@@ -561,6 +561,11 @@ func _load_selected_atlas(atlas_id: String) -> void:
 			"external_mesh_file": str(source_entry.get("mesh_file", "")),
 			"external_node_name": str(source_entry.get("node_name", source_entry.get("node", ""))),
 			"hierarchy_path": source_entry.get("path", []),
+			"ontology_id": str(source_entry.get("ontology_id", "")),
+			"representation_of": str(source_entry.get("representation_of", "")),
+			"parent_node": str(source_entry.get("parent_node", "")),
+			"source_group": str(source_entry.get("source_group", "")),
+			"ta2_id": str(source_entry.get("ta2_id", "")),
 			"external_atlas_id": atlas_id
 		})
 	_populate_system_filter()
@@ -830,8 +835,20 @@ func _update_external_detail(entry: Dictionary) -> void:
 	var hierarchy: Array = entry.get("hierarchy_path", [])
 	if not hierarchy.is_empty():
 		output += "[b]Jerarquía anatómica:[/b] " + _escape_bbcode(" › ".join(PackedStringArray(hierarchy))) + "\n"
-	output += "\n[b]Licencia del modelo:[/b] " + _escape_bbcode(str(external_catalog.get("license", ""))) + "\n"
-	output += "[b]Atribución del modelo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
+	var ontology_id := str(entry.get("ontology_id", ""))
+	if not ontology_id.is_empty():
+		output += "[b]Identificador ontológico:[/b] " + _escape_bbcode(ontology_id) + "\n"
+	var representation := str(entry.get("representation_of", ""))
+	if not representation.is_empty():
+		output += "[b]Representación de:[/b] " + _escape_bbcode(representation) + "\n"
+	var parent_group := str(entry.get("parent_node", ""))
+	if not parent_group.is_empty() and parent_group != "-":
+		output += "[b]Ancla del mapeo de origen:[/b] " + _escape_bbcode(parent_group) + "\n"
+	output += "\n[b]Licencia de los modelos:[/b] " + _escape_bbcode(str(external_catalog.get("model_license", external_catalog.get("license", "")))) + "\n"
+	output += "[b]Licencia de la tabla de mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("mapping_license", external_catalog.get("license", "")))) + "\n"
+	if not str(external_catalog.get("terminology_license", "")).is_empty():
+		output += "[b]Licencia de la nomenclatura española:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_license", ""))) + "\n"
+	output += "[b]Atribución de modelos y mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
 	var local_detail := catalog.get_detail(str(entry.get("key", "")))
 	if not local_detail.is_empty():
 		output += "\n\n[b]Ficha anatómica ampliada[/b]\n"
