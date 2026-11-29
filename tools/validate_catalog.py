@@ -60,6 +60,31 @@ def main() -> None:
         else:
             assert coverage >= 0.80, "La cobertura de nomenclatura española TA2 de Z-Anatomy es inesperadamente baja."
 
+    # HRA v1.2 uses the official ASCT+B mapping table to connect each node name
+    # to the GLB that contains it. Catalogs are built immediately before this test.
+    for sex in ("male", "female"):
+        atlas_id = f"hra_v12_{sex}"
+        atlas_path = f"data/external_atlas_catalog_{atlas_id}.json"
+        atlas = read_json(atlas_path)
+        structures = atlas.get("structures", [])
+        models = atlas.get("models", [])
+        assert atlas.get("license") == "CC BY 4.0"
+        assert len(structures) >= 200, f"Catálogo HRA v1.2 inesperadamente pequeño: {atlas_id} ({len(structures)})"
+        assert len(models) >= 15, f"Faltan modelos GLB de referencia HRA v1.2: {atlas_id}"
+        keys = [str(item.get("key", "")) for item in structures]
+        assert all(keys), f"Hay claves vacías en {atlas_id}"
+        assert len(keys) == len(set(keys)), f"Claves repetidas en {atlas_id}"
+        model_names = set(models)
+        assert all(str(item.get("mesh_file", "")) in model_names for item in structures), (
+            f"Una estructura de {atlas_id} apunta a un GLB que no está en el paquete."
+        )
+        translated = sum(1 for item in structures if str(item.get("names", {}).get("es", "")).strip())
+        translation_coverage = translated / len(structures)
+        print(f"TA2 español {atlas_id}: {translated}/{len(structures)} ({translation_coverage:.1%})")
+        assert translation_coverage >= 0.50, f"La cobertura española TA2 de {atlas_id} es demasiado baja."
+        assert all(str(item.get("node_name", "")).strip() for item in structures)
+        print(f"HRA v1.2 {atlas_id}: {len(structures)} estructuras; {len(models)} modelos GLB registrados.")
+
     external_sources = read_json("data/third_party_anatomy_sources.json")
     source_by_id = {item["id"]: item for item in external_sources["sources"]}
     assert set(source_by_id) == {"z_anatomy_male", "hubmap_hra_female", "voxel_man_sio"}
