@@ -36,8 +36,14 @@ jobs:
       - name: Install model conversion dependencies
         run: npm install --ignore-scripts
 
-      - name: Validate offline catalog and educational entries
+      - name: Validate offline catalog, detailed fiches and Spanish TA2 nomenclature
         run: python tools/validate_catalog.py
+
+      - name: Build offline UBERON definitions and hierarchy crosswalk
+        run: python tools/build_uberon_anatomy_index.py
+
+      - name: Validate offline UBERON enrichment and attribution
+        run: python tools/validate_uberon_enrichment.py
 
       - name: Download and verify separate Z-Anatomy and HRA atlas assets
         run: python tools/download_third_party_atlases.py
