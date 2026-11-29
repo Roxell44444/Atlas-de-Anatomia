@@ -8,7 +8,7 @@ const MODEL_PATHS := {
 	"male": "res://assets/anatomy/open_anatomy_3d/anatomy-male.glb",
 	"female": "res://assets/anatomy/open_anatomy_3d/anatomy-female.glb"
 }
-const SYSTEM_IDS := ["skin", "skeleton", "muscles", "organs", "vessels", "nerves", "lymphatic", "sensory"]
+const SYSTEM_IDS := ["skin", "skeleton", "muscles", "organs", "vessels", "nerves", "lymphatic", "sensory", "cardiovascular", "respiratory", "digestive", "urinary", "reproductive", "endocrine"]
 
 var pivot: Node3D
 var camera: Camera3D
@@ -268,7 +268,19 @@ func _external_layer_id(source_id: String) -> String:
 		"muscular", "muscular_system":
 			return "muscles"
 		"cardiovascular", "circulatory", "hematologic", "blood":
+			return "cardiovascular"
+		"vessels", "blood_vessels":
 			return "vessels"
+		"respiratory", "respiratory_system":
+			return "respiratory"
+		"digestive", "digestive_system":
+			return "digestive"
+		"urinary", "urinary_system", "renal":
+			return "urinary"
+		"reproductive", "reproductive_system":
+			return "reproductive"
+		"endocrine", "endocrine_system":
+			return "endocrine"
 		"nervous", "nervous_system":
 			return "nerves"
 		"sensory", "sensory_system":
@@ -373,12 +385,15 @@ func _anatomy_material(key: String, system_id: String) -> StandardMaterial3D:
 		"lymphatic":
 			color = Color("#7ea77a")
 			material.roughness = 0.68
-		"vessels":
+		"vessels", "cardiovascular":
 			if lower_key.contains("vein") or lower_key.contains("vena"):
 				color = Color("#426fa8")
 			else:
 				color = Color("#b83c43")
 			material.roughness = 0.48
+		"respiratory", "digestive", "urinary", "reproductive", "endocrine":
+			color = _organ_color(lower_key)
+			material.roughness = 0.66
 		"sensory":
 			color = Color("#9d8aab")
 			material.roughness = 0.6
