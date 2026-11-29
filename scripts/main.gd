@@ -550,11 +550,13 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		if names["es"].is_empty():
 			names["es"] = str(names["la"]) if not str(names["la"]).is_empty() else str(names["en"])
 		var display_name := str(names["es"])
+		var base_detail_key := _find_matching_local_detail_key(names)
 		external_entries.append({
 			"key": str(source_entry.get("key", source_entry.get("organ_id", ""))),
 			"names": names,
 			"label": display_name,
 			"translation_status": translation_status,
+			"base_detail_key": base_detail_key,
 			"system": str(source_entry.get("system_id", source_entry.get("system", ""))),
 			"atlas_system_id": str(source_entry.get("system_id", source_entry.get("system", ""))),
 			"sex": mode,
@@ -573,6 +575,41 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		viewer.load_external_atlas(atlas_id)
 	_apply_depth_step(0)
 	_refresh_list()
+
+func _normalized_name_tokens(value: String) -> String:
+	var normalized := value.to_lower()
+	for character in ["(", ")", "[", "]", ",", ".", "-", "_", "/"]:
+		normalized = normalized.replace(character, " ")
+	while normalized.contains("  "):
+		normalized = normalized.replace("  ", " ")
+	var tokens := normalized.strip_edges().split(" ", false)
+	tokens.sort()
+	return " ".join(PackedStringArray(tokens))
+
+func _find_matching_local_detail_key(names: Dictionary) -> String:
+	if catalog == null:
+		return ""
+	var candidates := [
+		str(names.get("en", "")),
+		str(names.get("es", "")),
+		str(names.get("la", ""))
+	]
+	for candidate in candidates:
+		var normalized_candidate := _normalized_name_tokens(candidate)
+		if normalized_candidate.is_empty():
+			continue
+		for local_entry in catalog.entries:
+			var local_names: Dictionary = local_entry.get("names", {})
+			for local_name in [
+				str(local_names.get("en", "")),
+				str(local_names.get("es", "")),
+				str(local_names.get("la", ""))
+			]:
+				if normalized_candidate == _normalized_name_tokens(local_name):
+					var local_key := str(local_entry.get("key", ""))
+					if not catalog.get_detail(local_key).is_empty():
+						return local_key
+	return ""
 
 func _find_external_entry(key: String) -> Dictionary:
 	for entry in external_entries:
@@ -851,7 +888,10 @@ func _update_external_detail(entry: Dictionary) -> void:
 	output += "[b]Atribución de modelos y mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
 	if translation_status == "ta2_cc_by_sa_4_0":
 		output += "\\n[b]Atribución de la nomenclatura TA2:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_attribution", "Z-Anatomy Terminologia Anatomica 2 (TA2.csv), CC BY-SA 4.0.")))
-	var local_detail := catalog.get_detail(str(entry.get("key", "")))
+	var local_detail_key := str(entry.get("base_detail_key", ""))
+	if local_detail_key.is_empty():
+		local_detail_key = str(entry.get("key", ""))
+	var local_detail := catalog.get_detail(local_detail_key)
 	if not local_detail.is_empty():
 		output += "\n\n[b]Ficha anatómica ampliada[/b]\n"
 		output += _escape_bbcode(str(local_detail.get("description", "")))
