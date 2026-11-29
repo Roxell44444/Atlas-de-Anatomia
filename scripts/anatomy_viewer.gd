@@ -8,7 +8,7 @@ const MODEL_PATHS := {
 	"male": "res://assets/anatomy/open_anatomy_3d/anatomy-male.glb",
 	"female": "res://assets/anatomy/open_anatomy_3d/anatomy-female.glb"
 }
-const SYSTEM_IDS := ["skin", "skeleton", "muscles", "organs", "vessels", "nerves", "lymphatic"]
+const SYSTEM_IDS := ["skin", "skeleton", "muscles", "organs", "vessels", "nerves", "lymphatic", "sensory"]
 
 var pivot: Node3D
 var camera: Camera3D
@@ -116,7 +116,16 @@ func load_external_atlas(atlas_id: String) -> bool:
 	catalog_keys.clear()
 	source_system_by_key.clear()
 	external_node_to_key.clear()
-	var catalog_path := "res://data/external_atlas_catalog_male_zanatomy.json" if atlas_id == "z_anatomy_male" else "res://data/external_atlas_catalog_female_hra.json"
+	var catalog_paths := {
+		"z_anatomy_male": "res://data/external_atlas_catalog_male_zanatomy.json",
+		"hubmap_hra_female": "res://data/external_atlas_catalog_female_hra.json",
+		"hra_v12_male": "res://data/external_atlas_catalog_hra_v12_male.json",
+		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json"
+	}
+	if not catalog_paths.has(atlas_id):
+		model_status_changed.emit("No se reconoce el identificador del atlas externo.", false)
+		return false
+	var catalog_path := str(catalog_paths[atlas_id])
 	if not FileAccess.file_exists(catalog_path):
 		model_status_changed.emit("No se encontró el índice del atlas externo.", false)
 		return false
@@ -258,10 +267,12 @@ func _external_layer_id(source_id: String) -> String:
 			return "skeleton"
 		"muscular", "muscular_system":
 			return "muscles"
-		"cardiovascular", "circulatory":
+			"cardiovascular", "circulatory", "hematologic", "blood":
 			return "vessels"
 		"nervous", "nervous_system":
 			return "nerves"
+		"sensory", "sensory_system":
+			return "sensory"
 		"integumentary", "integumentary_system":
 			return "skin"
 		"lymphatic", "lymphatic_immune", "immune":
