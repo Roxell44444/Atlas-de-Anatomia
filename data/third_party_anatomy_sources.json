@@ -13,7 +13,7 @@
       "source_repository": "https://github.com/Nurkan1/Anatria-3D",
       "source_path": "public/anatomy",
       "manifest_url": "https://raw.githubusercontent.com/Nurkan1/Anatria-3D/main/public/anatomy/manifest.json",
-      "status": "source_verified; staged separately; not yet activated in the viewer",
+      "status": "source_verified; bundled in Android APK as offline archive; runtime extraction and on-device QA pending",
       "license_notice_url": "https://raw.githubusercontent.com/Nurkan1/Anatria-3D/main/public/anatomy/NOTICE",
       "license_file_url": "https://raw.githubusercontent.com/Nurkan1/Anatria-3D/main/public/anatomy/LICENSE",
       "models": [
@@ -97,7 +97,7 @@
       "manifest_git_blob_sha1": "04ec7ca15a4ab7f4a8a6783b5b0cdf4a50c36faa",
       "license_notice_url": "https://raw.githubusercontent.com/Nurkan1/Anatria-3D/main/public/anatomy/NOTICE",
       "license_file_url": "https://raw.githubusercontent.com/Nurkan1/Anatria-3D/main/public/anatomy/LICENSE",
-      "status": "source_verified; staged separately; not yet activated in the viewer",
+      "status": "source_verified; bundled in Android APK as offline archive; runtime extraction and on-device QA pending",
       "models": [
         [
           "cardiovascular_female.glb",
