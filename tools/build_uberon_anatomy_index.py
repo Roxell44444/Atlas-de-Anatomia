@@ -149,7 +149,7 @@ def enrich_entries(entries: list[dict], terms: dict[str, dict], primary, synonym
             continue
         names = entry.get("names", {}) if isinstance(entry.get("names", {}), dict) else {}
         labels = [
-            str(names.get("en", entry.get("name_en", entry.get("label", ""))),
+            str(names.get("en", entry.get("name_en", entry.get("label", "")))),
             str(names.get("la", entry.get("ta2_latin", ""))),
         ]
         term_id = resolve_term(labels, primary, synonyms)
