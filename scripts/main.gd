@@ -13,7 +13,13 @@ const DEPTH_STEPS := [
 	{"label": "Vasos sanguíneos", "system": "vessels", "available": true},
 	{"label": "Sistema linfático", "system": "lymphatic", "available": true},
 	{"label": "Nervios", "system": "nerves", "available": true},
-	{"label": "Órganos de los sentidos", "system": "sensory", "available": true}
+	{"label": "Órganos de los sentidos", "system": "sensory", "available": true},
+	{"label": "Sistema cardiovascular", "system": "cardiovascular", "available": true},
+	{"label": "Sistema respiratorio", "system": "respiratory", "available": true},
+	{"label": "Sistema digestivo", "system": "digestive", "available": true},
+	{"label": "Sistema urinario", "system": "urinary", "available": true},
+	{"label": "Sistema reproductor", "system": "reproductive", "available": true},
+	{"label": "Sistema endocrino", "system": "endocrine", "available": true}
 ]
 
 var depth_step_index := 0
@@ -259,7 +265,13 @@ func _build_interface() -> void:
 		["vessels", "Vasos", false],
 		["lymphatic", "Linfático", false],
 		["nerves", "Nervios", false],
-		["sensory", "Sentidos", false]
+		["sensory", "Sentidos", false],
+		["cardiovascular", "Cardiovascular", false],
+		["respiratory", "Respiratorio", false],
+		["digestive", "Digestivo", false],
+		["urinary", "Urinario", false],
+		["reproductive", "Reproductor", false],
+		["endocrine", "Endocrino", false]
 	]
 	for spec in layer_specs:
 		var toggle := CheckButton.new()
@@ -355,7 +367,7 @@ func _build_interface() -> void:
 	depth_previous.pressed.connect(func(): _apply_depth_step(depth_step_index - 1))
 	depth_controls.add_child(depth_previous)
 	depth_status_label = Label.new()
-	depth_status_label.text = "Capa 1 de 9 · Piel"
+	depth_status_label.text = "Capa 1 de 16 · Piel"
 	depth_status_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	depth_status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	depth_status_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
@@ -689,7 +701,13 @@ func _apply_default_layers() -> void:
 		"vessels": false,
 		"lymphatic": false,
 		"nerves": false,
-		"sensory": false
+		"sensory": false,
+		"cardiovascular": false,
+		"respiratory": false,
+		"digestive": false,
+		"urinary": false,
+		"reproductive": false,
+		"endocrine": false
 	}
 	for system_id in defaults:
 		var enabled: bool = defaults[system_id]
