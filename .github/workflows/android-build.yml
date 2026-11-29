@@ -117,13 +117,20 @@ jobs:
       - name: Validate imported male and female anatomy models
         run: godot --headless --path . --script res://tests/validate_runtime.gd
 
-      - name: Keep optional external atlas packs out of the install APK
+      - name: Bundle complete external atlases inside the offline Android installation
         shell: bash
         run: |
+          set -euo pipefail
+          mkdir -p assets/offline_packs
+          cp build/model-packs/z_anatomy_male.zip assets/offline_packs/
+          cp build/model-packs/hubmap_hra_female.zip assets/offline_packs/
+          # Keep only the compressed, license-preserving packages in the APK.
+          # The GLBs remain separate inside each ZIP and are extracted to user://
+          # on first use, avoiding duplicate copies in the install package.
           rm -rf assets/external_atlases .godot/imported
           godot --headless --editor --path . --import
 
-      - name: Validate optional atlas download, ZIP extraction and runtime GLTF loading
+      - name: Validate every bundled offline atlas model and license
         run: godot --headless --path . --script res://tests/validate_pack_download.gd
 
       - name: Run project startup validation
