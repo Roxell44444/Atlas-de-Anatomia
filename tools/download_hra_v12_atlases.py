@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "data" / "hra_v12_assets_manifest.json"
 MAPPING = ROOT / "data" / "hra_v12_model_mapping.csv"
 TA2 = ROOT / "data" / "ta2_spanish_terms.json"
-LICENSE_PATH = Path("build/hra_v12/LICENSE")
+LICENSE_PATH = ROOT / "build" / "hra_v12" / "LICENSE"
 WORK = ROOT / "build" / "hra_v12"
 PACKS = ROOT / "build" / "model-packs"
 RUNTIME_DIR = ROOT / "assets" / "hra_v12_models"
@@ -135,10 +135,10 @@ def infer_system(model_name: str, node_name: str, label: str) -> str:
         return "reproductive"
     if any(x in value for x in ("intestin", "colon", "liver", "pancrea", "biliary", "gallbladder", "duoden", "digestive")):
         return "digestive"
-    if any(x in value for x in ("eye", "retina", "optic", "cornea", "eyelid", "orbit")):
-        return "sensory"
     if any(x in value for x in ("spinal_cord", "nerv", "brain", "cerebr")):
         return "nervous"
+    if any(x in value for x in ("eye", "retina", "optic", "cornea", "eyelid", "orbit")):
+        return "sensory"
     if any(x in value for x in ("muscle", "muscular")):
         return "muscular"
     if any(x in value for x in ("knee", "ligament", "vertebra", "pelvis", "skeletal", "bone", "cartilage")):
@@ -298,6 +298,8 @@ def main() -> None:
         "and other credited contributors. Source library and included models: CC BY 4.0. "
         "Structure mapping: ASCT+B 3D Models Mapping v1.2, Ellen M. Quardokus, Heidi Schlehlein, "
         "Bruce W. Herr II and Katy Börner, DOI 10.48539/HBM858.DNFV.736, CC BY 4.0. "
+        "Where present, Spanish terminology labels are cross-referenced from Z-Anatomy Terminologia Anatomica 2 "
+        "(TA2.csv), licensed CC BY-SA 4.0; see data/ta2_spanish_terms.json for its separate attribution. "
         "Allen Institute brain assets are excluded because their object metadata specifies separate terms of use. "
         "No original coordinate spaces have been merged; each GLB remains a source object in its own coordinate space."
     )
@@ -315,6 +317,11 @@ def main() -> None:
             "version": "1.2",
             "sex": sex,
             "license": "CC BY 4.0",
+            "model_license": "CC BY 4.0",
+            "mapping_license": "CC BY 4.0",
+            "terminology_license": "CC BY-SA 4.0 (applies only to Spanish labels derived from TA2)",
+            "terminology_source": "Z-Anatomy Terminologia Anatomica 2 (TA2.csv)",
+            "terminology_attribution": "Spanish anatomical terms cross-referenced from TA2.csv, Z-Anatomy, under CC BY-SA 4.0; see data/ta2_spanish_terms.json.",
             "attribution": notice,
             "mapping_doi": mapping_meta["doi"],
             "source_repository": manifest["source_repository"],
