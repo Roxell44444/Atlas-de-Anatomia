@@ -48,7 +48,7 @@ def quoted_value(line: str, prefix: str) -> str:
         return raw.replace(r"\n", " ").replace(r'\"', '"')
 
 
-def parse_obo(text: str) -> tuple[dict[str, dict], str]:
+def parse_obo(text: str) -> tuple[dict[str, dict], str, dict[str, str]]:
     terms: dict[str, dict] = {}
     current: dict | None = None
     version = ""
@@ -65,7 +65,7 @@ def parse_obo(text: str) -> tuple[dict[str, dict], str]:
             version = line.split(":", 1)[1].strip()
         elif line == "[Term]":
             save()
-            current = {"synonyms": [], "parents": [], "is_obsolete": False}
+            current = {"synonyms": [], "parents": [], "xrefs": [], "is_obsolete": False}
         elif line.startswith("["):
             save()
             current = None
@@ -80,6 +80,10 @@ def parse_obo(text: str) -> tuple[dict[str, dict], str]:
                 synonym = quoted_value(line, "synonym")
                 if synonym:
                     current["synonyms"].append(synonym)
+            elif line.startswith("xref: "):
+                xref = line[6:].strip().split()[0].replace("_", ":")
+                if xref.startswith(("FMA:", "UBERON:")):
+                    current["xrefs"].append(xref)
             elif line.startswith("is_a: "):
                 parent_id = line[6:].split("!", 1)[0].strip().split()[0]
                 if parent_id.startswith("UBERON:"):
@@ -91,7 +95,12 @@ def parse_obo(text: str) -> tuple[dict[str, dict], str]:
             elif line.startswith("is_obsolete: true"):
                 current["is_obsolete"] = True
     save()
-    return terms, version
+
+    xref_to_uberon: dict[str, str] = {}
+    for term_id, term in terms.items():
+        for xref in term.get("xrefs", []):
+            xref_to_uberon.setdefault(xref, term_id)
+    return terms, version, xref_to_uberon
 
 
 def build_alias_index(terms: dict[str, dict]) -> tuple[dict[str, list[str]], dict[str, list[str]]]:
@@ -141,7 +150,13 @@ def entries_for_source(path: Path) -> list[dict]:
     return data if isinstance(data, list) else data.get("structures", [])
 
 
-def enrich_entries(entries: list[dict], terms: dict[str, dict], primary, synonyms) -> dict[str, dict]:
+def enrich_entries(
+    entries: list[dict],
+    terms: dict[str, dict],
+    primary,
+    synonyms,
+    xref_to_uberon: dict[str, str],
+) -> dict[str, dict]:
     records: dict[str, dict] = {}
     for entry in entries:
         key = str(entry.get("key", entry.get("organ_id", ""))).strip()
@@ -152,7 +167,26 @@ def enrich_entries(entries: list[dict], terms: dict[str, dict], primary, synonym
             str(names.get("en", entry.get("name_en", entry.get("label", "")))),
             str(names.get("la", entry.get("ta2_latin", ""))),
         ]
-        term_id = resolve_term(labels, primary, synonyms)
+        source_ontology_id = str(entry.get("ontology_id", "")).strip().replace("_", ":")
+        source_representation = str(entry.get("representation_of", "")).strip()
+        term_id = ""
+        match_method = ""
+        direct_id = source_ontology_id
+        if not direct_id and source_representation:
+            match = re.search(r"(UBERON[:_]\d+|FMA[:_]\d+)", source_representation, flags=re.IGNORECASE)
+            if match:
+                direct_id = match.group(1).replace("_", ":").upper()
+        if direct_id.startswith("UBERON:") and direct_id in terms:
+            term_id = direct_id
+            match_method = "source_ontology_id"
+        elif direct_id.startswith("FMA:") and direct_id in xref_to_uberon:
+            term_id = xref_to_uberon[direct_id]
+            match_method = "fma_xref_to_uberon"
+        if not term_id:
+            term_id = resolve_term(labels, primary, synonyms)
+            if term_id:
+                match_method = "exact_label_or_synonym"
+
         if not term_id:
             continue
         term = terms[term_id]
@@ -169,13 +203,15 @@ def enrich_entries(entries: list[dict], terms: dict[str, dict], primary, synonym
             "label_en": term.get("name", ""),
             "definition_en": term.get("definition", ""),
             "parents": parents[:12],
+            "source_ontology_id": source_ontology_id,
+            "match_method": match_method,
         }
     return records
 
 
 def main() -> None:
     obo_text = fetch_ontology()
-    terms, version = parse_obo(obo_text)
+    terms, version, xref_to_uberon = parse_obo(obo_text)
     if len(terms) < 10_000:
         raise RuntimeError(f"UBERON contiene un número inesperado de términos activos: {len(terms)}")
     primary, synonyms = build_alias_index(terms)
@@ -190,7 +226,7 @@ def main() -> None:
     audit: dict[str, dict] = {}
     for atlas_id, path in sources.items():
         entries = entries_for_source(path)
-        matched = enrich_entries(entries, terms, primary, synonyms)
+        matched = enrich_entries(entries, terms, primary, synonyms, xref_to_uberon)
         atlas_records[atlas_id] = matched
         audit[atlas_id] = {
             "catalog_entries": len(entries),
@@ -207,7 +243,7 @@ def main() -> None:
                 "info_only_no_mesh", "anchor_only_no_independent_mesh"
             }
         ]
-        matched = enrich_entries(selected, terms, primary, synonyms)
+        matched = enrich_entries(selected, terms, primary, synonyms, xref_to_uberon)
         atlas_records[atlas_id] = matched
         audit[atlas_id] = {
             "catalog_entries": len(selected),
