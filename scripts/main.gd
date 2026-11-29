@@ -4,7 +4,18 @@ const AnatomyCatalogScript = preload("res://scripts/anatomy_catalog.gd")
 const AnatomyViewerScript = preload("res://scripts/anatomy_viewer.gd")
 const SAVE_PATH := "user://atlas_progress.cfg"
 const TUTOR_BACKEND_URL := ""
+const DEPTH_STEPS := [
+	{"label": "Piel", "system": "skin", "available": true},
+	{"label": "Tejido subcutáneo", "system": "", "available": false},
+	{"label": "Músculos", "system": "muscles", "available": true},
+	{"label": "Huesos y articulaciones", "system": "skeleton", "available": true},
+	{"label": "Órganos", "system": "organs", "available": true},
+	{"label": "Vasos sanguíneos", "system": "vessels", "available": true},
+	{"label": "Nervios", "system": "nerves", "available": true}
+]
 
+var depth_step_index := 0
+var depth_status_label: Label
 var catalog
 var viewer
 var mode := "male"
@@ -42,6 +53,7 @@ func _ready() -> void:
 		return
 	_populate_system_filter()
 	_set_mode(mode, false)
+	_apply_depth_step(0)
 	_refresh_list()
 	_create_tutor_window()
 
@@ -208,11 +220,11 @@ func _build_interface() -> void:
 	viewer_header.add_child(viewer_hint)
 
 	viewport = SubViewport.new()
-	viewport.size = Vector2i(720, 640)
+	viewport.size = Vector2i(720, 840)
 	viewport.own_world_3d = true
 	viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 	var viewport_container := SubViewportContainer.new()
-	viewport_container.custom_minimum_size = Vector2(0, 340)
+	viewport_container.custom_minimum_size = Vector2(0, 470)
 	viewport_container.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	viewport_container.stretch = true
 	viewport_container.clip_contents = true
@@ -308,6 +320,40 @@ func _build_interface() -> void:
 			viewer.set_selected_transparency(value)
 	)
 	transparency_row.add_child(transparency_slider)
+
+	var depth_panel := PanelContainer.new()
+	depth_panel.add_theme_stylebox_override("panel", _make_card_style(Color.WHITE, Color("#d9e4eb"), 14))
+	layout.add_child(depth_panel)
+	var depth_box := VBoxContainer.new()
+	depth_box.add_theme_constant_override("separation", 7)
+	depth_panel.add_child(depth_box)
+	var depth_title := Label.new()
+	depth_title.text = "EXPLORACIÓN POR PROFUNDIDAD"
+	depth_title.add_theme_font_size_override("font_size", 12)
+	depth_title.add_theme_color_override("font_color", Color("#22465a"))
+	depth_box.add_child(depth_title)
+	var depth_controls := HBoxContainer.new()
+	depth_controls.add_theme_constant_override("separation", 8)
+	depth_box.add_child(depth_controls)
+	var depth_previous := Button.new()
+	depth_previous.text = "Anterior"
+	depth_previous.custom_minimum_size = Vector2(88, 42)
+	_style_button(depth_previous, false)
+	depth_previous.pressed.connect(func(): _apply_depth_step(depth_step_index - 1))
+	depth_controls.add_child(depth_previous)
+	depth_status_label = Label.new()
+	depth_status_label.text = "Capa 1 de 7 · Piel"
+	depth_status_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	depth_status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	depth_status_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	depth_status_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	depth_controls.add_child(depth_status_label)
+	var depth_next := Button.new()
+	depth_next.text = "Siguiente"
+	depth_next.custom_minimum_size = Vector2(88, 42)
+	_style_button(depth_next, true)
+	depth_next.pressed.connect(func(): _apply_depth_step(depth_step_index + 1))
+	depth_controls.add_child(depth_next)
 
 	viewer = AnatomyViewerScript.new()
 	viewer.structure_selected.connect(_on_viewer_structure_selected)
@@ -532,6 +578,25 @@ func _set_mode(next_mode: String, save: bool) -> void:
 		_save_progress()
 	if save:
 		_save_progress()
+
+func _apply_depth_step(next_index: int) -> void:
+	if DEPTH_STEPS.is_empty():
+		return
+	depth_step_index = clampi(next_index, 0, DEPTH_STEPS.size() - 1)
+	var step: Dictionary = DEPTH_STEPS[depth_step_index]
+	var active_layer := str(step.get("system", ""))
+	var is_available := bool(step.get("available", false))
+	for system_id in layer_controls:
+		var enabled := is_available and str(system_id) == active_layer
+		var control := layer_controls[system_id] as CheckButton
+		control.set_pressed_no_signal(enabled)
+		if viewer != null:
+			viewer.set_system_visibility(str(system_id), enabled)
+	depth_status_label.text = "Capa " + str(depth_step_index + 1) + " de " + str(DEPTH_STEPS.size()) + " · " + str(step.get("label", ""))
+	if not is_available:
+		model_status.text = "La fuente 3D actual no proporciona una malla independiente del tejido subcutáneo. No se sustituye por geometría inventada."
+	elif viewer != null:
+		model_status.text = "Explorando capa: " + str(step.get("label", "")) + "."
 
 func _apply_default_layers() -> void:
 	var defaults := {
