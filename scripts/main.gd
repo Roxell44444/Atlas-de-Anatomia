@@ -11,6 +11,7 @@ const DEPTH_STEPS := [
 	{"label": "Huesos y articulaciones", "system": "skeleton", "available": true},
 	{"label": "Órganos", "system": "organs", "available": true},
 	{"label": "Vasos sanguíneos", "system": "vessels", "available": true},
+	{"label": "Sistema linfático", "system": "lymphatic", "available": true},
 	{"label": "Nervios", "system": "nerves", "available": true}
 ]
 
@@ -251,6 +252,7 @@ func _build_interface() -> void:
 		["muscles", "Músculos", false],
 		["organs", "Órganos", false],
 		["vessels", "Vasos", false],
+		["lymphatic", "Linfático", false],
 		["nerves", "Nervios", false]
 	]
 	for spec in layer_specs:
@@ -621,6 +623,7 @@ func _apply_default_layers() -> void:
 		"muscles": false,
 		"organs": false,
 		"vessels": false,
+		"lymphatic": false,
 		"nerves": false
 	}
 	for system_id in defaults:
