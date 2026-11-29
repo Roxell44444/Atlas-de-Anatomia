@@ -70,7 +70,9 @@ def main() -> None:
         models = atlas.get("models", [])
         assert atlas.get("license") == "CC BY 4.0"
         assert len(structures) >= 200, f"Catálogo HRA v1.2 inesperadamente pequeño: {atlas_id} ({len(structures)})"
-        assert len(models) >= 15, f"Faltan modelos GLB de referencia HRA v1.2: {atlas_id}"
+        assert len(models) >= 1, f"Falta el modelo unificado de referencia HRA v1.2: {atlas_id}"
+        unified_name = "VH_F_United.glb" if sex == "female" else "VH_M_United.glb"
+        assert unified_name in model_names, f"No se está usando el cuerpo de referencia unificado {unified_name}"
         keys = [str(item.get("key", "")) for item in structures]
         assert all(keys), f"Hay claves vacías en {atlas_id}"
         assert len(keys) == len(set(keys)), f"Claves repetidas en {atlas_id}"
