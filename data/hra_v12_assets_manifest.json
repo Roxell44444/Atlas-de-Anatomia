@@ -13,7 +13,8 @@
     "git_blob_sha1": "52ba2b45ea4f3d6d995424b5339ca098c37eec25",
     "doi": "https://doi.org/10.48539/HBM858.DNFV.736",
     "license": "CC BY 4.0",
-    "creators": "Ellen M. Quardokus; Heidi Schlehlein; Bruce W. Herr II; Katy Börner"
+    "creators": "Ellen M. Quardokus; Heidi Schlehlein; Bruce W. Herr II; Katy Börner",
+    "committed_path": "data/hra_v12_model_mapping.csv"
   },
   "attribution": "HuBMAP CCF 3D Reference Object Library v1.2, CC BY 4.0. Mapping: ASCT+B 3D Models Mapping v1.2 by Ellen M. Quardokus, Heidi Schlehlein, Bruce W. Herr II and Katy Börner, DOI 10.48539/HBM858.DNFV.736. Derived from Visible Human Male/Female and other credited contributors. All included GLB files are CC BY 4.0; Allen Institute brain models with separate terms are excluded from this package.",
   "excluded_models": [
@@ -732,5 +733,11 @@
       "git_blob_sha1": "3ffd6c93b80e8b4cd7a77c713458297c384b3ca5",
       "archive": false
     }
-  ]
+  ],
+  "license_file": {
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/main/LICENSE",
+    "size_bytes": 18657,
+    "git_blob_sha1": "da6ab6cc8f333d7e89a99812866df8f24374d47c"
+  }
 }
