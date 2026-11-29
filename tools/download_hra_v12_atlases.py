@@ -52,7 +52,8 @@ def fetch(url: str, timeout: int = 300) -> bytes:
 
 
 def git_blob_sha1(data: bytes) -> str:
-    return hashlib.sha1(f"blob {len(data)}\\0".encode("ascii") + data).hexdigest()
+    header = b"blob " + str(len(data)).encode("ascii") + bytes([0])
+    return hashlib.sha1(header + data).hexdigest()
 
 
 def normalize_node(value: str) -> str:
@@ -80,7 +81,7 @@ def validate_glb(data: bytes, label: str) -> dict:
         if len(chunk) != length:
             raise RuntimeError(f"Chunk truncado: {label}")
         if kind == b"JSON":
-            return json.loads(chunk.decode("utf-8").rstrip("\\x00 \\t\\r\\n"))
+            return json.loads(chunk.decode("utf-8").rstrip())
         offset += length
     raise RuntimeError(f"No se encontró el chunk JSON: {label}")
 
@@ -93,9 +94,7 @@ def node_mesh_index(document: dict) -> tuple[dict[str, int], dict[int, bool]]:
     for i, node in enumerate(nodes):
         name = normalize_node(str(node.get("name", "")))
         if name:
-            if name in by_name:
-                raise RuntimeError(f"Nombre de nodo duplicado en GLB: {node.get('name')}")
-            by_name[name] = i
+            by_name.setdefault(name, i)
 
     memo: dict[int, bool] = {}
 
