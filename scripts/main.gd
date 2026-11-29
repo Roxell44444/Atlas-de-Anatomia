@@ -487,6 +487,7 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		_populate_system_filter()
 		if viewer != null:
 			viewer.load_body(mode)
+		_apply_depth_step(0)
 		_refresh_list()
 		return
 	if (atlas_id == "z_anatomy_male" and mode != "male") or (atlas_id == "hubmap_hra_female" and mode != "female"):
@@ -495,6 +496,7 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		_populate_system_filter()
 		if viewer != null:
 			viewer.load_body(mode)
+		_apply_depth_step(0)
 		_refresh_list()
 		return
 	var path := "res://data/external_atlas_catalog_male_zanatomy.json" if atlas_id == "z_anatomy_male" else "res://data/external_atlas_catalog_female_hra.json"
@@ -530,6 +532,7 @@ func _load_selected_atlas(atlas_id: String) -> void:
 	_populate_system_filter()
 	if viewer != null:
 		viewer.load_external_atlas(atlas_id)
+	_apply_depth_step(0)
 	_refresh_list()
 
 func _find_external_entry(key: String) -> Dictionary:
@@ -566,6 +569,7 @@ func _set_mode(next_mode: String, save: bool) -> void:
 		else:
 			viewer.load_external_atlas(active_atlas_id)
 		_apply_default_layers()
+		_apply_depth_step(0)
 	_populate_system_filter()
 	_refresh_list()
 	if selected_key in visible_keys:
