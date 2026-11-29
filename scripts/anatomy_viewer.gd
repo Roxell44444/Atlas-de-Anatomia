@@ -19,6 +19,8 @@ var mesh_systems: Dictionary = {}
 var selected_key := ""
 var selected_meshes: Array[MeshInstance3D] = []
 var previous_overlays: Array[Material] = []
+var previous_transparency: Array[float] = []
+var visibility_snapshot: Dictionary = {}
 var highlight_material: StandardMaterial3D
 var yaw := 0.0
 var pitch := 0.0
@@ -272,6 +274,7 @@ func _mode_label(mode: String) -> String:
 
 func _clear_model() -> void:
 	_clear_selection()
+	visibility_snapshot.clear()
 	if is_instance_valid(current_model):
 		current_model.queue_free()
 	current_model = null
@@ -433,6 +436,7 @@ func select_structure(key: String) -> void:
 			continue
 		selected_meshes.append(mesh_instance)
 		previous_overlays.append(mesh_instance.material_overlay)
+		previous_transparency.append(mesh_instance.transparency)
 		mesh_instance.material_overlay = highlight_material
 	structure_selected.emit(key)
 
@@ -441,8 +445,11 @@ func _restore_selected_meshes() -> void:
 		var mesh_instance := selected_meshes[index]
 		if is_instance_valid(mesh_instance):
 			mesh_instance.material_overlay = previous_overlays[index]
+			if index < previous_transparency.size():
+				mesh_instance.transparency = previous_transparency[index]
 	selected_meshes.clear()
 	previous_overlays.clear()
+	previous_transparency.clear()
 
 func _clear_selection() -> void:
 	_restore_selected_meshes()
@@ -461,6 +468,64 @@ func set_system_visibility(system_id: String, enabled: bool) -> void:
 			for child in mesh_instance.get_children():
 				if child is StaticBody3D:
 					(child as StaticBody3D).collision_layer = 1 if enabled else 0
+
+func hide_selected_structure() -> bool:
+	if selected_key.is_empty() or not meshes_by_key.has(selected_key):
+		return false
+	_restore_selected_meshes()
+	for value in meshes_by_key[selected_key]:
+		var mesh_instance := value as MeshInstance3D
+		if mesh_instance == null:
+			continue
+		mesh_instance.visible = false
+		for child in mesh_instance.get_children():
+			if child is StaticBody3D:
+				(child as StaticBody3D).collision_layer = 0
+	return true
+
+func isolate_structure(key: String) -> bool:
+	if key.is_empty() or not meshes_by_key.has(key):
+		return false
+	restore_structure_visibility()
+	visibility_snapshot.clear()
+	for mesh_key in meshes_by_key:
+		for value in meshes_by_key[mesh_key]:
+			var mesh_instance := value as MeshInstance3D
+			if mesh_instance == null or not is_instance_valid(mesh_instance):
+				continue
+			var instance_id := mesh_instance.get_instance_id()
+			if visibility_snapshot.has(instance_id):
+				continue
+			visibility_snapshot[instance_id] = {
+				"mesh": mesh_instance,
+				"visible": mesh_instance.visible
+			}
+			var show_mesh := str(mesh_key) == key
+			mesh_instance.visible = show_mesh
+			for child in mesh_instance.get_children():
+				if child is StaticBody3D:
+					(child as StaticBody3D).collision_layer = 1 if show_mesh else 0
+	select_structure(key)
+	return true
+
+func restore_structure_visibility() -> void:
+	for instance_id in visibility_snapshot:
+		var snapshot: Dictionary = visibility_snapshot[instance_id]
+		var mesh_instance := snapshot.get("mesh") as MeshInstance3D
+		if mesh_instance == null or not is_instance_valid(mesh_instance):
+			continue
+		var was_visible := bool(snapshot.get("visible", true))
+		mesh_instance.visible = was_visible
+		for child in mesh_instance.get_children():
+			if child is StaticBody3D:
+				(child as StaticBody3D).collision_layer = 1 if was_visible else 0
+	visibility_snapshot.clear()
+
+func set_selected_transparency(amount: float) -> void:
+	var alpha := clampf(amount, 0.0, 0.85)
+	for mesh_instance in selected_meshes:
+		if is_instance_valid(mesh_instance):
+			mesh_instance.transparency = alpha
 
 func _unhandled_input(event: InputEvent) -> void:
 	if camera == null or current_model == null:
