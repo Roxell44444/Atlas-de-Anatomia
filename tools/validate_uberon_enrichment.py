@@ -18,7 +18,11 @@ def main() -> None:
     assert data.get("source_version")
     assert data.get("source_url", "").startswith("https://")
     records = data.get("atlas_records", {})
-    expected = {"z_anatomy_male", "hubmap_hra_female", "base_male", "base_female"}
+    expected = {
+        "z_anatomy_male", "hubmap_hra_female",
+        "hra_v12_male", "hra_v12_female",
+        "base_male", "base_female"
+    }
     assert expected.issubset(records.keys()), "Faltan índices de atlas en la salida UBERON."
     total = 0
     for atlas_id in expected:
