@@ -68,6 +68,7 @@ def main() -> None:
         atlas = read_json(atlas_path)
         structures = atlas.get("structures", [])
         models = atlas.get("models", [])
+        model_names = set(models)
         assert atlas.get("license") == "CC BY 4.0"
         assert len(structures) >= 200, f"Catálogo HRA v1.2 inesperadamente pequeño: {atlas_id} ({len(structures)})"
         assert len(models) >= 1, f"Falta el modelo unificado de referencia HRA v1.2: {atlas_id}"
@@ -76,7 +77,6 @@ def main() -> None:
         keys = [str(item.get("key", "")) for item in structures]
         assert all(keys), f"Hay claves vacías en {atlas_id}"
         assert len(keys) == len(set(keys)), f"Claves repetidas en {atlas_id}"
-        model_names = set(models)
         assert all(str(item.get("mesh_file", "")) in model_names for item in structures), (
             f"Una estructura de {atlas_id} apunta a un GLB que no está en el paquete."
         )
