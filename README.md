@@ -8,6 +8,7 @@ Atlas anatómico educativo e interactivo, Android primero, desarrollado con Godo
 - Interfaz en español rediseñada para móvil vertical: navegación en una sola columna, tarjetas claras, controles táctiles amplios, selector masculino/femenino y búsqueda visible.
 - Identidad visual propia: icono vectorial principal y capas adaptativas de Android (fondo, primer plano y monocromo), generadas a PNG de alta resolución durante CI.
 - Visor 3D con giro de 360°, inclinación, zoom, selección táctil y resaltado. Permite ocultar o aislar una estructura, restaurar la visibilidad previa y ajustar su transparencia.
+- Exploración guiada por profundidad con pasos de piel, tejido subcutáneo, músculos, esqueleto, órganos, vasos y nervios. El paso subcutáneo se identifica expresamente como no disponible cuando la fuente no proporciona una malla independiente; no se inventa geometría.
 - Materiales diferenciados por piel, huesos, músculos, órganos (tinte por órgano cuando la clave lo permite), vasos y nervios. La piel se muestra por defecto y los sistemas profundos se activan como capas. Es una paleta anatómica base, no texturas fotográficas ni una sustitución de modelos médicos especializados.
 - Filtros por sistema y controles de visibilidad de piel, esqueleto, músculos, órganos, vasos y nervios.
 - Índice local con 263 entradas: 147 entradas originales de Open Anatomy 3D y 116 entradas informativas adicionales sin malla 3D, con nombres en español e inglés, claves estables y cobertura organizada en 13 categorías de sistemas.
