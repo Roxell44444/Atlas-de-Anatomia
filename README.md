@@ -54,15 +54,16 @@ La instalación Android incluye los paquetes completos de Z-Anatomy y HuBMAP den
 
 ## Atlas externos y licencias independientes
 
-Se incorporó un registro verificable de cinco fuentes externas en `data/third_party_anatomy_sources.json` y su análisis en `docs/LICENCIAS_Y_MODELOS_3D_EXTERNOS.md`:
+Se incorporó un registro verificable de seis fuentes externas en `data/third_party_anatomy_sources.json` y su análisis en `docs/LICENCIAS_Y_MODELOS_3D_EXTERNOS.md`:
 
 - Z-Anatomy / BodyParts3D: 3.478 estructuras masculinas, 13 GLB por sistema, CC BY-SA 4.0.
 - HuBMAP / Human Reference Atlas: 264 estructuras del tronco femenino, siete GLB por sistema, CC BY 4.0. No es un cuerpo femenino completo.
 - VOXEL-MAN / Visible Human Male: 232 objetos de torso, CC BY 4.0; la fuente original es un volumen TIFF etiquetado, no una malla lista para importar.
 - BoneHub / Visible Human Female: fuente CC BY 4.0 con 143 huesos individuales derivados de CT. La rama `visible-human-female-bones` prepara un GLB con cada hueso como nodo seleccionable y un ZIP offline independiente. No incluye tejidos blandos y documenta las ausencias de la fuente.
+- BoneHub / Visible Human Male: fuente CC BY 4.0 con 142 huesos individuales derivados de CT; cada hueso tendrá su propio nodo seleccionable en un paquete offline separado.
 - Visible Human Female / Andreassen et al.: 76 músculos de cadera, muslo y pierna, CC BY 4.0. Se extraen de dos chunks publicados con hashes fijados y se convierten en un GLB de 76 nodos. Esta referencia muscular permanece separada: no está registrada al esqueleto BoneHub ni al HRA v1.2.
 
-El selector del visor permite elegir el modelo base, Z-Anatomy masculino, HuBMAP femenino, HRA v1.2 de ambos sexos y, en la rama de integración, dos atlas femeninos adicionales: 143 huesos BoneHub y 76 músculos de miembro inferior. Los catálogos externos se pueden buscar y filtrar por sistema; cada estructura enlaza con el nombre del nodo 3D del modelo de origen. Los paquetes completos están incluidos en la instalación y se extraen localmente. El visor conserva los materiales originales de estos atlas y centra automáticamente el modelo.
+El selector del visor permite elegir el modelo base, Z-Anatomy masculino, HuBMAP femenino, HRA v1.2 de ambos sexos y, en la rama de integración, tres atlas adicionales: 142 huesos masculinos BoneHub, 143 huesos femeninos BoneHub y 76 músculos femeninos del miembro inferior. Los catálogos externos se pueden buscar y filtrar por sistema; cada estructura enlaza con el nombre del nodo 3D del modelo de origen. Los paquetes completos están incluidos en la instalación y se extraen localmente. El visor conserva los materiales originales de estos atlas y centra automáticamente el modelo.
 
 Los paquetes completos están publicados también en la rama `atlas-model-assets` y se incluyen dentro de la APK para funcionamiento offline:
 - Z-Anatomy masculino: 3.478 estructuras, 13 GLB por sistema, paquete ZIP de aproximadamente 88,9 MB, CC BY-SA 4.0.
@@ -117,8 +118,8 @@ La instalación Android validada previamente incluye cuatro paquetes offline sep
 ## Estado y límites actuales
 
 - El proyecto Godot y su interfaz inicial ya están en el repositorio.
-- Los modelos base masculino y femenino y los paquetes externos Z-Anatomy, HuBMAP y HRA CCF v1.2 para ambos sexos se incluyen en la APK validada anteriormente. Los paquetes nuevos BoneHub (143 huesos) y Visible Human Female Muscles (76 músculos) están en la rama de integración y pendientes de CI. La aplicación extrae cada paquete de forma local al seleccionarlo por primera vez.
-- La prueba de CI confirmó 128 estructuras seleccionables del modelo base masculino y 133 del femenino, además de la correspondencia de los 3.478 nodos Z-Anatomy y los 264 nodos HuBMAP con geometría 3D. La nueva rama añade validación reproducible de dos paquetes femeninos: 143 huesos y 76 músculos individuales; ambos siguen pendientes de ejecución CI.
+- Los modelos base masculino y femenino y los paquetes externos Z-Anatomy, HuBMAP y HRA CCF v1.2 para ambos sexos se incluyen en la APK validada anteriormente. Los paquetes nuevos BoneHub (142 huesos masculinos y 143 femeninos) y Visible Human Female Muscles (76 músculos) están en la rama de integración y pendientes de CI. La aplicación extrae cada paquete de forma local al seleccionarlo por primera vez.
+- La prueba de CI confirmó 128 estructuras seleccionables del modelo base masculino y 133 del femenino, además de la correspondencia de los 3.478 nodos Z-Anatomy y los 264 nodos HuBMAP con geometría 3D. La nueva rama añade validación reproducible de tres atlas: 142 huesos masculinos, 143 femeninos y 76 músculos femeninos; todos siguen pendientes de ejecución CI.
 - La prueba offline comprueba que los ZIP integrados existan en `res://`, que contengan todos los GLB requeridos y sus licencias, y que Godot pueda reconstruir las escenas sin solicitar archivos por internet.
 - APK Android de depuración generada y validada por CI el 26 de noviembre de 2026: ejecución [45896481734](https://github.com/Roxell44444/Atlas-de-Anatomia/actions/runs/45896481734), artefacto `atlas-anatomia-android-debug`, APK de aproximadamente 90 MB. El artefacto temporal se conserva durante 14 días.
 - Hay 103 fichas profundas con fuente y atribución CC BY 4.0: 25 iniciales, 19 de la ampliación general y 59 nuevas del sistema muscular y los sentidos. Se incorporaron fichas para los grupos musculares indexados (50 de 51 entradas) y para las 9 entradas sensoriales actuales. El suelo pélvico continúa pendiente de una fuente compatible. Los términos de nomenclatura y ontología no se cuentan como fichas completas.
