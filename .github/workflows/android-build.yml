@@ -34,10 +34,15 @@ jobs:
           node-version: "22"
 
       - name: Install model conversion dependencies
-        run: npm install --ignore-scripts
+        run: |
+          npm install --ignore-scripts
+          python -m pip install trimesh==4.11.1 numpy
 
       - name: Build expanded HRA v1.2 male and female reference atlases
         run: python tools/download_hra_v12_atlases.py
+
+      - name: Build real female Visible Human bone meshes
+        run: python tools/download_visible_human_female_bones.py
 
       - name: Validate offline catalog, detailed fiches and Spanish TA2 nomenclature
         run: python tools/validate_catalog.py
@@ -81,6 +86,7 @@ jobs:
           - z_anatomy_male.zip: Z-Anatomy / BodyParts3D, CC BY-SA 4.0.
           - hubmap_hra_female.zip: HuBMAP / Human Reference Atlas, CC BY 4.0.
           - hra_v12_male.zip and hra_v12_female.zip: HuBMAP CCF HRA v1.2 reference object library, CC BY 4.0; Allen Institute brain assets are excluded.
+          - visible_human_female_bones.zip: BoneHub Visible Human Female, 143 individual bone meshes, CC BY 4.0.
           
           Cada paquete incluye los avisos de licencia y atribución originales.
           EOF
@@ -142,6 +148,7 @@ jobs:
           cp build/model-packs/hubmap_hra_female.zip assets/offline_packs/
           cp build/model-packs/hra_v12_male.zip assets/offline_packs/
           cp build/model-packs/hra_v12_female.zip assets/offline_packs/
+          cp build/model-packs/visible_human_female_bones.zip assets/offline_packs/
           # Keep only the compressed, license-preserving packages in the APK.
           # The GLBs remain separate inside each ZIP and are extracted to user://
           # on first use, avoiding duplicate copies in the install package.
