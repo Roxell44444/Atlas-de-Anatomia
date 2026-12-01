@@ -1,10 +1,10 @@
 {
   "_metadata": {
-    "schema_version": "1.5",
+    "schema_version": "1.6",
     "language": "es",
-    "status": "expanded_muscular_and_sensory_douglas_college_cc_by_4_0_paraphrases",
+    "status": "expanded_cardio_urinary_endocrine_lymphatic_reproductive_douglas_college_cc_by_4_0_paraphrases",
     "commercial_use_clearance_required": true,
-    "note": "Paráfrasis originales en español con licencia de la fuente y atribución visibles. Esta versión incorpora 50 fichas del sistema muscular y 9 fichas de órganos de los sentidos. El suelo pélvico permanece pendiente de una fuente detallada compatible con la licencia de distribución. Las imágenes y figuras no se reutilizan."
+    "note": "Se incorporan 68 fichas nuevas: 29 cardiovasculares, 10 urinarias, 4 endocrinas, 7 linfáticas/inmunitarias y 18 reproductivas. Son paráfrasis originales en español con atribución CC BY 4.0. Una ficha informativa no implica geometría 3D. Se mantiene pendiente el suelo pélvico muscular por falta de fuente detallada compatible; no se reutilizan imágenes."
   },
   "heart": {
     "id": "heart",
@@ -6045,5 +6045,3760 @@
       "tongue",
       "nasal_cavity"
     ]
+  },
+  "aorta": {
+    "id": "aorta",
+    "names": {
+      "es": "Aorta",
+      "la": "",
+      "en": "Aorta"
+    },
+    "description": "Arteria principal de salida de la circulación sistémica.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Nace del ventrículo izquierdo y recorre mediastino y abdomen.",
+          "Se divide en aorta ascendente, arco y aorta descendente torácica y abdominal."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Del arco nacen tronco braquiocefálico, carótida común izquierda y subclavia izquierda; la porción abdominal emite ramas viscerales y parietales.",
+          "La raíz contiene la válvula aórtica y los orígenes coronarios; termina en las ilíacas comunes."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Distribuye sangre oxigenada a presión hacia tejidos y órganos.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Corazón, Arterias coronarias, Arterias del tórax, Arterias del abdomen.",
+          "La raíz contiene la válvula aórtica y los orígenes coronarios; termina en las ilíacas comunes."
+        ]
+      }
+    ],
+    "related_structures": [
+      "heart",
+      "coronary_arteries",
+      "arteries_thorax",
+      "arteries_abdomen",
+      "arteries_pelvis"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "arteries_thorax": {
+    "id": "arteries_thorax",
+    "names": {
+      "es": "Arterias del tórax",
+      "la": "",
+      "en": "Arteries — Chest"
+    },
+    "description": "Red arterial de la pared torácica y varias estructuras mediastínicas.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se distribuye por espacios intercostales y regiones anterior, lateral y posterior del tórax.",
+          "Incluye arterias intercostales, torácica interna y ramas bronquiales, esofágicas y mediastínicas."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Las intercostales posteriores nacen principalmente de la aorta torácica; la torácica interna desciende junto al esternón.",
+          "Sus ramas acompañan espacios intercostales y estructuras mediastínicas; se distingue del circuito pulmonar."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Irriga pared torácica, músculos, costillas y parte de las vísceras del tórax.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Aorta, Arterias del abdomen, Venas del tórax.",
+          "Sus ramas acompañan espacios intercostales y estructuras mediastínicas; se distingue del circuito pulmonar."
+        ]
+      }
+    ],
+    "related_structures": [
+      "aorta",
+      "arteries_abdomen",
+      "veins_thorax"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "arteries_abdomen": {
+    "id": "arteries_abdomen",
+    "names": {
+      "es": "Arterias del abdomen",
+      "la": "",
+      "en": "Arteries — Abdomen"
+    },
+    "description": "Ramas arteriales que distribuyen sangre desde la aorta abdominal a vísceras y pared abdominal.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se encuentran en el retroperitoneo y en la cavidad abdominal.",
+          "Incluyen tronco celíaco, mesentéricas superior e inferior, renales, gonadales y ramas parietales."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Los troncos viscerales abastecen tubo digestivo y órganos asociados; las renales irrigan riñones y las ilíacas continúan hacia pelvis.",
+          "La distribución se organiza alrededor de aorta, riñones, páncreas, intestino y pelvis."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Mantienen el aporte sanguíneo a órganos abdominales y pared corporal.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Aorta, Arterias de la pelvis, Venas del abdomen, Vena porta hepática.",
+          "La distribución se organiza alrededor de aorta, riñones, páncreas, intestino y pelvis."
+        ]
+      }
+    ],
+    "related_structures": [
+      "aorta",
+      "arteries_pelvis",
+      "veins_abdomen",
+      "hepatic_portal_vein"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "arteries_head": {
+    "id": "arteries_head",
+    "names": {
+      "es": "Arterias de la cabeza y el cuello",
+      "la": "",
+      "en": "Arteries — Head & Neck"
+    },
+    "description": "Red arterial que irriga encéfalo, cara, cuero cabelludo y estructuras del cuello.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Asciende desde el tórax por carótidas comunes y arterias vertebrales.",
+          "Las carótidas se dividen en ramas interna y externa; las vertebrales se unen para formar la arteria basilar."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La carótida interna contribuye a circulación cerebral; la externa aporta ramas a cara y cuello; el sistema vertebrobasilar irriga regiones posteriores.",
+          "Las carótidas recorren la vaina carotídea y las vertebrales ascienden por forámenes transversos cervicales."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Aporta oxígeno y nutrientes a tejidos de cabeza y cuello.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Arteria carótida izquierda, Arteria carótida derecha, Arterias del tórax, Venas del tórax.",
+          "Las carótidas recorren la vaina carotídea y las vertebrales ascienden por forámenes transversos cervicales."
+        ]
+      }
+    ],
+    "related_structures": [
+      "carotid_l",
+      "carotid_r",
+      "arteries_thorax",
+      "veins_thorax"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "arteries_arm_l": {
+    "id": "arteries_arm_l",
+    "names": {
+      "es": "Arterias del brazo izquierdo",
+      "la": "",
+      "en": "Arteries — Left Arm"
+    },
+    "description": "Red arterial del miembro superior izquierdo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Continúa desde región subclavia hacia axila, brazo, antebrazo y mano izquierdo.",
+          "La secuencia principal es subclavia, axilar y braquial; esta última se divide en radial y ulnar."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Radial y ulnar forman arcos palmares y redes digitales que abastecen mano y dedos.",
+          "La subclavia izquierdo tiene distinto origen proximal a cada lado; los grandes trayectos distales son comparables."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Irriga músculos, huesos, articulaciones y piel del miembro superior izquierdo.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Aorta, Arterias del tórax, Arterias de la cabeza y el cuello.",
+          "La subclavia izquierdo tiene distinto origen proximal a cada lado; los grandes trayectos distales son comparables."
+        ]
+      }
+    ],
+    "related_structures": [
+      "aorta",
+      "arteries_thorax",
+      "arteries_head"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "arteries_arm_r": {
+    "id": "arteries_arm_r",
+    "names": {
+      "es": "Arterias del brazo derecho",
+      "la": "",
+      "en": "Arteries — Right Arm"
+    },
+    "description": "Red arterial del miembro superior derecho.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Continúa desde región subclavia hacia axila, brazo, antebrazo y mano derecho.",
+          "La secuencia principal es subclavia, axilar y braquial; esta última se divide en radial y ulnar."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Radial y ulnar forman arcos palmares y redes digitales que abastecen mano y dedos.",
+          "La subclavia derecho tiene distinto origen proximal a cada lado; los grandes trayectos distales son comparables."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Irriga músculos, huesos, articulaciones y piel del miembro superior derecho.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Aorta, Arterias del tórax, Arterias de la cabeza y el cuello.",
+          "La subclavia derecho tiene distinto origen proximal a cada lado; los grandes trayectos distales son comparables."
+        ]
+      }
+    ],
+    "related_structures": [
+      "aorta",
+      "arteries_thorax",
+      "arteries_head"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "arteries_leg_l": {
+    "id": "arteries_leg_l",
+    "names": {
+      "es": "Arterias de la pierna izquierda",
+      "la": "",
+      "en": "Arteries — Left Leg"
+    },
+    "description": "Red arterial del miembro inferior izquierdo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Desciende desde pelvis por muslo, fosa poplítea, pierna y pie izquierdo.",
+          "La ilíaca externa continúa como femoral; esta pasa a poplítea y se divide en ramas tibiales y fibulares."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La tibial anterior continúa como dorsal del pie; la tibial posterior contribuye a irrigación plantar.",
+          "La femoral pasa bajo ligamento inguinal; la poplítea se sitúa profunda en la fosa homónima."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Nutre músculos, huesos, articulaciones y piel de la extremidad izquierdo.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Arterias de la pelvis, Aorta.",
+          "La femoral pasa bajo ligamento inguinal; la poplítea se sitúa profunda en la fosa homónima."
+        ]
+      }
+    ],
+    "related_structures": [
+      "arteries_pelvis",
+      "aorta"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "arteries_leg_r": {
+    "id": "arteries_leg_r",
+    "names": {
+      "es": "Arterias de la pierna derecha",
+      "la": "",
+      "en": "Arteries — Right Leg"
+    },
+    "description": "Red arterial del miembro inferior derecho.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Desciende desde pelvis por muslo, fosa poplítea, pierna y pie derecho.",
+          "La ilíaca externa continúa como femoral; esta pasa a poplítea y se divide en ramas tibiales y fibulares."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La tibial anterior continúa como dorsal del pie; la tibial posterior contribuye a irrigación plantar.",
+          "La femoral pasa bajo ligamento inguinal; la poplítea se sitúa profunda en la fosa homónima."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Nutre músculos, huesos, articulaciones y piel de la extremidad derecho.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Arterias de la pelvis, Aorta.",
+          "La femoral pasa bajo ligamento inguinal; la poplítea se sitúa profunda en la fosa homónima."
+        ]
+      }
+    ],
+    "related_structures": [
+      "arteries_pelvis",
+      "aorta"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "arteries_pelvis": {
+    "id": "arteries_pelvis",
+    "names": {
+      "es": "Arterias de la pelvis",
+      "la": "",
+      "en": "Arteries — Pelvis"
+    },
+    "description": "Arterias que irrigan paredes y vísceras pélvicas.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se distribuyen por pelvis tras la bifurcación aórtica en ilíacas comunes.",
+          "Cada ilíaca común se divide en ilíaca interna y externa; la interna emite ramas viscerales y parietales."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La ilíaca externa continúa como femoral; la interna abastece vejiga, recto, órganos reproductores, región glútea y periné.",
+          "Sus ramas rodean órganos pélvicos y forman anastomosis regionales."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Aporta sangre a estructuras pélvicas y conecta la aorta con miembros inferiores.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Aorta, Arterias del abdomen, Arterias de la pierna izquierda, Arterias de la pierna derecha.",
+          "Sus ramas rodean órganos pélvicos y forman anastomosis regionales."
+        ]
+      }
+    ],
+    "related_structures": [
+      "aorta",
+      "arteries_abdomen",
+      "arteries_leg_l",
+      "arteries_leg_r",
+      "veins_pelvis"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "carotid_l": {
+    "id": "carotid_l",
+    "names": {
+      "es": "Arteria carótida izquierda",
+      "la": "",
+      "en": "Carotid Artery (L)"
+    },
+    "description": "Arteria carótida común izquierdo, vaso principal del cuello.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Asciende por el cuello dentro de la vaina carotídea, junto a la vena yugular interna.",
+          "Se bifurca habitualmente en carótida interna y externa; cerca de la división están seno y cuerpo carotídeos."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La carótida interna entra al cráneo; la externa emite ramas hacia cara, cuero cabelludo y cuello.",
+          "El nervio vago y la yugular interna acompañan su trayecto; la bifurcación suele ubicarse en cuello alto."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Transporta sangre desde el tórax hacia la cabeza.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Arterias de la cabeza y el cuello, Arterias del tórax, Venas del tórax.",
+          "El nervio vago y la yugular interna acompañan su trayecto; la bifurcación suele ubicarse en cuello alto."
+        ]
+      }
+    ],
+    "related_structures": [
+      "arteries_head",
+      "arteries_thorax",
+      "veins_thorax"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "carotid_r": {
+    "id": "carotid_r",
+    "names": {
+      "es": "Arteria carótida derecha",
+      "la": "",
+      "en": "Carotid Artery (R)"
+    },
+    "description": "Arteria carótida común derecho, vaso principal del cuello.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Asciende por el cuello dentro de la vaina carotídea, junto a la vena yugular interna.",
+          "Se bifurca habitualmente en carótida interna y externa; cerca de la división están seno y cuerpo carotídeos."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La carótida interna entra al cráneo; la externa emite ramas hacia cara, cuero cabelludo y cuello.",
+          "El nervio vago y la yugular interna acompañan su trayecto; la bifurcación suele ubicarse en cuello alto."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Transporta sangre desde el tórax hacia la cabeza.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Arterias de la cabeza y el cuello, Arterias del tórax, Venas del tórax.",
+          "El nervio vago y la yugular interna acompañan su trayecto; la bifurcación suele ubicarse en cuello alto."
+        ]
+      }
+    ],
+    "related_structures": [
+      "arteries_head",
+      "arteries_thorax",
+      "veins_thorax"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "coronary_arteries": {
+    "id": "coronary_arteries",
+    "names": {
+      "es": "Arterias coronarias",
+      "la": "",
+      "en": "Coronary Arteries"
+    },
+    "description": "Arterias derecha e izquierda que suministran sangre al músculo cardíaco.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Nacen de los senos aórticos, por encima de la válvula aórtica.",
+          "La coronaria izquierda suele dividirse en interventricular anterior y circunfleja; la derecha emite ramas marginales y, con frecuencia, interventricular posterior."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Sus ramas recorren surcos coronario e interventriculares y penetran el miocardio.",
+          "La dominancia coronaria depende del origen de la interventricular posterior y varía entre personas."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Aportan oxígeno y nutrientes al miocardio y al sistema de conducción.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Corazón, Aorta, Venas cardíacas.",
+          "La dominancia coronaria depende del origen de la interventricular posterior y varía entre personas."
+        ]
+      }
+    ],
+    "related_structures": [
+      "heart",
+      "aorta",
+      "coronary_veins"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "vena_cava_inferior": {
+    "id": "vena_cava_inferior",
+    "names": {
+      "es": "Vena cava inferior",
+      "la": "",
+      "en": "Inferior Vena Cava"
+    },
+    "description": "Gran tronco venoso que devuelve al corazón sangre de la mitad inferior del cuerpo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se forma por unión de venas ilíacas comunes y asciende retroperitonealmente a la derecha de la columna.",
+          "Recibe venas lumbares, renales y hepáticas antes de atravesar el diafragma."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Conduce sangre de miembros inferiores, pelvis y gran parte del abdomen hacia el atrio derecho.",
+          "Se relaciona con aorta, riñón derecho, hígado y diafragma."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Completa el retorno sistémico desde territorios situados bajo el diafragma.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Corazón, Venas del abdomen, Venas de la pelvis, Venas de la pierna izquierda.",
+          "Se relaciona con aorta, riñón derecho, hígado y diafragma."
+        ]
+      }
+    ],
+    "related_structures": [
+      "heart",
+      "veins_abdomen",
+      "veins_pelvis",
+      "veins_leg_l",
+      "veins_leg_r"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "pulmonary_vessels": {
+    "id": "pulmonary_vessels",
+    "names": {
+      "es": "Vasos pulmonares",
+      "la": "",
+      "en": "Pulmonary Vessels"
+    },
+    "description": "Vasos del circuito pulmonar que conectan corazón y pulmones.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se extienden entre ventrículo derecho, pulmones y atrio izquierdo.",
+          "Comprenden tronco y arterias pulmonares, capilares alveolares, vénulas y venas pulmonares."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La sangre pasa desde arterias pulmonares a capilares que rodean alvéolos y retorna por venas pulmonares.",
+          "Las arterias pulmonares llevan sangre menos oxigenada y las venas pulmonares sangre oxigenada."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Permiten intercambio de oxígeno y dióxido de carbono en pulmones.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Arteria pulmonar, Venas pulmonares, Corazón, Capilares sanguíneos.",
+          "Las arterias pulmonares llevan sangre menos oxigenada y las venas pulmonares sangre oxigenada."
+        ]
+      }
+    ],
+    "related_structures": [
+      "pulmonary_artery",
+      "pulmonary_veins",
+      "heart",
+      "capillaries"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "vena_cava_superior": {
+    "id": "vena_cava_superior",
+    "names": {
+      "es": "Vena cava superior",
+      "la": "",
+      "en": "Superior Vena Cava"
+    },
+    "description": "Tronco venoso que drena cabeza, cuello, miembros superiores y parte del tórax.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se forma por unión de venas braquiocefálicas en mediastino superior y desemboca en atrio derecho.",
+          "Es un vaso corto y amplio que recibe la vena ácigos antes de llegar al corazón."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Transporta sangre venosa desde regiones superiores al diafragma.",
+          "Se relaciona con aorta ascendente, tráquea, pleura derecha y pericardio."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Permite el retorno venoso superior hacia el corazón.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Corazón, Venas del tórax, Venas del brazo izquierdo, Venas del brazo derecho.",
+          "Se relaciona con aorta ascendente, tráquea, pleura derecha y pericardio."
+        ]
+      }
+    ],
+    "related_structures": [
+      "heart",
+      "veins_thorax",
+      "veins_arm_l",
+      "veins_arm_r"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "veins_abdomen": {
+    "id": "veins_abdomen",
+    "names": {
+      "es": "Venas del abdomen",
+      "la": "",
+      "en": "Veins — Abdomen"
+    },
+    "description": "Red venosa abdominal que drena vísceras y pared hacia cava inferior o sistema porta.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se distribuye por regiones retroperitoneales y viscerales del abdomen.",
+          "Incluye venas renales, hepáticas, gonadales, lumbares y tributarias del sistema porta hepático."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Las hepáticas desembocan en cava inferior; la porta lleva sangre digestiva al hígado antes de la circulación general.",
+          "La vena porta y la cava son rutas distintas; el sistema porta se capilariza en el hígado."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Devuelve sangre abdominal y facilita procesamiento hepático de sustancias absorbidas.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vena cava inferior, Vena porta hepática, Arterias del abdomen.",
+          "La vena porta y la cava son rutas distintas; el sistema porta se capilariza en el hígado."
+        ]
+      }
+    ],
+    "related_structures": [
+      "vena_cava_inferior",
+      "hepatic_portal_vein",
+      "arteries_abdomen"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "veins_thorax": {
+    "id": "veins_thorax",
+    "names": {
+      "es": "Venas del tórax",
+      "la": "",
+      "en": "Veins — Chest"
+    },
+    "description": "Red venosa que drena pared torácica y varias estructuras mediastínicas.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Ocupa pared torácica y mediastino y converge hacia venas braquiocefálicas y cava superior.",
+          "Incluye venas intercostales, sistema ácigos, hemiácigos y tributarias mediastínicas; las pulmonares forman una vía separada."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Las intercostales drenan espacios costales y el sistema ácigos proporciona una vía longitudinal de retorno.",
+          "El sistema ácigos desemboca habitualmente en cava superior; las venas pulmonares llegan al atrio izquierdo."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Devuelve sangre torácica al corazón.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vena cava superior, Vena cava inferior, Venas pulmonares.",
+          "El sistema ácigos desemboca habitualmente en cava superior; las venas pulmonares llegan al atrio izquierdo."
+        ]
+      }
+    ],
+    "related_structures": [
+      "vena_cava_superior",
+      "vena_cava_inferior",
+      "pulmonary_veins"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "veins_arm_l": {
+    "id": "veins_arm_l",
+    "names": {
+      "es": "Venas del brazo izquierdo",
+      "la": "",
+      "en": "Veins — Left Arm"
+    },
+    "description": "Sistema venoso del miembro superior izquierdo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Asciende desde mano y antebrazo izquierdo hasta axila y región subclavia.",
+          "Incluye venas profundas que acompañan arterias y venas superficiales cefálica, basílica y mediana cubital."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Las profundas confluyen hacia la axilar; la cefálica suele desembocar en axilar y la basílica se une al sistema profundo.",
+          "La subclavia izquierdo continúa como vena braquiocefálica; el patrón superficial presenta variaciones."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Devuelve sangre de mano y brazo al sistema venoso central.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vena cava superior, Venas del tórax.",
+          "La subclavia izquierdo continúa como vena braquiocefálica; el patrón superficial presenta variaciones."
+        ]
+      }
+    ],
+    "related_structures": [
+      "vena_cava_superior",
+      "veins_thorax"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "veins_arm_r": {
+    "id": "veins_arm_r",
+    "names": {
+      "es": "Venas del brazo derecho",
+      "la": "",
+      "en": "Veins — Right Arm"
+    },
+    "description": "Sistema venoso del miembro superior derecho.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Asciende desde mano y antebrazo derecho hasta axila y región subclavia.",
+          "Incluye venas profundas que acompañan arterias y venas superficiales cefálica, basílica y mediana cubital."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Las profundas confluyen hacia la axilar; la cefálica suele desembocar en axilar y la basílica se une al sistema profundo.",
+          "La subclavia derecho continúa como vena braquiocefálica; el patrón superficial presenta variaciones."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Devuelve sangre de mano y brazo al sistema venoso central.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vena cava superior, Venas del tórax.",
+          "La subclavia derecho continúa como vena braquiocefálica; el patrón superficial presenta variaciones."
+        ]
+      }
+    ],
+    "related_structures": [
+      "vena_cava_superior",
+      "veins_thorax"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "veins_leg_l": {
+    "id": "veins_leg_l",
+    "names": {
+      "es": "Venas de la pierna izquierda",
+      "la": "",
+      "en": "Veins — Left Leg"
+    },
+    "description": "Sistema venoso del miembro inferior izquierdo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Asciende desde pie y pierna por redes superficiales y profundas.",
+          "El sistema profundo incluye tibiales, fibulares, poplítea y femoral; el superficial incluye safena mayor y menor."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Las profundas acompañan arterias; venas perforantes conectan redes superficiales y profundas.",
+          "La safena mayor asciende medialmente y la menor por región posterior; existen variaciones."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Devuelve sangre a pelvis y cava inferior con ayuda de válvulas y bomba muscular.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vena cava inferior, Venas de la pelvis.",
+          "La safena mayor asciende medialmente y la menor por región posterior; existen variaciones."
+        ]
+      }
+    ],
+    "related_structures": [
+      "vena_cava_inferior",
+      "veins_pelvis"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "veins_leg_r": {
+    "id": "veins_leg_r",
+    "names": {
+      "es": "Venas de la pierna derecha",
+      "la": "",
+      "en": "Veins — Right Leg"
+    },
+    "description": "Sistema venoso del miembro inferior derecho.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Asciende desde pie y pierna por redes superficiales y profundas.",
+          "El sistema profundo incluye tibiales, fibulares, poplítea y femoral; el superficial incluye safena mayor y menor."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Las profundas acompañan arterias; venas perforantes conectan redes superficiales y profundas.",
+          "La safena mayor asciende medialmente y la menor por región posterior; existen variaciones."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Devuelve sangre a pelvis y cava inferior con ayuda de válvulas y bomba muscular.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vena cava inferior, Venas de la pelvis.",
+          "La safena mayor asciende medialmente y la menor por región posterior; existen variaciones."
+        ]
+      }
+    ],
+    "related_structures": [
+      "vena_cava_inferior",
+      "veins_pelvis"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "veins_pelvis": {
+    "id": "veins_pelvis",
+    "names": {
+      "es": "Venas de la pelvis",
+      "la": "",
+      "en": "Veins — Pelvis"
+    },
+    "description": "Venas que recogen sangre de paredes y vísceras pélvicas.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúan alrededor de órganos pélvicos y convergen en venas ilíacas internas y externas.",
+          "Las ilíacas internas drenan vísceras, glúteos y periné; las externas reciben retorno del miembro inferior."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Las ilíacas comunes se unen para formar la vena cava inferior.",
+          "Existen plexos venosos alrededor de vejiga, recto y órganos reproductores."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Permiten retorno desde órganos pélvicos y miembros inferiores.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vena cava inferior, Venas del abdomen, Venas de la pierna izquierda, Venas de la pierna derecha.",
+          "Existen plexos venosos alrededor de vejiga, recto y órganos reproductores."
+        ]
+      }
+    ],
+    "related_structures": [
+      "vena_cava_inferior",
+      "veins_abdomen",
+      "veins_leg_l",
+      "veins_leg_r"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "arterioles": {
+    "id": "arterioles",
+    "names": {
+      "es": "Arteriolas",
+      "la": "Arteriolae",
+      "en": "Arterioles"
+    },
+    "description": "Pequeñas ramas arteriales que regulan la entrada de sangre a los lechos capilares.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se localizan entre arterias pequeñas y redes capilares de los tejidos.",
+          "Tienen luz reducida y músculo liso prominente respecto a su diámetro."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La contracción o relajación de su músculo liso modifica resistencia vascular.",
+          "Continúan hacia capilares y responden a señales nerviosas, hormonales y metabólicas."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Distribuyen flujo según demanda local y participan en regulación de presión arterial.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Capilares sanguíneos, Vénulas, Arterias del abdomen.",
+          "Continúan hacia capilares y responden a señales nerviosas, hormonales y metabólicas."
+        ]
+      }
+    ],
+    "related_structures": [
+      "capillaries",
+      "venules",
+      "arteries_abdomen"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "venules": {
+    "id": "venules",
+    "names": {
+      "es": "Vénulas",
+      "la": "Venulae",
+      "en": "Venules"
+    },
+    "description": "Vasos pequeños que reciben sangre capilar y la conducen a venas mayores.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se encuentran después de los lechos capilares en los tejidos.",
+          "Las vénulas poscapilares tienen paredes delgadas; las de mayor calibre incorporan músculo liso."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Se unen progresivamente para formar venas pequeñas y medianas.",
+          "Conectan microcirculación y sistema venoso; su permeabilidad varía según tejido."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Drenan tejidos y permiten paso de leucocitos en respuestas inflamatorias locales.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Capilares sanguíneos, Venas del abdomen, Venas del brazo izquierdo.",
+          "Conectan microcirculación y sistema venoso; su permeabilidad varía según tejido."
+        ]
+      }
+    ],
+    "related_structures": [
+      "capillaries",
+      "veins_abdomen",
+      "veins_arm_l"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "capillaries": {
+    "id": "capillaries",
+    "names": {
+      "es": "Capilares sanguíneos",
+      "la": "Vasa capillaria",
+      "en": "Blood capillaries"
+    },
+    "description": "Vasos microscópicos que conectan arteriolas y vénulas y permiten intercambio tisular.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Forman redes distribuidas por órganos y tejidos vascularizados.",
+          "Su pared está constituida principalmente por endotelio y lámina basal; pueden ser continuos, fenestrados o sinusoidales."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La sangre circula lentamente y acerca gases, agua, nutrientes y metabolitos a las células.",
+          "Su estructura cambia entre músculo, riñón, intestino, hígado y sistema nervioso."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Son el principal sitio de intercambio entre plasma y líquido intersticial.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Arteriolas, Vénulas, Vasos pulmonares, Vena porta hepática.",
+          "Su estructura cambia entre músculo, riñón, intestino, hígado y sistema nervioso."
+        ]
+      }
+    ],
+    "related_structures": [
+      "arterioles",
+      "venules",
+      "pulmonary_vessels",
+      "hepatic_portal_vein"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "hepatic_portal_vein": {
+    "id": "hepatic_portal_vein",
+    "names": {
+      "es": "Vena porta hepática",
+      "la": "Vena portae hepatis",
+      "en": "Hepatic portal vein"
+    },
+    "description": "Vena que lleva sangre rica en sustancias absorbidas desde el tubo digestivo al hígado.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Asciende por el ligamento hepatoduodenal hacia el hilio hepático.",
+          "Se forma habitualmente por unión de venas mesentérica superior y esplénica; se divide en ramas intrahepáticas."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Lleva sangre a sinusoides hepáticos, donde se procesa antes de salir por venas hepáticas.",
+          "Es un sistema porta entre dos lechos capilares en serie: intestino e hígado."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Transporta nutrientes y metabolitos absorbidos para transformación, almacenamiento o eliminación hepática.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Venas del abdomen, Vena cava inferior.",
+          "Es un sistema porta entre dos lechos capilares en serie: intestino e hígado."
+        ]
+      }
+    ],
+    "related_structures": [
+      "veins_abdomen",
+      "vena_cava_inferior"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "pulmonary_artery": {
+    "id": "pulmonary_artery",
+    "names": {
+      "es": "Arteria pulmonar",
+      "la": "Arteria pulmonalis",
+      "en": "Pulmonary artery"
+    },
+    "description": "Tronco y ramas arteriales que llevan sangre del ventrículo derecho a pulmones.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "El tronco pulmonar sale del ventrículo derecho y se divide hacia ambos pulmones.",
+          "Las ramas siguen el árbol bronquial y llegan a arteriolas y capilares alveolares."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Transporta sangre relativamente pobre en oxígeno hacia superficies de intercambio gaseoso.",
+          "A diferencia de arterias sistémicas, transporta sangre menos oxigenada."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Forma el tramo arterial del circuito pulmonar.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vasos pulmonares, Venas pulmonares, Corazón, Capilares sanguíneos.",
+          "A diferencia de arterias sistémicas, transporta sangre menos oxigenada."
+        ]
+      }
+    ],
+    "related_structures": [
+      "pulmonary_vessels",
+      "pulmonary_veins",
+      "heart",
+      "capillaries"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "pulmonary_veins": {
+    "id": "pulmonary_veins",
+    "names": {
+      "es": "Venas pulmonares",
+      "la": "Venae pulmonales",
+      "en": "Pulmonary veins"
+    },
+    "description": "Venas que devuelven al corazón sangre oxigenada procedente de pulmones.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Van desde la red venosa pulmonar hasta el atrio izquierdo.",
+          "Lo habitual es encontrar cuatro venas principales, dos de cada pulmón, aunque existen variantes."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Recogen sangre de capilares pulmonares tras el intercambio gaseoso.",
+          "Desembocan en atrio izquierdo, no en las venas cavas."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Constituyen el retorno venoso del circuito pulmonar.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vasos pulmonares, Arteria pulmonar, Corazón.",
+          "Desembocan en atrio izquierdo, no en las venas cavas."
+        ]
+      }
+    ],
+    "related_structures": [
+      "pulmonary_vessels",
+      "pulmonary_artery",
+      "heart"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "coronary_veins": {
+    "id": "coronary_veins",
+    "names": {
+      "es": "Venas cardíacas",
+      "la": "Venae cordis",
+      "en": "Cardiac veins"
+    },
+    "description": "Venas que recogen sangre venosa del miocardio y la devuelven al atrio derecho.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Recorren la superficie cardíaca, sobre todo surcos coronario e interventriculares.",
+          "Incluyen venas cardíacas magna, media, menor, anteriores y mínimas."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Varias desembocan en el seno coronario, situado en la cara posterior del corazón.",
+          "El seno coronario desemboca en atrio derecho; existen venas con drenaje directo."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Retiran sangre de tejidos cardíacos después de la perfusión coronaria.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema cardiovascular."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Corazón, Arterias coronarias, Vena cava superior.",
+          "El seno coronario desemboca en atrio derecho; existen venas con drenaje directo."
+        ]
+      }
+    ],
+    "related_structures": [
+      "heart",
+      "coronary_arteries",
+      "vena_cava_superior"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 4: Blood Vessels and Circulation",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 4: Blood Vessels and Circulation. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "lymph": {
+    "id": "lymph",
+    "names": {
+      "es": "Linfa",
+      "la": "Lympha",
+      "en": "Lymph"
+    },
+    "description": "Líquido que circula por vasos linfáticos después de entrar líquido intersticial en capilares linfáticos.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se forma en espacios intercelulares y circula por capilares, vasos, troncos y conductos.",
+          "Contiene agua, solutos, proteínas, lípidos intestinales y células inmunitarias en proporciones variables."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Avanza por vasos con válvulas y atraviesa ganglios antes de regresar a venas del cuello.",
+          "Su flujo depende de músculos, respiración y válvulas; no tiene bomba central."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Devuelve líquido y proteínas, transporta grasas absorbidas y participa en vigilancia inmunitaria.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema linfático e inmunitario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vasos linfáticos, Ganglios linfáticos, Conducto torácico, Conducto linfático derecho.",
+          "Su flujo depende de músculos, respiración y válvulas; no tiene bomba central."
+        ]
+      }
+    ],
+    "related_structures": [
+      "lymphatic_vessels",
+      "lymph_nodes",
+      "thoracic_duct",
+      "right_lymphatic_duct"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 5: The Lymphatic System, Resistance & Immunity",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-5-the-lymphatic-system-resistance-immunity/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 5: The Lymphatic System, Resistance & Immunity. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "lymphatic_vessels": {
+    "id": "lymphatic_vessels",
+    "names": {
+      "es": "Vasos linfáticos",
+      "la": "Vasa lymphatica",
+      "en": "Lymphatic vessels"
+    },
+    "description": "Red de conductos que recoge linfa de tejidos y la conduce a circulación venosa.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Comienza como capilares de extremo cerrado en la mayoría de tejidos.",
+          "Los capilares son permeables; los vasos colectores con válvulas convergen en troncos y conductos."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La linfa circula en dirección central y pasa por ganglios distribuidos en el recorrido.",
+          "Los grandes conductos desembocan cerca de la unión yugular-subclavia."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Drena exceso de líquido intersticial, proteínas y partículas, y facilita transporte de linfocitos y lípidos.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema linfático e inmunitario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Linfa, Ganglios linfáticos, Conducto torácico, Conducto linfático derecho.",
+          "Los grandes conductos desembocan cerca de la unión yugular-subclavia."
+        ]
+      }
+    ],
+    "related_structures": [
+      "lymph",
+      "lymph_nodes",
+      "thoracic_duct",
+      "right_lymphatic_duct"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 5: The Lymphatic System, Resistance & Immunity",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-5-the-lymphatic-system-resistance-immunity/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 5: The Lymphatic System, Resistance & Immunity. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "thoracic_duct": {
+    "id": "thoracic_duct",
+    "names": {
+      "es": "Conducto torácico",
+      "la": "Ductus thoracicus",
+      "en": "Thoracic duct"
+    },
+    "description": "Principal conducto linfático, responsable del retorno de linfa de la mayor parte del cuerpo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Suele comenzar en abdomen en la cisterna del quilo, asciende por mediastino posterior y llega al cuello izquierdo.",
+          "Recibe troncos lumbares e intestinales y forma un arco terminal hacia el ángulo venoso izquierdo."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Drena ambos miembros inferiores, pelvis, abdomen y lado izquierdo del tórax, cabeza, cuello y miembro superior.",
+          "Desemboca habitualmente en unión de yugular interna y subclavia izquierdas; su terminación varía."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Devuelve linfa y lípidos intestinales a sangre venosa.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema linfático e inmunitario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Linfa, Conducto linfático derecho, Vasos linfáticos.",
+          "Desemboca habitualmente en unión de yugular interna y subclavia izquierdas; su terminación varía."
+        ]
+      }
+    ],
+    "related_structures": [
+      "lymph",
+      "right_lymphatic_duct",
+      "lymphatic_vessels"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 5: The Lymphatic System, Resistance & Immunity",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-5-the-lymphatic-system-resistance-immunity/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 5: The Lymphatic System, Resistance & Immunity. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "right_lymphatic_duct": {
+    "id": "right_lymphatic_duct",
+    "names": {
+      "es": "Conducto linfático derecho",
+      "la": "Ductus lymphaticus dexter",
+      "en": "Right lymphatic duct"
+    },
+    "description": "Conducto corto que devuelve al sistema venoso linfa del cuadrante superior derecho.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúa en la raíz derecha del cuello cerca de la unión yugular-subclavia.",
+          "Puede formarse por confluencia de troncos yugular, subclavio y broncomediastínico derechos."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Recibe linfa de lado derecho de cabeza y cuello, miembro superior derecho y parte derecha del tórax.",
+          "El resto del cuerpo drena principalmente por el conducto torácico; los troncos pueden desembocar por separado."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Completa el retorno linfático del territorio superior derecho.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema linfático e inmunitario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Linfa, Vasos linfáticos, Conducto torácico.",
+          "El resto del cuerpo drena principalmente por el conducto torácico; los troncos pueden desembocar por separado."
+        ]
+      }
+    ],
+    "related_structures": [
+      "lymph",
+      "lymphatic_vessels",
+      "thoracic_duct"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 5: The Lymphatic System, Resistance & Immunity",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-5-the-lymphatic-system-resistance-immunity/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 5: The Lymphatic System, Resistance & Immunity. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "palatine_tonsils": {
+    "id": "palatine_tonsils",
+    "names": {
+      "es": "Amígdalas palatinas",
+      "la": "Tonsillae palatinae",
+      "en": "Palatine tonsils"
+    },
+    "description": "Masas de tejido linfoide situadas a ambos lados de la orofaringe.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se encuentran entre los arcos palatogloso y palatofaríngeo en pared lateral faríngea.",
+          "Presentan criptas que aumentan contacto con material que llega por la boca."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Sus linfocitos reconocen antígenos de cavidad oral y participan en respuestas locales.",
+          "Se relacionan con lengua, paladar blando y pared faríngea."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Forman parte del anillo linfático faríngeo y de la vigilancia inmunitaria de vías superiores.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema linfático e inmunitario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Amígdala faríngea, Vasos linfáticos, Ganglios linfáticos.",
+          "Se relacionan con lengua, paladar blando y pared faríngea."
+        ]
+      }
+    ],
+    "related_structures": [
+      "pharyngeal_tonsil",
+      "lymphatic_vessels",
+      "lymph_nodes"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 5: The Lymphatic System, Resistance & Immunity",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-5-the-lymphatic-system-resistance-immunity/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 5: The Lymphatic System, Resistance & Immunity. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "pharyngeal_tonsil": {
+    "id": "pharyngeal_tonsil",
+    "names": {
+      "es": "Amígdala faríngea",
+      "la": "Tonsilla pharyngealis",
+      "en": "Pharyngeal tonsil"
+    },
+    "description": "Acumulación de tejido linfoide del techo y pared posterior de la nasofaringe.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se localiza detrás de las coanas y por encima del paladar blando.",
+          "Presenta pliegues mucosos y tejido linfoide; su hipertrofia recibe el nombre de adenoides."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Participa en detección de agentes que ingresan por vía nasal.",
+          "Está próxima a aberturas de las trompas auditivas."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Integra el anillo linfático faríngeo junto con amígdalas palatinas y otras agrupaciones.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema linfático e inmunitario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Amígdalas palatinas, Vasos linfáticos, Ganglios linfáticos.",
+          "Está próxima a aberturas de las trompas auditivas."
+        ]
+      }
+    ],
+    "related_structures": [
+      "palatine_tonsils",
+      "lymphatic_vessels",
+      "lymph_nodes"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 5: The Lymphatic System, Resistance & Immunity",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-5-the-lymphatic-system-resistance-immunity/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 5: The Lymphatic System, Resistance & Immunity. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "peyer_patches": {
+    "id": "peyer_patches",
+    "names": {
+      "es": "Placas de Peyer",
+      "la": "Noduli lymphoidei aggregati",
+      "en": "Peyer patches"
+    },
+    "description": "Agregados organizados de folículos linfoides de la mucosa intestinal.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se localizan principalmente en el íleon del intestino delgado.",
+          "Forman agrupaciones de folículos en mucosa y submucosa con epitelio especializado para muestreo antigénico."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Vigilan contenido intestinal y contribuyen a iniciar respuestas frente a antígenos de la luz.",
+          "Se relacionan con epitelio intestinal y vasos linfáticos; no son glándulas digestivas."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Participan en defensa de mucosas y regulación de respuestas frente a microorganismos intestinales.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema linfático e inmunitario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vasos linfáticos, Ganglios linfáticos.",
+          "Se relacionan con epitelio intestinal y vasos linfáticos; no son glándulas digestivas."
+        ]
+      }
+    ],
+    "related_structures": [
+      "lymphatic_vessels",
+      "lymph_nodes"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 5: The Lymphatic System, Resistance & Immunity",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-5-the-lymphatic-system-resistance-immunity/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 5: The Lymphatic System, Resistance & Immunity. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "parathyroid_glands": {
+    "id": "parathyroid_glands",
+    "names": {
+      "es": "Glándulas paratiroides",
+      "la": "Glandulae parathyroideae",
+      "en": "Parathyroid glands"
+    },
+    "description": "Pequeñas glándulas endocrinas que regulan calcio mediante hormona paratiroidea.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Suelen estar en la cara posterior de la tiroides, en la región anterior del cuello.",
+          "Habitualmente existen cuatro glándulas con células principales secretoras de PTH."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La secreción de PTH aumenta cuando baja el calcio sanguíneo.",
+          "Su número y localización pueden variar; se relacionan con cápsula y vasos tiroideos."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "La PTH actúa sobre hueso y riñón y favorece indirectamente absorción intestinal de calcio.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema endocrino."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Glándula tiroides, Corteza renal, Médula renal.",
+          "Su número y localización pueden variar; se relacionan con cápsula y vasos tiroideos."
+        ]
+      }
+    ],
+    "related_structures": [
+      "thyroid_gland",
+      "renal_cortex",
+      "renal_medulla"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 1: The Endocrine System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-1-the-endocrine-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 1: The Endocrine System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "pineal_gland": {
+    "id": "pineal_gland",
+    "names": {
+      "es": "Glándula pineal",
+      "la": "Glandula pinealis",
+      "en": "Pineal gland"
+    },
+    "description": "Pequeña glándula endocrina del encéfalo que secreta melatonina.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúa en el epitálamo, próxima al techo del tercer ventrículo y región posterior del diencéfalo.",
+          "Contiene pinealocitos y tejido de sostén; puede presentar calcificaciones con la edad."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Su secreción de melatonina varía con ciclo luz-oscuridad y señales circadianas.",
+          "Se encuentra en región posterior del diencéfalo y no debe confundirse con hipófisis."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Contribuye a sincronizar ritmos biológicos, incluido sueño-vigilia.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema endocrino."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Hipófisis, Hipotálamo.",
+          "Se encuentra en región posterior del diencéfalo y no debe confundirse con hipófisis."
+        ]
+      }
+    ],
+    "related_structures": [
+      "pituitary",
+      "hypothalamus"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 1: The Endocrine System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-1-the-endocrine-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 1: The Endocrine System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "islets_of_langerhans": {
+    "id": "islets_of_langerhans",
+    "names": {
+      "es": "Islotes pancreáticos",
+      "la": "Insulae pancreaticae",
+      "en": "Pancreatic islets"
+    },
+    "description": "Agrupaciones microscópicas de células endocrinas distribuidas dentro del páncreas.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se encuentran por todo el páncreas y poseen abundante vascularización.",
+          "Incluyen células beta, alfa, delta y PP, dispersas entre el tejido exocrino."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Las beta producen insulina, alfa glucagón, delta somatostatina y PP polipéptido pancreático.",
+          "Son tejido endocrino, distinto de acinos y conductos exocrinos del mismo órgano."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Regulan glucemia y coordinan almacenamiento y movilización de nutrientes.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema endocrino."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Páncreas, Páncreas endocrino.",
+          "Son tejido endocrino, distinto de acinos y conductos exocrinos del mismo órgano."
+        ]
+      }
+    ],
+    "related_structures": [
+      "pancreas",
+      "endocrine_pancreas"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 1: The Endocrine System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-1-the-endocrine-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 1: The Endocrine System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "endocrine_pancreas": {
+    "id": "endocrine_pancreas",
+    "names": {
+      "es": "Páncreas endocrino",
+      "la": "Pancreas endocrinum",
+      "en": "Endocrine pancreas"
+    },
+    "description": "Porción hormonal del páncreas formada principalmente por los islotes pancreáticos.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Está en el páncreas, órgano retroperitoneal situado detrás del estómago.",
+          "Islotes vascularizados se intercalan con acinos y conductos exocrinos."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Libera insulina, glucagón, somatostatina y polipéptido pancreático hacia la sangre.",
+          "La porción endocrina vierte hormonas a sangre; la exocrina lleva enzimas digestivas al duodeno."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Ayuda a mantener glucemia y coordina metabolismo en estado alimentado y ayuno.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema endocrino."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Páncreas, Islotes pancreáticos.",
+          "La porción endocrina vierte hormonas a sangre; la exocrina lleva enzimas digestivas al duodeno."
+        ]
+      }
+    ],
+    "related_structures": [
+      "pancreas",
+      "islets_of_langerhans"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 1: The Endocrine System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-1-the-endocrine-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 1: The Endocrine System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "ureter_l": {
+    "id": "ureter_l",
+    "names": {
+      "es": "Uréter izquierdo",
+      "la": "",
+      "en": "Ureter (L)"
+    },
+    "description": "Conducto muscular que transporta orina desde pelvis renal izquierdo hasta vejiga.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Desciende retroperitonealmente desde hilio renal izquierdo, cruza pelvis y entra en pared posterolateral vesical.",
+          "Su pared tiene urotelio, músculo liso y cubierta externa; presenta estrechamientos anatómicos habituales."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Ondas peristálticas impulsan orina; el trayecto intramural oblicuo ayuda a limitar reflujo.",
+          "Se relaciona con vasos gonadales e ilíacos; la unión ureterovesical es un estrechamiento frecuente."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Conduce orina del riñón izquierdo a vejiga sin almacenarla.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Pelvis renal, Vejiga urinaria.",
+          "Se relaciona con vasos gonadales e ilíacos; la unión ureterovesical es un estrechamiento frecuente."
+        ]
+      }
+    ],
+    "related_structures": [
+      "renal_pelvis",
+      "bladder"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "ureter_r": {
+    "id": "ureter_r",
+    "names": {
+      "es": "Uréter derecho",
+      "la": "",
+      "en": "Ureter (R)"
+    },
+    "description": "Conducto muscular que transporta orina desde pelvis renal derecho hasta vejiga.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Desciende retroperitonealmente desde hilio renal derecho, cruza pelvis y entra en pared posterolateral vesical.",
+          "Su pared tiene urotelio, músculo liso y cubierta externa; presenta estrechamientos anatómicos habituales."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Ondas peristálticas impulsan orina; el trayecto intramural oblicuo ayuda a limitar reflujo.",
+          "Se relaciona con vasos gonadales e ilíacos; la unión ureterovesical es un estrechamiento frecuente."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Conduce orina del riñón derecho a vejiga sin almacenarla.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Pelvis renal, Vejiga urinaria.",
+          "Se relaciona con vasos gonadales e ilíacos; la unión ureterovesical es un estrechamiento frecuente."
+        ]
+      }
+    ],
+    "related_structures": [
+      "renal_pelvis",
+      "bladder"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "bladder": {
+    "id": "bladder",
+    "names": {
+      "es": "Vejiga urinaria",
+      "la": "",
+      "en": "Urinary Bladder"
+    },
+    "description": "Órgano muscular hueco que almacena orina antes de la micción.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúa en pelvis menor detrás de sínfisis púbica; sus relaciones cambian con el llenado.",
+          "Tiene vértice, cuerpo, fondo y cuello; la pared contiene músculo detrusor y mucosa plegada."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Los uréteres desembocan en pared posterolateral y la uretra nace en cuello; el trígono está delimitado por sus orificios.",
+          "Se relaciona con pubis y órganos reproductores; hay diferencias anatómicas entre sexos."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Almacena orina y la expulsa mediante contracción del detrusor coordinada con esfínteres.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Uréter izquierdo, Uréter derecho, Uretra masculina, Uretra femenina.",
+          "Se relaciona con pubis y órganos reproductores; hay diferencias anatómicas entre sexos."
+        ]
+      }
+    ],
+    "related_structures": [
+      "ureter_l",
+      "ureter_r",
+      "urethra_male",
+      "urethra_female"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "renal_cortex": {
+    "id": "renal_cortex",
+    "names": {
+      "es": "Corteza renal",
+      "la": "Cortex renalis",
+      "en": "Renal cortex"
+    },
+    "description": "Región externa del riñón que contiene corpúsculos renales y gran parte de túbulos.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Rodea la médula bajo la cápsula fibrosa y se extiende entre pirámides como columnas.",
+          "Contiene corpúsculos renales, túbulos contorneados proximales y distales y vasos."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La filtración comienza en corpúsculos; túbulos modifican el filtrado por reabsorción y secreción.",
+          "Se continúa entre pirámides y recibe abundante flujo sanguíneo cortical."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Participa en producción de orina y regulación hidroelectrolítica y ácido-base.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Médula renal, Nefrona, Glomérulo renal, Pelvis renal.",
+          "Se continúa entre pirámides y recibe abundante flujo sanguíneo cortical."
+        ]
+      }
+    ],
+    "related_structures": [
+      "renal_medulla",
+      "nephron",
+      "glomerulus",
+      "renal_pelvis"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "renal_medulla": {
+    "id": "renal_medulla",
+    "names": {
+      "es": "Médula renal",
+      "la": "Medulla renalis",
+      "en": "Renal medulla"
+    },
+    "description": "Región interna del riñón que contiene pirámides y conductos implicados en concentrar orina.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúa profunda a corteza; las bases piramidales miran a corteza y sus vértices forman papilas.",
+          "Contiene asas de Henle, conductos colectores y vasos rectos."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "El gradiente osmótico medular favorece recuperación de agua y concentración urinaria.",
+          "Las papilas desembocan en cálices menores y se relacionan con corteza y pelvis renal."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Ajusta volumen y concentración de orina antes de que llegue a cálices.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Corteza renal, Pelvis renal, Nefrona.",
+          "Las papilas desembocan en cálices menores y se relacionan con corteza y pelvis renal."
+        ]
+      }
+    ],
+    "related_structures": [
+      "renal_cortex",
+      "renal_pelvis",
+      "nephron"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "renal_pelvis": {
+    "id": "renal_pelvis",
+    "names": {
+      "es": "Pelvis renal",
+      "la": "Pelvis renalis",
+      "en": "Renal pelvis"
+    },
+    "description": "Cavidad colectora en forma de embudo que recibe orina de los cálices y continúa como uréter.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se encuentra en el seno renal junto al hilio.",
+          "Se forma por unión de cálices mayores, que reciben orina de cálices menores asociados a papilas."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La orina pasa de papilas a cálices menores, mayores, pelvis renal y uréter.",
+          "Está rodeada por grasa del seno renal y vasos renales; su ramificación varía."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Recoge y canaliza orina hacia vías urinarias.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Médula renal, Uréter izquierdo, Uréter derecho, Nefrona.",
+          "Está rodeada por grasa del seno renal y vasos renales; su ramificación varía."
+        ]
+      }
+    ],
+    "related_structures": [
+      "renal_medulla",
+      "ureter_l",
+      "ureter_r",
+      "nephron"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "nephron": {
+    "id": "nephron",
+    "names": {
+      "es": "Nefrona",
+      "la": "Nephron",
+      "en": "Nephron"
+    },
+    "description": "Unidad estructural y funcional renal que filtra plasma y modifica filtrado para formar orina.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se distribuye entre corteza y médula; corpúsculos en corteza y segmentos tubulares a distintas profundidades.",
+          "Comprende corpúsculo renal y túbulo proximal, asa de Henle y segmento distal; el sistema colector recibe líquido de varias nefronas."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "El corpúsculo filtra; el túbulo realiza reabsorción selectiva y secreción.",
+          "Hay nefronas corticales y yuxtamedulares; se integran con capilares peritubulares y vasos rectos."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Regula excreción de desechos, agua, electrolitos y pH.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Corteza renal, Médula renal, Glomérulo renal, Pelvis renal.",
+          "Hay nefronas corticales y yuxtamedulares; se integran con capilares peritubulares y vasos rectos."
+        ]
+      }
+    ],
+    "related_structures": [
+      "renal_cortex",
+      "renal_medulla",
+      "glomerulus",
+      "renal_pelvis"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "glomerulus": {
+    "id": "glomerulus",
+    "names": {
+      "es": "Glomérulo renal",
+      "la": "Glomerulus renalis",
+      "en": "Renal glomerulus"
+    },
+    "description": "Ovillo de capilares especializado en filtrar plasma hacia cápsula glomerular.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se localiza en corpúsculo renal de la corteza.",
+          "Tiene capilares fenestrados rodeados por podocitos y membrana basal; recibe sangre por arteriola aferente y sale por eferente."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La presión capilar impulsa agua y solutos pequeños a través de la barrera de filtración.",
+          "La barrera incluye endotelio, membrana basal y hendiduras entre podocitos."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Inicia la formación del filtrado glomerular que recorre la nefrona.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Nefrona, Corteza renal, Médula renal.",
+          "La barrera incluye endotelio, membrana basal y hendiduras entre podocitos."
+        ]
+      }
+    ],
+    "related_structures": [
+      "nephron",
+      "renal_cortex",
+      "renal_medulla"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "urethra_male": {
+    "id": "urethra_male",
+    "names": {
+      "es": "Uretra masculina",
+      "la": "Urethra masculina",
+      "en": "Male urethra"
+    },
+    "description": "Conducto masculino que lleva orina al exterior y también conduce semen.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Va desde cuello vesical, atraviesa próstata y suelo pélvico, y recorre cuerpo esponjoso del pene.",
+          "Se divide en porciones prostática, membranosa y esponjosa; el calibre y trayecto cambian por segmentos."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Conduce orina durante micción y semen durante eyaculación mediante coordinación de esfínteres.",
+          "bladder,prostate,penis,urethra_female"
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Se relaciona con próstata, diafragma urogenital y tejido eréctil.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con .",
+          "bladder,prostate,penis,urethra_female"
+        ]
+      }
+    ],
+    "related_structures": [],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "urethra_female": {
+    "id": "urethra_female",
+    "names": {
+      "es": "Uretra femenina",
+      "la": "Urethra feminina",
+      "en": "Female urethra"
+    },
+    "description": "Conducto femenino corto que comunica vejiga con exterior.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Desciende desde vejiga por delante de vagina y desemboca en vestíbulo vulvar.",
+          "Su pared contiene mucosa y músculo liso; el meato externo está entre clítoris y orificio vaginal."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Conduce orina y participa en continencia con cuello vesical y esfínteres uretrales.",
+          "bladder,vagina,vulva,urethra_male"
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Se relaciona anteriormente con sínfisis púbica y posteriormente con pared vaginal; no es conducto reproductor.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema urinario."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con .",
+          "bladder,vagina,vulva,urethra_male"
+        ]
+      }
+    ],
+    "related_structures": [],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 10: The Urinary System. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "breast_l": {
+    "id": "breast_l",
+    "names": {
+      "es": "Mama izquierda",
+      "la": "",
+      "en": "Breast (L)"
+    },
+    "description": "Mama izquierdo, estructura glandular y adiposa de pared torácica anterior.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúa sobre fascia del pectoral mayor y se extiende desde región paraesternal hacia axila.",
+          "Contiene lóbulos y lobulillos glandulares, conductos lactíferos, grasa, estroma, areola y pezón."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Los conductos convergen hacia pezón; tejido cambia con edad, ciclo hormonal, embarazo y lactancia.",
+          "Se relaciona con pared torácica y redes linfáticas axilares; las mamas pueden diferir en tamaño y forma."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "En lactancia produce y conduce leche; fuera de ella conserva proporciones variables de tejido adiposo y glandular.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Glándula mamaria, Vasos linfáticos, Ganglios linfáticos.",
+          "Se relaciona con pared torácica y redes linfáticas axilares; las mamas pueden diferir en tamaño y forma."
+        ]
+      }
+    ],
+    "related_structures": [
+      "mammary_gland",
+      "lymphatic_vessels",
+      "lymph_nodes"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "breast_r": {
+    "id": "breast_r",
+    "names": {
+      "es": "Mama derecha",
+      "la": "",
+      "en": "Breast (R)"
+    },
+    "description": "Mama derecho, estructura glandular y adiposa de pared torácica anterior.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúa sobre fascia del pectoral mayor y se extiende desde región paraesternal hacia axila.",
+          "Contiene lóbulos y lobulillos glandulares, conductos lactíferos, grasa, estroma, areola y pezón."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Los conductos convergen hacia pezón; tejido cambia con edad, ciclo hormonal, embarazo y lactancia.",
+          "Se relaciona con pared torácica y redes linfáticas axilares; las mamas pueden diferir en tamaño y forma."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "En lactancia produce y conduce leche; fuera de ella conserva proporciones variables de tejido adiposo y glandular.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Glándula mamaria, Vasos linfáticos, Ganglios linfáticos.",
+          "Se relaciona con pared torácica y redes linfáticas axilares; las mamas pueden diferir en tamaño y forma."
+        ]
+      }
+    ],
+    "related_structures": [
+      "mammary_gland",
+      "lymphatic_vessels",
+      "lymph_nodes"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "fallopian_tubes": {
+    "id": "fallopian_tubes",
+    "names": {
+      "es": "Trompas uterinas",
+      "la": "",
+      "en": "Fallopian Tubes"
+    },
+    "description": "Conductos que conectan regiones próximas a ovarios con útero.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se extienden desde cuernos uterinos hacia ambos lados de pelvis.",
+          "Cada trompa presenta infundíbulo con fimbrias, ampolla, istmo y porción uterina; pared con mucosa ciliada y músculo liso."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Fimbrias captan ovocito y cilios y contracciones lo conducen al útero.",
+          "Se relaciona con ovarios, útero y peritoneo; no existe unión abierta directa del ovario con la luz tubárica."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "La fecundación ocurre con mayor frecuencia en ampolla; la trompa transporta embrión temprano.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Ovario izquierdo, Ovario derecho, Útero, Cuello uterino (cérvix).",
+          "Se relaciona con ovarios, útero y peritoneo; no existe unión abierta directa del ovario con la luz tubárica."
+        ]
+      }
+    ],
+    "related_structures": [
+      "ovary_l",
+      "ovary_r",
+      "uterus",
+      "cervix"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "prostate": {
+    "id": "prostate",
+    "names": {
+      "es": "Próstata",
+      "la": "",
+      "en": "Prostate"
+    },
+    "description": "Glándula accesoria masculina que rodea la porción inicial de la uretra.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúa inferior a vejiga, anterior a recto y superior al diafragma urogenital.",
+          "Tiene cápsula fibromuscular y tejido glandular organizado en zonas; la uretra prostática la atraviesa."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Los conductos prostáticos vierten secreción a uretra, donde se mezcla con otros componentes del semen.",
+          "Se encuentra posterior a sínfisis púbica y anterior al recto; conductos eyaculadores atraviesan su tejido."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Contribuye al volumen y composición del semen.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Vejiga urinaria, Uretra masculina, Conductos eyaculadores, Vesícula seminal izquierda.",
+          "Se encuentra posterior a sínfisis púbica y anterior al recto; conductos eyaculadores atraviesan su tejido."
+        ]
+      }
+    ],
+    "related_structures": [
+      "bladder",
+      "urethra_male",
+      "ejaculatory_ducts",
+      "seminal_vesicle_l",
+      "seminal_vesicle_r"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "epididymis_l": {
+    "id": "epididymis_l",
+    "names": {
+      "es": "Epidídimo izquierdo",
+      "la": "Epididymis sinister",
+      "en": "Left epididymis"
+    },
+    "description": "Epidídimo izquierdo, conducto muy enrollado adosado al borde posterior del testículo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se ubica en la cara posterolateral del testículo dentro del escroto.",
+          "Tiene cabeza, cuerpo y cola; el conducto epididimario está muy plegado."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Recibe espermatozoides de conductillos eferentes y continúa como conducto deferente.",
+          "Su cabeza recibe conductillos eferentes y su cola continúa con conducto deferente."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Permite maduración funcional y almacenamiento temporal de espermatozoides.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Testículo izquierdo, Conducto deferente izquierdo, Escroto.",
+          "Su cabeza recibe conductillos eferentes y su cola continúa con conducto deferente."
+        ]
+      }
+    ],
+    "related_structures": [
+      "testis_l",
+      "ductus_deferens_l",
+      "scrotum"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "ductus_deferens_l": {
+    "id": "ductus_deferens_l",
+    "names": {
+      "es": "Conducto deferente izquierdo",
+      "la": "Ductus deferens sinister",
+      "en": "Left ductus deferens"
+    },
+    "description": "Conducto deferente izquierdo, tubo muscular que transporta espermatozoides desde el epidídimo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Comienza en cola epididimaria, asciende por cordón espermático, atraviesa conducto inguinal y entra en pelvis.",
+          "Tiene pared muscular gruesa y luz estrecha; su extremo terminal forma una ampolla."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La ampolla se une al conducto de vesícula seminal para formar conducto eyaculador.",
+          "Se relaciona con vasos del cordón, vejiga y uréter; termina detrás de vejiga."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Sus contracciones impulsan espermatozoides durante emisión.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Epidídimo izquierdo, Vesícula seminal izquierda, Conductos eyaculadores, Próstata.",
+          "Se relaciona con vasos del cordón, vejiga y uréter; termina detrás de vejiga."
+        ]
+      }
+    ],
+    "related_structures": [
+      "epididymis_l",
+      "seminal_vesicle_l",
+      "ejaculatory_ducts",
+      "prostate"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "seminal_vesicle_l": {
+    "id": "seminal_vesicle_l",
+    "names": {
+      "es": "Vesícula seminal izquierda",
+      "la": "Vesicula seminalis sinistra",
+      "en": "Left seminal vesicle"
+    },
+    "description": "Vesícula seminal izquierdo, glándula accesoria que aporta líquido al semen.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúa posterior a vejiga, anterior a recto y superior a próstata.",
+          "Es glándula tubular plegada con conducto excretor propio."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Su conducto se une a ampolla deferencial para formar conducto eyaculador.",
+          "Se relaciona con base de vejiga, recto, próstata y conductos deferentes."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Su secreción aporta fructosa y otras sustancias al líquido seminal.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Conducto deferente izquierdo, Conductos eyaculadores, Próstata, Vejiga urinaria.",
+          "Se relaciona con base de vejiga, recto, próstata y conductos deferentes."
+        ]
+      }
+    ],
+    "related_structures": [
+      "ductus_deferens_l",
+      "ejaculatory_ducts",
+      "prostate",
+      "bladder"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "epididymis_r": {
+    "id": "epididymis_r",
+    "names": {
+      "es": "Epidídimo derecho",
+      "la": "Epididymis dexter",
+      "en": "Right epididymis"
+    },
+    "description": "Epidídimo derecho, conducto muy enrollado adosado al borde posterior del testículo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se ubica en la cara posterolateral del testículo dentro del escroto.",
+          "Tiene cabeza, cuerpo y cola; el conducto epididimario está muy plegado."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Recibe espermatozoides de conductillos eferentes y continúa como conducto deferente.",
+          "Su cabeza recibe conductillos eferentes y su cola continúa con conducto deferente."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Permite maduración funcional y almacenamiento temporal de espermatozoides.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Testículo derecho, Conducto deferente derecho, Escroto.",
+          "Su cabeza recibe conductillos eferentes y su cola continúa con conducto deferente."
+        ]
+      }
+    ],
+    "related_structures": [
+      "testis_r",
+      "ductus_deferens_r",
+      "scrotum"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "ductus_deferens_r": {
+    "id": "ductus_deferens_r",
+    "names": {
+      "es": "Conducto deferente derecho",
+      "la": "Ductus deferens dexter",
+      "en": "Right ductus deferens"
+    },
+    "description": "Conducto deferente derecho, tubo muscular que transporta espermatozoides desde el epidídimo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Comienza en cola epididimaria, asciende por cordón espermático, atraviesa conducto inguinal y entra en pelvis.",
+          "Tiene pared muscular gruesa y luz estrecha; su extremo terminal forma una ampolla."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La ampolla se une al conducto de vesícula seminal para formar conducto eyaculador.",
+          "Se relaciona con vasos del cordón, vejiga y uréter; termina detrás de vejiga."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Sus contracciones impulsan espermatozoides durante emisión.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Epidídimo derecho, Vesícula seminal derecha, Conductos eyaculadores, Próstata.",
+          "Se relaciona con vasos del cordón, vejiga y uréter; termina detrás de vejiga."
+        ]
+      }
+    ],
+    "related_structures": [
+      "epididymis_r",
+      "seminal_vesicle_r",
+      "ejaculatory_ducts",
+      "prostate"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "seminal_vesicle_r": {
+    "id": "seminal_vesicle_r",
+    "names": {
+      "es": "Vesícula seminal derecha",
+      "la": "Vesicula seminalis dextra",
+      "en": "Right seminal vesicle"
+    },
+    "description": "Vesícula seminal derecho, glándula accesoria que aporta líquido al semen.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúa posterior a vejiga, anterior a recto y superior a próstata.",
+          "Es glándula tubular plegada con conducto excretor propio."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Su conducto se une a ampolla deferencial para formar conducto eyaculador.",
+          "Se relaciona con base de vejiga, recto, próstata y conductos deferentes."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Su secreción aporta fructosa y otras sustancias al líquido seminal.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Conducto deferente derecho, Conductos eyaculadores, Próstata, Vejiga urinaria.",
+          "Se relaciona con base de vejiga, recto, próstata y conductos deferentes."
+        ]
+      }
+    ],
+    "related_structures": [
+      "ductus_deferens_r",
+      "ejaculatory_ducts",
+      "prostate",
+      "bladder"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "ejaculatory_ducts": {
+    "id": "ejaculatory_ducts",
+    "names": {
+      "es": "Conductos eyaculadores",
+      "la": "Ductus ejaculatorii",
+      "en": "Ejaculatory ducts"
+    },
+    "description": "Dos conductos que llevan contenido seminal a la uretra prostática.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se forman en región posterior de próstata al unirse ampolla deferencial y conducto de vesícula seminal.",
+          "Son cortos, pares y atraviesan el tejido prostático."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Se abren en la pared posterior de la uretra prostática.",
+          "Sus orificios están a ambos lados del utrículo prostático."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Conducen espermatozoides y secreciones glandulares durante emisión.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Conducto deferente izquierdo, Conducto deferente derecho, Vesícula seminal izquierda, Vesícula seminal derecha.",
+          "Sus orificios están a ambos lados del utrículo prostático."
+        ]
+      }
+    ],
+    "related_structures": [
+      "ductus_deferens_l",
+      "ductus_deferens_r",
+      "seminal_vesicle_l",
+      "seminal_vesicle_r",
+      "prostate",
+      "urethra_male"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "penis": {
+    "id": "penis",
+    "names": {
+      "es": "Pene",
+      "la": "Penis",
+      "en": "Penis"
+    },
+    "description": "Órgano externo masculino que contiene tejido eréctil y porción terminal de la uretra.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se proyecta desde periné y consta de raíz, cuerpo y glande.",
+          "El cuerpo contiene dos cuerpos cavernosos y un cuerpo esponjoso que rodea la uretra esponjosa."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La entrada de sangre en tejido cavernoso produce erección; uretra permite salida de orina y semen.",
+          "Se relaciona con escroto, periné y uretra masculina."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Participa en copulación y expulsión de orina y semen.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Uretra masculina, Escroto, Próstata.",
+          "Se relaciona con escroto, periné y uretra masculina."
+        ]
+      }
+    ],
+    "related_structures": [
+      "urethra_male",
+      "scrotum",
+      "prostate"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "scrotum": {
+    "id": "scrotum",
+    "names": {
+      "es": "Escroto",
+      "la": "Scrotum",
+      "en": "Scrotum"
+    },
+    "description": "Saco cutáneo y muscular que contiene los testículos.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se encuentra inferior al pene y fuera de la cavidad pélvica.",
+          "La pared incluye piel y músculo dartos; un tabique divide dos compartimentos."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Dartos y cremáster modifican posición testicular y superficie expuesta.",
+          "Se continúa con pared abdominal por cordón espermático y contiene cubiertas derivadas de ella."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Protege y sostiene testículos y contribuye a regulación térmica.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Testículo izquierdo, Testículo derecho, Epidídimo izquierdo, Epidídimo derecho.",
+          "Se continúa con pared abdominal por cordón espermático y contiene cubiertas derivadas de ella."
+        ]
+      }
+    ],
+    "related_structures": [
+      "testis_l",
+      "testis_r",
+      "epididymis_l",
+      "epididymis_r",
+      "penis"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "cervix": {
+    "id": "cervix",
+    "names": {
+      "es": "Cuello uterino (cérvix)",
+      "la": "Cervix uteri",
+      "en": "Uterine cervix"
+    },
+    "description": "Porción inferior y estrecha del útero que comunica cavidad uterina y vagina.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se encuentra en la parte superior de la vagina y se proyecta hacia su cúpula.",
+          "Contiene canal cervical, orificio interno hacia útero y externo hacia vagina; pared de tejido conectivo y músculo liso."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "El moco cervical varía con hormonas; el canal permite paso de espermatozoides y sangre menstrual y se dilata durante parto.",
+          "Se continúa con cuerpo uterino y está rodeado por fondos de saco vaginales."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Actúa como barrera y vía de comunicación entre útero y vagina.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Útero, Vagina, Trompas uterinas.",
+          "Se continúa con cuerpo uterino y está rodeado por fondos de saco vaginales."
+        ]
+      }
+    ],
+    "related_structures": [
+      "uterus",
+      "vagina",
+      "fallopian_tubes"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "vulva": {
+    "id": "vulva",
+    "names": {
+      "es": "Vulva",
+      "la": "Vulva",
+      "en": "Vulva"
+    },
+    "description": "Conjunto de estructuras genitales externas femeninas que rodean el vestíbulo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se localiza en periné anterior, entre monte del pubis y región perineal posterior.",
+          "Incluye monte del pubis, labios mayores y menores, clítoris, vestíbulo y aberturas glandulares."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Protege aberturas uretral y vaginal y contiene estructuras sensoriales y eréctiles.",
+          "Se relaciona con periné, uretra femenina y entrada vaginal."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Participa en protección y sensibilidad genital externa.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Labios mayores, Labios menores, Clítoris, Uretra femenina.",
+          "Se relaciona con periné, uretra femenina y entrada vaginal."
+        ]
+      }
+    ],
+    "related_structures": [
+      "labia_majora",
+      "labia_minora",
+      "clitoris",
+      "urethra_female",
+      "vagina"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "labia_majora": {
+    "id": "labia_majora",
+    "names": {
+      "es": "Labios mayores",
+      "la": "Labia majora pudendi",
+      "en": "Labia majora"
+    },
+    "description": "Pliegues cutáneos externos de la vulva que delimitan lateralmente la hendidura pudenda.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se extienden desde monte del pubis hacia región posterior del periné.",
+          "Contienen tejido adiposo y glándulas cutáneas; la superficie externa suele presentar vello después de pubertad."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Flanquean los labios menores y dan cobertura a región vestibular.",
+          "Se continúan con la piel del periné y se sitúan lateralmente a los labios menores."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Protegen parcialmente estructuras genitales externas.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Labios menores, Vulva, Clítoris.",
+          "Se continúan con la piel del periné y se sitúan lateralmente a los labios menores."
+        ]
+      }
+    ],
+    "related_structures": [
+      "labia_minora",
+      "vulva",
+      "clitoris"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "labia_minora": {
+    "id": "labia_minora",
+    "names": {
+      "es": "Labios menores",
+      "la": "Labia minora pudendi",
+      "en": "Labia minora"
+    },
+    "description": "Pliegues cutaneomucosos internos de la vulva que rodean el vestíbulo.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se sitúan medialmente a labios mayores y delimitan vestíbulo vaginal.",
+          "Son pliegues delgados y vascularizados; anteriormente contribuyen a formar prepucio y frenillo del clítoris."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "Rodean las aberturas uretral y vaginal y se continúan alrededor del clítoris.",
+          "Su tamaño, forma y pigmentación varían ampliamente entre personas."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Protegen el vestíbulo y participan en sensibilidad genital.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Labios mayores, Vulva, Clítoris, Uretra femenina.",
+          "Su tamaño, forma y pigmentación varían ampliamente entre personas."
+        ]
+      }
+    ],
+    "related_structures": [
+      "labia_majora",
+      "vulva",
+      "clitoris",
+      "urethra_female",
+      "vagina"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "mammary_gland": {
+    "id": "mammary_gland",
+    "names": {
+      "es": "Glándula mamaria",
+      "la": "Glandula mammaria",
+      "en": "Mammary gland"
+    },
+    "description": "Glándula exocrina especializada que produce leche durante lactancia.",
+    "sections": [
+      {
+        "title": "Ubicación y configuración",
+        "items": [
+          "Se encuentra dentro de la mama, en pared torácica anterior.",
+          "Se organiza en lóbulos y lobulillos con alvéolos secretores; conductos convergen hacia pezón."
+        ]
+      },
+      {
+        "title": "Organización y conexiones",
+        "items": [
+          "La prolactina favorece síntesis de leche y oxitocina su eyección mediante células mioepiteliales.",
+          "Existe en ambos sexos, aunque desarrollo y actividad habitual difieren; se conecta con redes linfáticas."
+        ]
+      },
+      {
+        "title": "Función anatómica y fisiológica",
+        "items": [
+          "Aporta nutrición al lactante y cambia su actividad en embarazo y lactancia.",
+          "Su actividad se integra con las estructuras vecinas y con los mecanismos propios del sistema reproductor."
+        ]
+      },
+      {
+        "title": "Relaciones anatómicas",
+        "items": [
+          "Se estudia en continuidad con Mama izquierda, Mama derecha, Vasos linfáticos, Ganglios linfáticos.",
+          "Existe en ambos sexos, aunque desarrollo y actividad habitual difieren; se conecta con redes linfáticas."
+        ]
+      }
+    ],
+    "related_structures": [
+      "breast_l",
+      "breast_r",
+      "lymphatic_vessels",
+      "lymph_nodes"
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 11: Reproduction and Development",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
+    "source_publisher": "Douglas College, New Westminster and Coquitlam, BC",
+    "source_editor": "Douglas College Biology Department",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (4th ed.), Douglas College Biology Department, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis original revisada contra Unit 11: Reproduction and Development. Material educativo descriptivo; no equivale a validación clínica independiente."
   }
 }

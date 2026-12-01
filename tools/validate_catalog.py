@@ -262,8 +262,83 @@ def main() -> None:
         "Faltan fichas musculares o sensoriales: "
         + ", ".join(sorted(missing_muscular_and_sensory_fiches))
     )
-    assert len(details) - 1 >= 103, (
-        f"Se esperaban al menos 103 fichas profundas; hay {len(details) - 1}"
+    required_cardio_urinary_endocrine_lymphatic_reproductive_fiches = {
+        "aorta",
+        "arteries_thorax",
+        "arteries_abdomen",
+        "arteries_head",
+        "arteries_arm_l",
+        "arteries_arm_r",
+        "arteries_leg_l",
+        "arteries_leg_r",
+        "arteries_pelvis",
+        "carotid_l",
+        "carotid_r",
+        "coronary_arteries",
+        "vena_cava_inferior",
+        "pulmonary_vessels",
+        "vena_cava_superior",
+        "veins_abdomen",
+        "veins_thorax",
+        "veins_arm_l",
+        "veins_arm_r",
+        "veins_leg_l",
+        "veins_leg_r",
+        "veins_pelvis",
+        "arterioles",
+        "venules",
+        "capillaries",
+        "hepatic_portal_vein",
+        "pulmonary_artery",
+        "pulmonary_veins",
+        "coronary_veins",
+        "lymph",
+        "lymphatic_vessels",
+        "thoracic_duct",
+        "right_lymphatic_duct",
+        "palatine_tonsils",
+        "pharyngeal_tonsil",
+        "peyer_patches",
+        "parathyroid_glands",
+        "pineal_gland",
+        "islets_of_langerhans",
+        "endocrine_pancreas",
+        "ureter_l",
+        "ureter_r",
+        "bladder",
+        "renal_cortex",
+        "renal_medulla",
+        "renal_pelvis",
+        "nephron",
+        "glomerulus",
+        "urethra_male",
+        "urethra_female",
+        "breast_l",
+        "breast_r",
+        "fallopian_tubes",
+        "prostate",
+        "epididymis_l",
+        "ductus_deferens_l",
+        "seminal_vesicle_l",
+        "epididymis_r",
+        "ductus_deferens_r",
+        "seminal_vesicle_r",
+        "ejaculatory_ducts",
+        "penis",
+        "scrotum",
+        "cervix",
+        "vulva",
+        "labia_majora",
+        "labia_minora",
+        "mammary_gland"
+    }
+    missing_system_expansion_fiches = required_cardio_urinary_endocrine_lymphatic_reproductive_fiches - set(details)
+    assert not missing_system_expansion_fiches, (
+        "Faltan fichas de la ampliación cardiovascular, urinaria, endocrina, linfática o reproductiva: "
+        + ", ".join(sorted(missing_system_expansion_fiches))
+    )
+    assert len(details) - 1 >= 171, (
+        f"Se esperaban al menos 171 fichas profundas; hay {len(details) - 1}"
     )
 
     metadata = details.get("_metadata", {})

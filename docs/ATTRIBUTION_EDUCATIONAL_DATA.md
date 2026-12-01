@@ -2,9 +2,9 @@
 
 ## Fichas anatómicas incorporadas
 
-El repositorio contiene 103 fichas anatómicas profundas en español (25 iniciales, 19 de la ampliación general y 59 musculares y sensoriales): corazón, fémures izquierdo y derecho, riñones izquierdo y derecho, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales izquierda y derecha, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor masculino, testículos izquierdo y derecho, útero, ovarios izquierdo y derecho, vagina, clítoris y articulación coxofemoral izquierda; pulmones derecho e izquierdo, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, columnas cervical, torácica y lumbar, húmeros derecho e izquierdo. grupos musculares abdominales, dorsales, de pantorrilla, pectorales, deltoides, diafragma, pie, antebrazo, glúteos, isquiotibiales, mano, iliopsoas, aductores, intercostales, cuello, cuádriceps, manguito rotador, región anterior de la pierna, cintura escapular, trapecio, brazo, bíceps braquial, tríceps braquial, gastrocnemio, sóleo y esternocleidomastoideo (con fichas bilaterales cuando corresponde); ambos ojos, retina, córnea, cristalino, cóclea, aparato vestibular, epitelio olfatorio y botones gustativos.
+El repositorio contiene 171 fichas anatómicas profundas en español (25 iniciales, 19 de la ampliación general y 59 musculares y sensoriales): corazón, fémures izquierdo y derecho, riñones izquierdo y derecho, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales izquierda y derecha, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor masculino, testículos izquierdo y derecho, útero, ovarios izquierdo y derecho, vagina, clítoris y articulación coxofemoral izquierda; pulmones derecho e izquierdo, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, columnas cervical, torácica y lumbar, húmeros derecho e izquierdo. grupos musculares abdominales, dorsales, de pantorrilla, pectorales, deltoides, diafragma, pie, antebrazo, glúteos, isquiotibiales, mano, iliopsoas, aductores, intercostales, cuello, cuádriceps, manguito rotador, región anterior de la pierna, cintura escapular, trapecio, brazo, bíceps braquial, tríceps braquial, gastrocnemio, sóleo y esternocleidomastoideo (con fichas bilaterales cuando corresponde); ambos ojos, retina, córnea, cristalino, cóclea, aparato vestibular, epitelio olfatorio y botones gustativos.
 
-Las fichas se redactaron como paráfrasis originales en español a partir de capítulos concretos de las primeras ediciones de las obras de Douglas College indicadas abajo. Cada registro conserva su propio capítulo, URL, edición, licencia y atribución digital. Las fichas no reutilizan las imágenes o figuras de los libros.
+Las fichas se redactaron como paráfrasis originales en español a partir de capítulos concretos de las ediciones de las obras de Douglas College indicadas abajo. Cada registro conserva su propio capítulo, URL, edición, licencia y atribución digital. Las fichas no reutilizan las imágenes o figuras de los libros.
 
 ## Volumen I — Douglas College Human Anatomy & Physiology I (1st ed.)
 
@@ -83,3 +83,16 @@ Las fichas sensoriales son paráfrasis originales de Douglas College Human Anato
 - https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/
 
 La cobertura muscular profunda es de 50/51 entradas del índice; la ficha del suelo pélvico queda pendiente de una fuente detallada cuya licencia permita incorporarla. Las nueve entradas sensoriales actuales del catálogo cuentan con ficha. Este recuento describe las entradas documentadas, no garantiza que el catálogo contenga todas las estructuras anatómicas existentes.
+
+
+## Capítulos incorporados en la ampliación cardiovascular, urinaria, endocrina, linfática y reproductiva
+
+Las 68 fichas nuevas son paráfrasis originales en español de unidades concretas de *Douglas College Human Anatomy & Physiology II (4th ed.)*, elaborada por Douglas College Biology Department. La edición declara licencia Creative Commons Attribution 4.0 International (CC BY 4.0), excepto donde se indique lo contrario. Libro y licencia: https://pressbooks.bccampus.ca/dcbiol120312094thed/.
+
+- Unidad 1, *The Endocrine System*: https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-1-the-endocrine-system/
+- Unidad 4, *Blood Vessels and Circulation*: https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-4-blood-vessels-and-circulation/
+- Unidad 5, *The Lymphatic System, Resistance & Immunity*: https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-5-the-lymphatic-system-resistance-immunity/
+- Unidad 10, *The Urinary System*: https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/
+- Unidad 11, *Reproduction and Development*: https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/
+
+Cada registro conserva URL, edición, licencia y atribución digital exigida: “Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed”. Se mantiene la separación entre estructuras con malla y fichas informativas sin geometría 3D. La cobertura declarada corresponde a las entradas actuales del índice local, no a la totalidad de la anatomía humana.
