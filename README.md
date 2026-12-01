@@ -13,7 +13,7 @@ Atlas anatómico educativo e interactivo, Android primero, desarrollado con Godo
 - Filtros por sistema y controles de visibilidad de piel, esqueleto, músculos, órganos, vasos y nervios.
 - Índice local con 263 entradas: 147 entradas originales de Open Anatomy 3D y 116 entradas informativas adicionales sin malla 3D, con nombres en español e inglés, claves estables y cobertura organizada en 13 categorías de sistemas.
 - Panel de ficha y guardado local de modo/selección.
-- 44 fichas anatómicas profundas en español: las 25 iniciales más 19 nuevas para pulmones derecho e izquierdo, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, columnas cervical/torácica/lumbar y húmeros derecho e izquierdo. Cada ficha conserva fuente, edición, licencia CC BY 4.0 y atribución específica.
+- 103 fichas anatómicas profundas en español: 25 iniciales, 19 incorporadas en sistemas respiratorio, digestivo, linfático, nervioso y esquelético, 50 musculares y 9 sensoriales. Cada ficha conserva fuente, edición, licencia CC BY 4.0 y atribución específica.
 - Tutor anatómico local que busca en los índices y consulta las fichas profundas guardadas en el dispositivo. No necesita internet para ese contenido. La generación de respuestas con Gemini sigue siendo una función online opcional.
 - Dedicatoria en Información: “para amorcito de parte de motito que te ama mucho”.
 
@@ -106,7 +106,7 @@ VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human 
 - Los catálogos externos usan TA2 solo cuando hay una equivalencia exacta; si no existe, muestran el término latino o inglés de origen y marcan la traducción española como pendiente.
 - La construcción UBERON genera un índice offline de definiciones originales en inglés, identificadores y relaciones jerárquicas, con licencia CC BY 3.0. Estas relaciones ontológicas no se presentan como inserciones, irrigación o inervación.
 - La ficha externa muestra la fuente, nombre del nodo, identificador ontológico y datos del mapeo oficial cuando están disponibles.
-- El catálogo local mantiene 263 entradas y 44 fichas profundas con fuentes. Las 116 entradas informativas sin malla y las estructuras de los atlas que todavía no tengan contenido profundo siguen marcadas como pendientes; la nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
+- El catálogo local mantiene 263 entradas y 103 fichas profundas con fuentes. En el sistema muscular tienen ficha 50 de 51 entradas; el suelo pélvico sigue pendiente de una fuente detallada compatible con la licencia del proyecto. Las demás estructuras sin ficha profunda permanecen marcadas como pendientes; la nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
 
 ### Distribución sin conexión
 
@@ -119,7 +119,7 @@ La instalación Android incluye cuatro paquetes offline separados: Z-Anatomy mas
 - La prueba de CI confirmó 128 estructuras seleccionables del modelo base masculino y 133 del femenino, además de la correspondencia de los 3.478 nodos Z-Anatomy y los 264 nodos HuBMAP con geometría 3D.
 - La prueba offline comprueba que los ZIP integrados existan en `res://`, que contengan todos los GLB requeridos y sus licencias, y que Godot pueda reconstruir las escenas sin solicitar archivos por internet.
 - APK Android de depuración generada y validada por CI el 26 de noviembre de 2026: ejecución [45896481734](https://github.com/Roxell44444/Atlas-de-Anatomia/actions/runs/45896481734), artefacto `atlas-anatomia-android-debug`, APK de aproximadamente 90 MB. El artefacto temporal se conserva durante 14 días.
-- Hay 44 fichas profundas con fuente y atribución CC BY 4.0: 25 iniciales y 19 añadidas en la ampliación de diciembre de 2026. Se incorporaron pulmones, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, regiones cervical/torácica/lumbar de la columna y ambos húmeros. Las demás entradas del índice continúan pendientes de documentación anatómica profunda; los términos de nomenclatura y ontología no se cuentan como fichas completas.
+- Hay 103 fichas profundas con fuente y atribución CC BY 4.0: 25 iniciales, 19 de la ampliación general y 59 nuevas del sistema muscular y los sentidos. Se incorporaron fichas para los grupos musculares indexados (50 de 51 entradas) y para las 9 entradas sensoriales actuales. El suelo pélvico continúa pendiente de una fuente compatible. Los términos de nomenclatura y ontología no se cuentan como fichas completas.
 - VOXEL-MAN aún no está integrado: sus 232 objetos están disponibles como volumen etiquetado y requieren conversión a superficies, asignación anatómica y validación antes de incorporarse. El paquete previo de 20 STL óseos es solo piloto.
 - La interfaz está orientada a móvil y el proyecto configura orientación vertical. Todavía falta validar gestos, calidad visual, navegación táctil y rendimiento en un teléfono Android físico. El tutor local funciona sin red sobre los índices y fichas incorporados; Gemini no está conectado y requerirá backend y conexión.
 
