@@ -186,6 +186,23 @@
       "limitations": "Incomplete elbow region; grouped phalanges, cranium with maxilla, sacrum with coccyx, undivided sternum; hyoid, other sesamoids and costal cartilages absent. Single adult cadaveric male reference, not representative of all anatomical variation."
     },
     {
+      "id": "hra_v15_female",
+      "name": "HuBMAP / Human Reference Atlas Female v1.5 — mallas nombradas",
+      "sex": "female",
+      "coverage": "866 estructuras con malla nombrada en diez sistemas de la referencia femenina: integumentario, esquelético, muscular, circulatorio, respiratorio, digestivo, urinario, reproductor, nervioso y linfático",
+      "structures": 866,
+      "license": "CC BY 4.0",
+      "attribution": "HuBMAP Consortium / Human Reference Atlas, 3D Reference Organ Set for Female v1.5, united female GLB, DOI 10.48539/HBM352.BTSQ.586, CC BY 4.0. Redistributed as an optimized, meshopt-compressed GLB by Femora Atlas (zer01dollars/female-body-atlas, revision df09cbf3ef8b62dd9ec3d41571d03b86080b08f6). BodyParts3D/FMA is used only for nomenclature enrichment; no BodyParts3D male polygon geometry is included.",
+      "source_repository": "https://github.com/zer01dollars/female-body-atlas",
+      "source_revision": "df09cbf3ef8b62dd9ec3d41571d03b86080b08f6",
+      "source_url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.5/assets/3d-vh-f-united.glb",
+      "source_doi": "https://doi.org/10.48539/HBM352.BTSQ.586",
+      "source_files": ["public/models/female-atlas.glb", "src/data/mesh-catalog.ts"],
+      "status": "integration_pipeline_added; checks pinned source hashes and one actual GLB node for each of 866 named entries; 22 blank source records are excluded; runtime and offline package validation pending",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Female HRA reference model, not all anatomical variations. The source lists 888 entries, but 22 have no ID/name and cannot be offered as identified selectable structures. Local detailed fiches are attached only when exact anatomical equivalence is established."
+    },
+    {
       "id": "voxel_man_sio",
       "name": "VOXEL-MAN — Segmented Internal Organs of the Visible Human Male",
       "sex": "male",
