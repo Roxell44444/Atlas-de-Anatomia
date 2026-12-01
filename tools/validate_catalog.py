@@ -165,6 +165,36 @@ def main() -> None:
     )
     assert len(extras) == 116, f"Número inesperado de entradas informativas: {len(extras)}"
 
+
+    required_expanded_fiches = {
+        "lung_r",
+        "lung_l",
+        "trachea",
+        "bronchi",
+        "stomach",
+        "esophagus",
+        "colon",
+        "spleen",
+        "thymus",
+        "brain",
+        "brainstem",
+        "cerebellum",
+        "spinal_cord",
+        "skull",
+        "spine_cervical",
+        "spine_thoracic",
+        "spine_lumbar",
+        "humerus_l",
+        "humerus_r"
+    }
+    missing_expanded_fiches = required_expanded_fiches - set(details)
+    assert not missing_expanded_fiches, (
+        "Faltan fichas de la ampliación anatómica: " + ", ".join(sorted(missing_expanded_fiches))
+    )
+    assert len(details) - 1 >= 44, (
+        f"Se esperaban al menos 44 fichas profundas; hay {len(details) - 1}"
+    )
+
     metadata = details.get("_metadata", {})
     assert metadata.get("commercial_use_clearance_required") is True, (
         "El catálogo de fichas debe exigir revisión de licencia antes de distribución."
