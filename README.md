@@ -117,7 +117,7 @@ La instalación Android validada previamente incluye cuatro paquetes offline sep
 ## Estado y límites actuales
 
 - El proyecto Godot y su interfaz inicial ya están en el repositorio.
-- Los modelos base masculino y femenino y los paquetes externos Z-Anatomy, HuBMAP y HRA CCF v1.2 para ambos sexos se incluyen en la APK. La aplicación extrae cada paquete de forma local al seleccionarlo por primera vez.
+- Los modelos base masculino y femenino y los paquetes externos Z-Anatomy, HuBMAP y HRA CCF v1.2 para ambos sexos se incluyen en la APK validada anteriormente. Los paquetes nuevos BoneHub (143 huesos) y Visible Human Female Muscles (76 músculos) están en la rama de integración y pendientes de CI. La aplicación extrae cada paquete de forma local al seleccionarlo por primera vez.
 - La prueba de CI confirmó 128 estructuras seleccionables del modelo base masculino y 133 del femenino, además de la correspondencia de los 3.478 nodos Z-Anatomy y los 264 nodos HuBMAP con geometría 3D. La nueva rama añade validación reproducible de dos paquetes femeninos: 143 huesos y 76 músculos individuales; ambos siguen pendientes de ejecución CI.
 - La prueba offline comprueba que los ZIP integrados existan en `res://`, que contengan todos los GLB requeridos y sus licencias, y que Godot pueda reconstruir las escenas sin solicitar archivos por internet.
 - APK Android de depuración generada y validada por CI el 26 de noviembre de 2026: ejecución [45896481734](https://github.com/Roxell44444/Atlas-de-Anatomia/actions/runs/45896481734), artefacto `atlas-anatomia-android-debug`, APK de aproximadamente 90 MB. El artefacto temporal se conserva durante 14 días.
