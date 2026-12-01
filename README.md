@@ -71,6 +71,18 @@ Los paquetes se extraen localmente a `user://external_atlases/`; la primera sele
 VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human etiquetado y requieren extracción de superficies y validación espacial antes de incorporarse al visor.
 
 
+## Última compilación Android validada
+
+- Ejecución de GitHub Actions: [#46292120548](https://github.com/Roxell44444/Atlas-de-Anatomia/actions/runs/46292120548), resultado **success**.
+- La validación confirmó que los cuatro atlas externos están empaquetados físicamente dentro del APK y se reconstruyen sin conexión.
+- Z-Anatomy masculino: 3.478 estructuras, 13 GLB, 88.951.779 bytes.
+- HRA femenino anterior: 264 estructuras, 7 GLB, 26.262.344 bytes.
+- HRA CCF v1.2 masculino: 627 estructuras, 2 GLB, 87.600.783 bytes.
+- HRA CCF v1.2 femenino: 569 estructuras, 4 GLB, 88.565.014 bytes.
+- Total comprobado: 26 modelos GLB y 291.379.920 bytes de atlas externos dentro del APK. El APK de depuración exportado mide 1.285.733.533 bytes.
+- El índice UBERON offline contiene 15.047 términos y 2.311 correspondencias enriquecidas con definiciones/relaciones jerárquicas validadas.
+- Artefacto de CI: `atlas-anatomia-android-debug`. Es una compilación de depuración validada por el flujo automatizado; todavía requiere instalación y prueba funcional en un teléfono Android real.
+
 ## Ampliación anatómica A/B en curso
 
 ### Modelos y selección 3D
@@ -79,6 +91,10 @@ VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human 
 - Z-Anatomy permanece como atlas masculino independiente, CC BY-SA 4.0.
 - HuBMAP/HRA v1.5 femenino anterior permanece como conjunto independiente de órganos de referencia, CC BY 4.0; no representa un cuerpo femenino completo.
 - Se incorpora una segunda opción de referencia HRA CCF v1.2 masculina y otra femenina, basadas en la biblioteca oficial 3D Reference Object Library y su tabla ASCT+B 3D Models Mapping v1.2 (DOI 10.48539/HBM858.DNFV.736), ambas CC BY 4.0.
+- La compilación validada genera un paquete masculino HRA v1.2 con 627 estructuras seleccionables en 2 GLB y un paquete femenino con 569 estructuras en 4 GLB. Se prefiere el cuerpo unificado cuando contiene el nodo anatómico, evitando duplicar superficies con los GLB individuales; estos se usan como respaldo cuando corresponde.
+- El visor dispone de capas independientes para cardiovascular, respiratorio, digestivo, urinario, reproductor y endocrino, además de piel, huesos, músculos, órganos, vasos, sistema linfático, nervios y sentidos.
+- La nomenclatura española se resuelve contra TA2 cuando hay equivalencia comprobable; el resto conserva su etiqueta original y no se presenta como traducción verificada. La atribución de TA2 CC BY-SA 4.0 se mantiene separada de la licencia CC BY 4.0 de los modelos HRA.
+- La compilación incorpora un índice UBERON offline con 15.047 términos y 2.311 estructuras enriquecidas; conserva identificadores, definiciones y relaciones jerárquicas de la ontología.
 - El registro de HRA v1.2 identifica 78 modelos originales (41 femeninos y 37 masculinos). La tabla de mapeo tiene 2.058 filas de origen; la cantidad final de estructuras seleccionables se calcula después de comprobar cada nodo y su malla, y no debe equipararse automáticamente al número de filas.
 - Se excluyen los modelos cerebrales de Allen Institute porque sus metadatos de objeto indican condiciones distintas a CC BY 4.0.
 - Los atlas se mantienen en espacios de coordenadas separados. No se superponen ni se combinan geometrías de fuentes distintas sin una validación independiente de ejes, unidades, orientación, escala y registro anatómico.
