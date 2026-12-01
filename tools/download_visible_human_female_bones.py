@@ -9,7 +9,6 @@ from __future__ import annotations
 import hashlib
 import io
 import json
-import math
 import subprocess
 import sys
 import urllib.parse
@@ -71,8 +70,6 @@ def normalize_name(stem: str) -> tuple[str, str]:
     if side:
         words = words[:-1]
     english = " ".join(words).replace("  ", " ").strip().title()
-    if side:
-        english += " (" + side.title() + ")"
     return english, side
 
 
@@ -151,7 +148,7 @@ def main() -> None:
         structures.append({
             "key": "bonehub_vhf_" + safe_key,
             "names": {"es": "", "en": english, "la": ""},
-            "label": english,
+            "label": english + (" (" + side.title() + ")" if side else ""),
             "system_id": "skeletal",
             "mesh_file": MODEL_FILE,
             "node_name": name,
@@ -225,7 +222,7 @@ def main() -> None:
         "source_revision": revision,
         "source_doi": "https://doi.org/10.57967/hf/10464",
         "source_paper_doi": "https://doi.org/10.1038/s41597-022-01905-2",
-        "coordinate_space": "Visible Human Female aligned CT; millimetres converted to metres; RAS to glTF Y-up; separate atlas",
+        "coordinate_space": "Visible Human Female aligned CT-derived surface meshes; source coordinate orientation preserved except for documented millimetre-to-metre scale and RAS-to-glTF Y-up axis conversion; separate atlas",
         "limitations": LIMITATIONS,
         "models": [MODEL_FILE],
         "systems": [{"system": "skeletal", "count": len(structures)}],
