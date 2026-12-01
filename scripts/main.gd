@@ -182,6 +182,8 @@ func _build_interface() -> void:
 	atlas_dropdown.set_item_metadata(4, "hra_v12_female")
 	atlas_dropdown.add_item("Visible Human · huesos femeninos")
 	atlas_dropdown.set_item_metadata(5, "visible_human_female_bones")
+	atlas_dropdown.add_item("Visible Human · músculos de piernas")
+	atlas_dropdown.set_item_metadata(6, "visible_human_female_lower_limb_muscles")
 	atlas_dropdown.item_selected.connect(_on_atlas_changed)
 	layout.add_child(atlas_dropdown)
 
@@ -524,7 +526,7 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		_apply_depth_step(0)
 		_refresh_list()
 		return
-	if (atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male") or (atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones"] and mode != "female"):
+	if (atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male") or (atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones", "visible_human_female_lower_limb_muscles"] and mode != "female"):
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 		_populate_system_filter()
@@ -667,7 +669,8 @@ func _external_atlas_label(atlas_id: String) -> String:
 		"hubmap_hra_female": "Human Reference Atlas femenino",
 		"hra_v12_male": "HRA v1.2 masculino",
 		"hra_v12_female": "HRA v1.2 femenino",
-		"visible_human_female_bones": "Visible Human femenino · huesos individuales"
+		"visible_human_female_bones": "Visible Human femenino · huesos individuales",
+		"visible_human_female_lower_limb_muscles": "Visible Human femenino · músculos de miembro inferior"
 	}
 	return str(labels.get(atlas_id, atlas_id))
 
@@ -696,10 +699,11 @@ func _set_mode(next_mode: String, save: bool) -> void:
 	atlas_dropdown.set_item_disabled(3, mode != "male")
 	atlas_dropdown.set_item_disabled(4, mode != "female")
 	atlas_dropdown.set_item_disabled(5, mode != "female")
+	atlas_dropdown.set_item_disabled(6, mode != "female")
 	if active_atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male":
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
-	if active_atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones"] and mode != "female":
+	if active_atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones", "visible_human_female_lower_limb_muscles"] and mode != "female":
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 	if viewer != null:
