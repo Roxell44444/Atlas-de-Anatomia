@@ -493,6 +493,7 @@ func _external_system_label(system_id: String) -> String:
 	var labels := {
 		"articular": "Articulaciones",
 		"cardiovascular": "Vasos y corazón",
+		"circulatory": "Sistema circulatorio",
 		"digestive": "Sistema digestivo",
 		"endocrine": "Sistema endocrino",
 		"integumentary": "Piel",
