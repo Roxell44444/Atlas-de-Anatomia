@@ -2,7 +2,7 @@
 """Build a male Visible Human full-skeleton atlas from BoneHub CC BY 4.0 STLs.
 
 The atlas stays in its own coordinate space and is packaged separately from the
-Open Anatomy, Z-Anatomy and HuBMAP scenes. No male meshes are reused.
+Open Anatomy, Z-Anatomy and HuBMAP scenes. No female meshes are reused.
 """
 from __future__ import annotations
 
