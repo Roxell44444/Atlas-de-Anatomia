@@ -2,7 +2,7 @@
 
 ## Fichas anatómicas incorporadas
 
-El repositorio contiene 44 fichas anatómicas profundas en español (25 iniciales y 19 incorporadas en la ampliación de diciembre de 2026): corazón, fémures izquierdo y derecho, riñones izquierdo y derecho, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales izquierda y derecha, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor masculino, testículos izquierdo y derecho, útero, ovarios izquierdo y derecho, vagina, clítoris y articulación coxofemoral izquierda; pulmones derecho e izquierdo, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, columnas cervical, torácica y lumbar, húmeros derecho e izquierdo.
+El repositorio contiene 103 fichas anatómicas profundas en español (25 iniciales, 19 de la ampliación general y 59 musculares y sensoriales): corazón, fémures izquierdo y derecho, riñones izquierdo y derecho, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales izquierda y derecha, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor masculino, testículos izquierdo y derecho, útero, ovarios izquierdo y derecho, vagina, clítoris y articulación coxofemoral izquierda; pulmones derecho e izquierdo, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, columnas cervical, torácica y lumbar, húmeros derecho e izquierdo. grupos musculares abdominales, dorsales, de pantorrilla, pectorales, deltoides, diafragma, pie, antebrazo, glúteos, isquiotibiales, mano, iliopsoas, aductores, intercostales, cuello, cuádriceps, manguito rotador, región anterior de la pierna, cintura escapular, trapecio, brazo, bíceps braquial, tríceps braquial, gastrocnemio, sóleo y esternocleidomastoideo (con fichas bilaterales cuando corresponde); ambos ojos, retina, córnea, cristalino, cóclea, aparato vestibular, epitelio olfatorio y botones gustativos.
 
 Las fichas se redactaron como paráfrasis originales en español a partir de capítulos concretos de las primeras ediciones de las obras de Douglas College indicadas abajo. Cada registro conserva su propio capítulo, URL, edición, licencia y atribución digital. Las fichas no reutilizan las imágenes o figuras de los libros.
 
@@ -68,3 +68,18 @@ Las 19 fichas nuevas son paráfrasis originales de secciones concretas de las pr
 - Volumen II, capítulo 23.5, *The Small and Large Intestines*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-5-the-small-and-large-intestines/
 
 Las fichas distinguen descripción, organización, relaciones y función en apartados separados. El estado de ficha profunda no significa validación clínica independiente; el contenido es educativo y su fuente y licencia se muestran en la aplicación.
+
+
+## Capítulos incorporados en la ampliación muscular y sensorial
+
+Las fichas musculares son paráfrasis originales de secciones específicas de Douglas College Human Anatomy & Physiology I (1st ed.), editado por Jennifer M. Barker, bajo licencia CC BY 4.0:
+
+- Capítulo 11.3, *Axial Muscles of the Head, Neck, and Back*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-3-axial-muscles-of-the-head-neck-and-back/
+- Capítulo 11.4, *Axial Muscles of the Abdominal Wall, and Thorax*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-4-axial-muscles-of-the-abdominal-wall-and-thorax/
+- Capítulo 11.5, *Muscles of the Pectoral Girdle and Upper Limbs*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/
+- Capítulo 11.6, *Appendicular Muscles of the Pelvic Girdle and Lower Limbs*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/
+
+Las fichas sensoriales son paráfrasis originales de Douglas College Human Anatomy & Physiology II (1st ed.), capítulo 14.1, *Sensory Perception*, editado por Jennifer M. Barker y licenciado CC BY 4.0:
+- https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/
+
+La cobertura muscular profunda es de 50/51 entradas del índice; la ficha del suelo pélvico queda pendiente de una fuente detallada cuya licencia permita incorporarla. Las nueve entradas sensoriales actuales del catálogo cuentan con ficha. Este recuento describe las entradas documentadas, no garantiza que el catálogo contenga todas las estructuras anatómicas existentes.
