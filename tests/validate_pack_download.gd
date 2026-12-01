@@ -24,6 +24,12 @@ const PACKS := [
 		"id": "hra_v12_female",
 		"catalog": "res://data/external_atlas_catalog_hra_v12_female.json",
 		"minimum_structures": 200
+	},
+	{
+		"id": "visible_human_female_bones",
+		"catalog": "res://data/external_atlas_catalog_visible_human_female_bones.json",
+		"expected_structures": 143,
+		"expected_models": 1
 	}
 ]
 
@@ -190,5 +196,5 @@ func _run() -> void:
 		reader.close()
 		print("OK paquete ", pack_id, ": ", expected_files.size(), " GLB; ", validated_meshes, " MeshInstance3D; ", validated_nodes, " nodos de mapeo con geometría; ", structures.size(), " estructuras; licencias incluidas.")
 
-	print("VALIDACIÓN OFFLINE CORRECTA: los cuatro atlas están empaquetados y sus mallas/nodos se reconstruyen sin internet.")
+	print("VALIDACIÓN OFFLINE CORRECTA: todos los atlas están empaquetados y sus mallas/nodos se reconstruyen sin internet.")
 	quit(0)
