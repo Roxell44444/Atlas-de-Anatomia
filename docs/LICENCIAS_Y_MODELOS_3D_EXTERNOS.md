@@ -46,7 +46,14 @@
 - Limitaciones publicadas: codo incompleto; falanges por dedo; cráneo con maxilar agrupados; sacro con cóccix; esternón indiviso; hioides, otros sesamoideos y cartílagos costales ausentes. Se muestran en la ficha de cada malla.
 - Se mantiene como atlas independiente de HRA y Open Anatomy porque los sujetos, coordenadas y cobertura no son iguales. No se superpone hasta realizar un registro espacial independiente.
 
-### 6. Visible Human Female — 76 músculos de cadera y miembro inferior
+### 6. BoneHub — Visible Human Male, 142 huesos individuales
+
+- Fuente: `BoneHub/visible-human-3d-models`, carpeta `visible_human_3d_models/CT/Mesh/01_Male`.
+- 142 mallas STL individuales derivadas de CT; licencia CC BY 4.0. DOI del conjunto: https://doi.org/10.57967/hf/10464. También se cita Andreassen et al. (2023), DOI https://doi.org/10.1038/s41597-022-01905-2.
+- Se mantiene un nodo por hueso, con revisión fuente, hashes, atribución y licencia en el ZIP. Se conserva como atlas independiente de Z-Anatomy/HRA.
+- Limitaciones documentadas: codo incompleto, falanges agrupadas, cráneo con maxilar, sacro con cóccix, esternón indiviso, hioides, otros sesamoideos y cartílagos costales ausentes.
+
+### 7. Visible Human Female — 76 músculos de cadera y miembro inferior
 
 - Publicación primaria: Andreassen et al. (2023), *Three Dimensional Lower Extremity Musculoskeletal Geometry of the Visible Human Female and Male*, Scientific Data 10, 34. DOI: https://doi.org/10.1038/s41597-022-01905-2. Licencia CC BY 4.0.
 - Se distribuyen 76 geometrías femeninas de músculos individuales de cadera, muslo y pierna, extraídas de los chunks `female-13.bin` y `female-14.bin` del atlas derivado Human-Atlas. La revisión, manifiesto y hashes se fijan en el script de compilación.
@@ -78,11 +85,11 @@ Los paquetes preparados se publican en la rama `atlas-model-assets` del reposito
 - `packs/z_anatomy_male.zip` — 88.951.779 bytes, Z-Anatomy, CC BY-SA 4.0.
 - `packs/hubmap_hra_female.zip` — 26.262.344 bytes, Human Reference Atlas, CC BY 4.0.
 
-La APK validada anteriormente integra cuatro paquetes de atlas anatómicos principales: Z-Anatomy masculino, HuBMAP/HRA femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. La rama de integración añade dos paquetes femeninos independientes —143 huesos y 76 músculos—, que todavía deben superar CI antes de considerarse incluidos en una APK. La aplicación extrae los GLB preparados en `user://external_atlases/<atlas_id>/` al seleccionar cada atlas por primera vez y carga las escenas mediante `GLTFDocument`. La extracción y la carga posteriores no requieren internet. Cada ZIP conserva `NOTICE`, `LICENSE` y, para HRA v1.2, la tabla oficial ASCT+B usada para vincular estructuras y modelos.
+La APK validada anteriormente integra cuatro paquetes de atlas anatómicos principales: Z-Anatomy masculino, HuBMAP/HRA femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. La rama de integración añade tres atlas independientes —142 huesos masculinos, 143 huesos femeninos y 76 músculos femeninos—, que todavía deben superar CI antes de considerarse incluidos en una APK. La aplicación extrae los GLB preparados en `user://external_atlases/<atlas_id>/` al seleccionar cada atlas por primera vez y carga las escenas mediante `GLTFDocument`. La extracción y la carga posteriores no requieren internet. Cada ZIP conserva `NOTICE`, `LICENSE` y, para HRA v1.2, la tabla oficial ASCT+B usada para vincular estructuras y modelos.
 
 ## Estado
 
-El registro de fuentes y licencias está en `data/third_party_anatomy_sources.json`. CI verifica los hashes de los archivos originales, convierte y simplifica las mallas y comprueba los nodos de los atlas incluidos. La rama `visible-human-female-bones` incorpora dos pipelines y sus pruebas para 143 huesos y 76 músculos femeninos; la importación y el empaquetado Android todavía deben pasar CI antes de declararse completados. VOXEL-MAN está identificado y su licencia documentada, pero la extracción de superficies y la alineación espacial siguen pendientes.
+El registro de fuentes y licencias está en `data/third_party_anatomy_sources.json`. CI verifica los hashes de los archivos originales, convierte y simplifica las mallas y comprueba los nodos de los atlas incluidos. La rama `visible-human-female-bones` incorpora tres pipelines y sus pruebas para 142 huesos masculinos, 143 huesos femeninos y 76 músculos femeninos; la importación y el empaquetado Android todavía deben pasar CI antes de declararse completados. VOXEL-MAN está identificado y su licencia documentada, pero la extracción de superficies y la alineación espacial siguen pendientes.
 
 
 ## Correspondencia entre el catálogo local y los nodos 3D
