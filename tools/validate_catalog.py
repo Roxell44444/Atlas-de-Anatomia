@@ -96,6 +96,7 @@ def main() -> None:
         "visible_human_male_bones",
         "visible_human_female_bones",
         "visible_human_female_lower_limb_muscles",
+        "hra_v15_female",
     }
     assert set(source_by_id) == expected_external_sources, (
         f"El registro de atlas externos no coincide: {sorted(source_by_id)}"
@@ -112,6 +113,12 @@ def main() -> None:
         assert item.get("source_repository"), f"Falta la procedencia en {source_id}"
         assert item.get("attribution"), f"Falta la atribución en {source_id}"
         assert item.get("limitations"), f"Faltan las limitaciones en {source_id}"
+    hra15 = source_by_id["hra_v15_female"]
+    assert hra15["license"] == "CC BY 4.0"
+    assert hra15["sex"] == "female"
+    assert hra15["structures"] == 866
+    assert "10.48539/HBM352.BTSQ.586" in hra15["source_doi"]
+    assert "22" in hra15["limitations"]
     assert source_by_id["z_anatomy_male"]["license"] == "CC BY-SA 4.0"
     assert len(source_by_id["z_anatomy_male"]["models"]) == 13
     assert source_by_id["hubmap_hra_female"]["license"] == "CC BY 4.0"
