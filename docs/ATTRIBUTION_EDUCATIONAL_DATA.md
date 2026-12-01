@@ -2,7 +2,7 @@
 
 ## Fichas anatómicas incorporadas
 
-El repositorio contiene 171 fichas anatómicas profundas en español (25 iniciales, 19 de la ampliación general y 59 musculares y sensoriales): corazón, fémures izquierdo y derecho, riñones izquierdo y derecho, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales izquierda y derecha, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor masculino, testículos izquierdo y derecho, útero, ovarios izquierdo y derecho, vagina, clítoris y articulación coxofemoral izquierda; pulmones derecho e izquierdo, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, columnas cervical, torácica y lumbar, húmeros derecho e izquierdo. grupos musculares abdominales, dorsales, de pantorrilla, pectorales, deltoides, diafragma, pie, antebrazo, glúteos, isquiotibiales, mano, iliopsoas, aductores, intercostales, cuello, cuádriceps, manguito rotador, región anterior de la pierna, cintura escapular, trapecio, brazo, bíceps braquial, tríceps braquial, gastrocnemio, sóleo y esternocleidomastoideo (con fichas bilaterales cuando corresponde); ambos ojos, retina, córnea, cristalino, cóclea, aparato vestibular, epitelio olfatorio y botones gustativos.
+El repositorio contiene 249 fichas anatómicas profundas en español (25 iniciales, 19 de la ampliación general y 59 musculares y sensoriales): corazón, fémures izquierdo y derecho, riñones izquierdo y derecho, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales izquierda y derecha, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor masculino, testículos izquierdo y derecho, útero, ovarios izquierdo y derecho, vagina, clítoris y articulación coxofemoral izquierda; pulmones derecho e izquierdo, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, columnas cervical, torácica y lumbar, húmeros derecho e izquierdo. grupos musculares abdominales, dorsales, de pantorrilla, pectorales, deltoides, diafragma, pie, antebrazo, glúteos, isquiotibiales, mano, iliopsoas, aductores, intercostales, cuello, cuádriceps, manguito rotador, región anterior de la pierna, cintura escapular, trapecio, brazo, bíceps braquial, tríceps braquial, gastrocnemio, sóleo y esternocleidomastoideo (con fichas bilaterales cuando corresponde); ambos ojos, retina, córnea, cristalino, cóclea, aparato vestibular, epitelio olfatorio y botones gustativos.
 
 Las fichas se redactaron como paráfrasis originales en español a partir de capítulos concretos de las ediciones de las obras de Douglas College indicadas abajo. Cada registro conserva su propio capítulo, URL, edición, licencia y atribución digital. Las fichas no reutilizan las imágenes o figuras de los libros.
 
@@ -96,3 +96,28 @@ Las 68 fichas nuevas son paráfrasis originales en español de unidades concreta
 - Unidad 11, *Reproduction and Development*: https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/aa/
 
 Cada registro conserva URL, edición, licencia y atribución digital exigida: “Download for free at https://pressbooks.bccampus.ca/dcbiol120312094thed”. Se mantiene la separación entre estructuras con malla y fichas informativas sin geometría 3D. La cobertura declarada corresponde a las entradas actuales del índice local, no a la totalidad de la anatomía humana.
+
+
+## Capítulos incorporados en la ampliación nerviosa, esquelética, respiratoria y digestiva
+
+Las 78 fichas nuevas son paráfrasis originales en español de las primeras ediciones de los dos libros de Douglas College, ambas declaradas CC BY 4.0:
+
+**Douglas College Human Anatomy and Physiology II (1st ed.)**, editado por Jennifer M. Barker. Licencia y libro: https://pressbooks.bccampus.ca/dcbiol12031209/.
+- Capítulo 13.2, *The Central Nervous System*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/13-2-the-central-nervous-system/
+- Capítulo 13.4, *The Peripheral Nervous System*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/13-4-the-peripheral-nervous-system/
+- Capítulo 23.3, *The Mouth, Pharynx, and Esophagus*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-3-the-mouth-pharynx-and-esophagus/
+- Capítulo 23.5, *The Small and Large Intestines*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-5-the-small-and-large-intestines/
+- Capítulo 23.6, *Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder/
+
+**Douglas College Human Anatomy and Physiology I (1st ed.)**, editado por Jennifer M. Barker. Licencia y libro: https://pressbooks.bccampus.ca/dcbiol11031109/.
+- Capítulo 7.2, *The Skull*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/7-2-the-skull/
+- Capítulo 7.4, *The Thoracic Cage*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/7-4-the-thoracic-cage/
+- Capítulo 8.1, *The Pectoral Girdle*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-1-the-pectoral-girdle/
+- Capítulo 8.2, *Bones of the Upper Limb*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-2-bones-of-the-upper-limb/
+- Capítulo 8.3, *The Pelvic Girdle and Pelvis*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-3-the-pelvic-girdle-and-pelvis/
+- Capítulo 8.4, *Bones of the Lower Limb*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-4-bones-of-the-lower-limb/
+- Capítulo 9.6, *Anatomy of Selected Synovial Joints*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/9-6-anatomy-of-selected-synovial-joints/
+- Capítulo 22.1, *Organs and Structures of the Respiratory System*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/22-1-organs-and-structures-of-the-respiratory-system/
+- Capítulo 22.2, *The Lungs*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/22-2-the-lungs/
+
+La atribución digital requerida para reutilización parcial se conserva por separado en cada ficha. No se reutilizan figuras ni imágenes de los libros. Los recuentos por sistema se refieren a las entradas existentes en el índice local y no pretenden abarcar toda la anatomía humana. Una ficha educativa no constituye una malla 3D independiente.

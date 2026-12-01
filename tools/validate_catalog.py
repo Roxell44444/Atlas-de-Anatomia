@@ -337,8 +337,93 @@ def main() -> None:
         "Faltan fichas de la ampliación cardiovascular, urinaria, endocrina, linfática o reproductiva: "
         + ", ".join(sorted(missing_system_expansion_fiches))
     )
-    assert len(details) - 1 >= 171, (
-        f"Se esperaban al menos 171 fichas profundas; hay {len(details) - 1}"
+    required_nervous_skeletal_respiratory_digestive_fiches = {
+        "cranial_nerves",
+        "hypothalamus",
+        "cerebrum",
+        "thalamus",
+        "midbrain",
+        "pons",
+        "medulla_oblongata",
+        "corpus_callosum",
+        "spinal_nerves",
+        "sciatic_nerve_l",
+        "sciatic_nerve_r",
+        "brachial_plexus",
+        "ankle_l",
+        "ankle_r",
+        "elbow_l",
+        "elbow_r",
+        "knee_l",
+        "knee_r",
+        "shoulder_l",
+        "shoulder_r",
+        "wrist_l",
+        "wrist_r",
+        "hip_r",
+        "clavicle_l",
+        "clavicle_r",
+        "scapula_l",
+        "scapula_r",
+        "forearm_l",
+        "forearm_r",
+        "hand_l",
+        "hand_r",
+        "mandible",
+        "patella_l",
+        "patella_r",
+        "pelvis",
+        "ribs_l",
+        "ribs_r",
+        "lower_leg_l",
+        "lower_leg_r",
+        "radius_l",
+        "radius_r",
+        "ulna_l",
+        "ulna_r",
+        "tibia_l",
+        "tibia_r",
+        "fibula_l",
+        "fibula_r",
+        "carpal_bones_l",
+        "carpal_bones_r",
+        "foot_l",
+        "foot_r",
+        "tarsal_bones_l",
+        "tarsal_bones_r",
+        "teeth",
+        "sternum",
+        "larynx",
+        "nasal_cavity",
+        "paranasal_sinuses",
+        "bronchioles",
+        "pulmonary_alveoli",
+        "pleura",
+        "epiglottis",
+        "respiratory_mucosa",
+        "appendix",
+        "pharynx",
+        "salivary_glands",
+        "tongue",
+        "oral_cavity",
+        "duodenum",
+        "jejunum",
+        "ileum",
+        "cecum",
+        "rectum",
+        "anal_canal",
+        "mesentery",
+        "greater_omentum",
+        "lesser_omentum",
+        "bile_duct"
+    }
+    missing_anatomy_system_fiches = required_nervous_skeletal_respiratory_digestive_fiches - set(details)
+    assert not missing_anatomy_system_fiches, (
+        "Faltan fichas nerviosas, esqueléticas, respiratorias o digestivas: "
+        + ", ".join(sorted(missing_anatomy_system_fiches))
+    )
+    assert len(details) - 1 >= 249, (
+        f"Se esperaban al menos 249 fichas profundas; hay {len(details) - 1}"
     )
 
     metadata = details.get("_metadata", {})
