@@ -15,6 +15,7 @@ ATLAS_PATHS = {
     "hra_v12_male": ROOT / "data" / "external_atlas_catalog_hra_v12_male.json",
     "hra_v12_female": ROOT / "data" / "external_atlas_catalog_hra_v12_female.json",
     "visible_human_female_bones": ROOT / "data" / "external_atlas_catalog_visible_human_female_bones.json",
+    "visible_human_female_lower_limb_muscles": ROOT / "data" / "external_atlas_catalog_visible_human_female_lower_limb_muscles.json",
 }
 
 
