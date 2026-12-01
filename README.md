@@ -59,8 +59,9 @@ Se incorporó un registro verificable de tres fuentes externas en `data/third_pa
 - Z-Anatomy / BodyParts3D: 3.478 estructuras masculinas, 13 GLB por sistema, CC BY-SA 4.0.
 - HuBMAP / Human Reference Atlas: 264 estructuras del tronco femenino, siete GLB por sistema, CC BY 4.0. No es un cuerpo femenino completo.
 - VOXEL-MAN / Visible Human Male: 232 objetos de torso, CC BY 4.0; la fuente original es un volumen TIFF etiquetado, no una malla lista para importar.
+- BoneHub / Visible Human Female: nueva fuente CC BY 4.0 con 143 huesos individuales derivados de CT. La rama `visible-human-female-bones` prepara un GLB con cada hueso como nodo seleccionable y un ZIP offline independiente. No incluye tejidos blandos y documenta las ausencias de la fuente.
 
-El selector del visor permite elegir el modelo base, Z-Anatomy masculino o HuBMAP femenino. Los catálogos externos se pueden buscar y filtrar por sistema; cada estructura enlaza con el nombre del nodo 3D del modelo de origen. Los paquetes completos están incluidos en la instalación y se extraen localmente. El visor conserva los materiales originales de estos atlas y centra automáticamente el modelo.
+El selector del visor permite elegir el modelo base, Z-Anatomy masculino, HuBMAP femenino, HRA v1.2 de ambos sexos y, en la rama de integración, el esqueleto femenino Visible Human de BoneHub. Los catálogos externos se pueden buscar y filtrar por sistema; cada estructura enlaza con el nombre del nodo 3D del modelo de origen. Los paquetes completos están incluidos en la instalación y se extraen localmente. El visor conserva los materiales originales de estos atlas y centra automáticamente el modelo.
 
 Los paquetes completos están publicados también en la rama `atlas-model-assets` y se incluyen dentro de la APK para funcionamiento offline:
 - Z-Anatomy masculino: 3.478 estructuras, 13 GLB por sistema, paquete ZIP de aproximadamente 88,9 MB, CC BY-SA 4.0.
@@ -110,13 +111,13 @@ VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human 
 
 ### Distribución sin conexión
 
-La instalación Android incluye cuatro paquetes offline separados: Z-Anatomy masculino, HRA/HuBMAP femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. Cada paquete conserva su licencia, avisos, y, cuando corresponda, la tabla de mapeo ASCT+B. La primera extracción y la carga posterior se realizan desde el almacenamiento privado, sin descargar modelos desde internet.
+La instalación Android validada previamente incluye cuatro paquetes offline separados: Z-Anatomy masculino, HRA/HuBMAP femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. La rama `visible-human-female-bones` incorpora la compilación y la prueba del quinto paquete, con 143 huesos femeninos; todavía no debe anunciarse como parte de una APK hasta que finalice la CI. Cada paquete conserva su licencia, avisos, y, cuando corresponda, la tabla de mapeo ASCT+B. La primera extracción y la carga posterior se realizan desde el almacenamiento privado, sin descargar modelos desde internet.
 
 ## Estado y límites actuales
 
 - El proyecto Godot y su interfaz inicial ya están en el repositorio.
 - Los modelos base masculino y femenino y los paquetes externos Z-Anatomy, HuBMAP y HRA CCF v1.2 para ambos sexos se incluyen en la APK. La aplicación extrae cada paquete de forma local al seleccionarlo por primera vez.
-- La prueba de CI confirmó 128 estructuras seleccionables del modelo base masculino y 133 del femenino, además de la correspondencia de los 3.478 nodos Z-Anatomy y los 264 nodos HuBMAP con geometría 3D.
+- La prueba de CI confirmó 128 estructuras seleccionables del modelo base masculino y 133 del femenino, además de la correspondencia de los 3.478 nodos Z-Anatomy y los 264 nodos HuBMAP con geometría 3D. La nueva rama añade validación reproducible del paquete femenino de 143 huesos individuales, pendiente de ejecución CI.
 - La prueba offline comprueba que los ZIP integrados existan en `res://`, que contengan todos los GLB requeridos y sus licencias, y que Godot pueda reconstruir las escenas sin solicitar archivos por internet.
 - APK Android de depuración generada y validada por CI el 26 de noviembre de 2026: ejecución [45896481734](https://github.com/Roxell44444/Atlas-de-Anatomia/actions/runs/45896481734), artefacto `atlas-anatomia-android-debug`, APK de aproximadamente 90 MB. El artefacto temporal se conserva durante 14 días.
 - Hay 103 fichas profundas con fuente y atribución CC BY 4.0: 25 iniciales, 19 de la ampliación general y 59 nuevas del sistema muscular y los sentidos. Se incorporaron fichas para los grupos musculares indexados (50 de 51 entradas) y para las 9 entradas sensoriales actuales. El suelo pélvico continúa pendiente de una fuente compatible. Los términos de nomenclatura y ontología no se cuentan como fichas completas.
