@@ -463,9 +463,11 @@ def main() -> None:
         assert detail.get("source_license") == "CC BY 4.0", (
             f"Fuente con licencia no aprobada: {key}"
         )
-        assert "Douglas College Human Anatomy & Physiology" in detail.get("source_edition", ""), (
-            f"Edición de la fuente no verificada: {key}"
-        )
+        source_edition = detail.get("source_edition", "")
+        assert (
+            "Douglas College Human Anatomy & Physiology" in source_edition
+            or "Douglas College Human Anatomy and Physiology" in source_edition
+        ), f"Edición de la fuente no verificada: {key}"
         assert "Download for free at https://pressbooks.bccampus.ca/dcbiol" in detail.get("attribution", ""), (
             f"Falta atribución digital obligatoria de la fuente: {key}"
         )
