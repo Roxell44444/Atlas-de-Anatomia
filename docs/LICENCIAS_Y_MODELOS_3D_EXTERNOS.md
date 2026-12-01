@@ -37,6 +37,15 @@
 - Los paquetes HRA v1.2 conservan el archivo LICENSE del repositorio de modelos, la atribución NOTICE y la tabla de mapeo ASCT+B utilizada.
 - Los modelos unificados y los modelos de órganos individuales se mantienen dentro de su propia opción HRA v1.2. No se fusionan con Open Anatomy 3D ni con Z-Anatomy.
 
+### 5. BoneHub — Visible Human Female, esqueleto por hueso
+
+- Fuente: `BoneHub/visible-human-3d-models`, carpeta `visible_human_3d_models/CT/Mesh/02_Female`.
+- 143 mallas STL individuales; licencia CC BY 4.0. DOI del conjunto: https://doi.org/10.57967/hf/10464. También debe citarse Andreassen et al. (2023), DOI https://doi.org/10.1038/s41597-022-01905-2.
+- La compilación fija la revisión del dataset, verifica tamaño y SHA-256 disponibles, registra cada archivo fuente y genera un GLB con un nodo independiente por hueso. El ZIP preserva NOTICE, LICENSE y `SOURCE_MANIFEST.json`.
+- Es un atlas esquelético femenino real derivado de CT. **No** es un cuerpo femenino completo ni contiene músculos, vasos, nervios u órganos blandos.
+- Limitaciones publicadas: codo incompleto; falanges por dedo; cráneo con maxilar agrupados; sacro con cóccix; esternón indiviso; hioides, otros sesamoideos y cartílagos costales ausentes. Se muestran en la ficha de cada malla.
+- Se mantiene como atlas independiente de HRA y Open Anatomy porque los sujetos, coordenadas y cobertura no son iguales. No se superpone hasta realizar un registro espacial independiente.
+
 ### Licencias de nomenclatura y ontología usadas por los catálogos
 
 - **Terminologia Anatomica 2 (TA2.csv): CC BY-SA 4.0.** El proyecto incorpora 7.298 términos con identificador, inglés, latín y español en `data/ta2_spanish_terms.json`. La equivalencia española se asigna por coincidencia exacta con el inglés o latín del término fuente; cuando no se encuentra, el atlas conserva el nombre latino/inglés y marca la traducción como pendiente. Las traducciones TA2 mantienen su atribución/licencia separada y no cambian la licencia de las mallas HRA.
@@ -53,7 +62,7 @@ Los tres atlas no comparten necesariamente origen, escala, orientación, anatom�
 6. selección táctil y colisiones;
 7. rendimiento y memoria en Android.
 
-Los modelos se mantienen como atlas separados, con selector visible. Z-Anatomy y HRA no se superponen ni se fusionan en un solo cuerpo porque su cobertura, origen, orientación y licencia son distintos. Cada uno conserva sus materiales y atribución.
+Los modelos se mantienen como atlas separados, con selector visible. Z-Anatomy, HRA y Visible Human Female no se superponen ni se fusionan en un solo cuerpo porque su cobertura, origen, orientación y licencia son distintos. Cada uno conserva sus materiales y atribución.
 
 ## Distribución offline
 
@@ -61,15 +70,15 @@ Los paquetes preparados se publican en la rama `atlas-model-assets` del reposito
 - `packs/z_anatomy_male.zip` — 88.951.779 bytes, Z-Anatomy, CC BY-SA 4.0.
 - `packs/hubmap_hra_female.zip` — 26.262.344 bytes, Human Reference Atlas, CC BY 4.0.
 
-La APK integra cuatro paquetes independientes: Z-Anatomy masculino, HuBMAP/HRA femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. La aplicación extrae los GLB preparados en `user://external_atlases/<atlas_id>/` al seleccionar cada atlas por primera vez y carga las escenas mediante `GLTFDocument`. La extracción y la carga posteriores no requieren internet. Cada ZIP conserva `NOTICE`, `LICENSE` y, para HRA v1.2, la tabla oficial ASCT+B usada para vincular estructuras y modelos.
+La APK integra cuatro paquetes de atlas anatómicos principales: Z-Anatomy masculino, HuBMAP/HRA femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. La nueva rama de integración añade un quinto paquete independiente para los 143 huesos femeninos Visible Human. La aplicación extrae los GLB preparados en `user://external_atlases/<atlas_id>/` al seleccionar cada atlas por primera vez y carga las escenas mediante `GLTFDocument`. La extracción y la carga posteriores no requieren internet. Cada ZIP conserva `NOTICE`, `LICENSE` y, para HRA v1.2, la tabla oficial ASCT+B usada para vincular estructuras y modelos.
 
 ## Estado
 
-El registro de fuentes y licencias está en `data/third_party_anatomy_sources.json`. CI verifica los hashes de los archivos originales, convierte y simplifica las mallas, comprueba los 3.478 nodos Z-Anatomy y los 264 nodos HRA y prueba la descarga, extracción y carga GLTF de ambos paquetes. VOXEL-MAN está identificado y su licencia documentada, pero la extracción de superficies y la alineación espacial siguen pendientes.
+El registro de fuentes y licencias está en `data/third_party_anatomy_sources.json`. CI verifica los hashes de los archivos originales, convierte y simplifica las mallas y comprueba los nodos de los atlas incluidos. La rama `visible-human-female-bones` incorpora el pipeline y las pruebas para 143 huesos femeninos; la importación y el empaquetado Android todavía deben pasar CI antes de declararse completados. VOXEL-MAN está identificado y su licencia documentada, pero la extracción de superficies y la alineación espacial siguen pendientes.
 
 
 ## Correspondencia entre el catálogo local y los nodos 3D
 
-La CI crea un cruce separado entre las claves locales y los nodos reales de cada atlas externo. Cada correspondencia conserva el atlas de origen, la clave externa, el nodo, el archivo GLB y la licencia de la malla. El cruce solo acepta identidad UBERON coincidente o etiqueta inglesa/latina exacta con lateralidad y sexo concordantes. No se transfiere una licencia entre atlas: Z-Anatomy conserva CC BY-SA 4.0 y los paquetes HuBMAP/HRA conservan CC BY 4.0. Los sistemas de coordenadas permanecen separados.
+La CI crea un cruce separado entre las claves locales y los nodos reales de cada atlas externo. Cada correspondencia conserva el atlas de origen, la clave externa, el nodo, el archivo GLB y la licencia de la malla. El cruce solo acepta identidad UBERON coincidente o etiqueta inglesa/latina exacta con lateralidad y sexo concordantes. No se transfiere una licencia entre atlas: Z-Anatomy conserva CC BY-SA 4.0 y los paquetes HuBMAP/HRA y BoneHub conservan CC BY 4.0. Los sistemas de coordenadas permanecen separados.
 
 En la ficha local, las mallas externas verificadas se ofrecen como enlaces para abrir el atlas que contiene el nodo correspondiente. Las estructuras que todavía no tengan una correspondencia inequívoca se identifican como pendientes de malla y no reciben geometría sintética.
