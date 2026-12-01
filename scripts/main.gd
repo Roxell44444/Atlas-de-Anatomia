@@ -180,6 +180,8 @@ func _build_interface() -> void:
 	atlas_dropdown.set_item_metadata(3, "hra_v12_male")
 	atlas_dropdown.add_item("HRA v1.2 · referencia femenina")
 	atlas_dropdown.set_item_metadata(4, "hra_v12_female")
+	atlas_dropdown.add_item("Visible Human · huesos femeninos")
+	atlas_dropdown.set_item_metadata(5, "visible_human_female_bones")
 	atlas_dropdown.item_selected.connect(_on_atlas_changed)
 	layout.add_child(atlas_dropdown)
 
@@ -522,7 +524,7 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		_apply_depth_step(0)
 		_refresh_list()
 		return
-	if (atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male") or (atlas_id in ["hubmap_hra_female", "hra_v12_female"] and mode != "female"):
+	if (atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male") or (atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones"] and mode != "female"):
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 		_populate_system_filter()
@@ -535,7 +537,8 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		"z_anatomy_male": "res://data/external_atlas_catalog_male_zanatomy.json",
 		"hubmap_hra_female": "res://data/external_atlas_catalog_female_hra.json",
 		"hra_v12_male": "res://data/external_atlas_catalog_hra_v12_male.json",
-		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json"
+		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json",
+		"visible_human_female_bones": "res://data/external_atlas_catalog_visible_human_female_bones.json"
 	}
 	if not catalog_paths.has(atlas_id):
 		model_status.text = "Atlas anatómico desconocido."
@@ -585,7 +588,10 @@ func _load_selected_atlas(atlas_id: String) -> void:
 			"parent_node": str(source_entry.get("parent_node", "")),
 			"source_group": str(source_entry.get("source_group", "")),
 			"ta2_id": str(source_entry.get("ta2_id", "")),
-			"external_atlas_id": atlas_id
+			"external_atlas_id": atlas_id,
+			"limitations": str(source_entry.get("limitations", parsed.get("limitations", ""))),
+			"source_path": str(source_entry.get("source_path", "")),
+			"source_sha256": str(source_entry.get("source_sha256", ""))
 		})
 	_populate_system_filter()
 	if viewer != null:
@@ -660,7 +666,8 @@ func _external_atlas_label(atlas_id: String) -> String:
 		"z_anatomy_male": "Z-Anatomy masculino",
 		"hubmap_hra_female": "Human Reference Atlas femenino",
 		"hra_v12_male": "HRA v1.2 masculino",
-		"hra_v12_female": "HRA v1.2 femenino"
+		"hra_v12_female": "HRA v1.2 femenino",
+		"visible_human_female_bones": "Visible Human femenino · huesos individuales"
 	}
 	return str(labels.get(atlas_id, atlas_id))
 
@@ -688,10 +695,11 @@ func _set_mode(next_mode: String, save: bool) -> void:
 	atlas_dropdown.set_item_disabled(2, mode != "female")
 	atlas_dropdown.set_item_disabled(3, mode != "male")
 	atlas_dropdown.set_item_disabled(4, mode != "female")
+	atlas_dropdown.set_item_disabled(5, mode != "female")
 	if active_atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male":
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
-	if active_atlas_id in ["hubmap_hra_female", "hra_v12_female"] and mode != "female":
+	if active_atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones"] and mode != "female":
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 	if viewer != null:
@@ -931,7 +939,8 @@ func _update_external_detail(entry: Dictionary) -> void:
 		"z_anatomy_male": "Z-Anatomy / BodyParts3D",
 		"hubmap_hra_female": "HuBMAP / Human Reference Atlas",
 		"hra_v12_male": "HRA 3D Reference Object Library v1.2 · masculino",
-		"hra_v12_female": "HRA 3D Reference Object Library v1.2 · femenino"
+		"hra_v12_female": "HRA 3D Reference Object Library v1.2 · femenino",
+		"visible_human_female_bones": "Visible Human Female / BoneHub · esqueleto individualizado"
 	}
 	output += "[b]Atlas:[/b] " + _escape_bbcode(str(atlas_labels.get(active_atlas_id, active_atlas_id))) + "\n"
 	output += "[b]Clave:[/b] " + _escape_bbcode(str(entry.get("key", ""))) + "\n"
@@ -960,7 +969,22 @@ func _update_external_detail(entry: Dictionary) -> void:
 	output += "[b]Licencia de la tabla de mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("mapping_license", external_catalog.get("license", "")))) + "\n"
 	if not str(external_catalog.get("terminology_license", "")).is_empty():
 		output += "[b]Licencia de la nomenclatura española:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_license", ""))) + "\n"
-	output += "[b]Atribución de modelos y mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
+	var ontology_atlases: Dictionary = ontology_enrichment.get("atlas_records", {})
+	var source_records: Dictionary = ontology_atlases.get(active_atlas_id, {})
+	var ontology_record: Dictionary = source_records.get(str(entry.get("key", "")), {})
+	var ontology_definition := str(ontology_record.get("definition_en", ""))
+	if not ontology_definition.is_empty():
+		output += "\n\n[b]Definición anatómica de referencia (inglés):[/b]\n" + _escape_bbcode(ontology_definition)
+	var limitations := str(entry.get("limitations", ""))
+	if not limitations.is_empty():
+		output += "\n\n[color=#e6bd76][b]Limitaciones documentadas de esta fuente:[/b][/color]\n" + _escape_bbcode(limitations)
+	var source_path := str(entry.get("source_path", ""))
+	if not source_path.is_empty():
+		output += "\n[b]Archivo fuente:[/b] " + _escape_bbcode(source_path)
+	var source_sha := str(entry.get("source_sha256", ""))
+	if not source_sha.is_empty():
+		output += "\n[b]SHA-256 verificado:[/b] " + _escape_bbcode(source_sha)
+	output += "\n[b]Atribución de modelos y mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
 	if translation_status == "ta2_cc_by_sa_4_0":
 		output += "\n[b]Atribución de la nomenclatura TA2:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_attribution", "Z-Anatomy Terminologia Anatomica 2 (TA2.csv), CC BY-SA 4.0.")))
 	var local_detail_key := str(entry.get("base_detail_key", ""))
