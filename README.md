@@ -126,3 +126,8 @@ La instalación Android incluye cuatro paquetes offline separados: Z-Anatomy mas
 ## Regla de calidad
 
 No se marca una función como completada hasta que exista código en el repositorio, importación o prueba reproducible y evidencia de ejecución. La aplicación es educativa: no diagnostica ni sustituye una evaluación profesional.
+
+
+## Correspondencia entre fichas y modelos 3D
+
+El proceso de CI genera `data/anatomy_mesh_crosswalk.json`. Este índice relaciona cada clave del catálogo local, por sexo, con nodos concretos de malla de Z-Anatomy, HRA femenino y HRA v1.2 masculino/femenino. Se aceptan identificadores UBERON coincidentes o nombres ingleses/latinos exactos; la lateralidad y el sexo deben concordar. El panel de cada ficha muestra enlaces para abrir una malla alternativa verificada en el atlas correspondiente. Las entradas sin correspondencia inequívoca permanecen pendientes: no reciben geometría inventada ni se mezclan sistemas de coordenadas de fuentes diferentes.

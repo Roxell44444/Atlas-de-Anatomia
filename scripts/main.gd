@@ -53,6 +53,7 @@ var progress := ConfigFile.new()
 var ta2_es_by_english: Dictionary = {}
 var ta2_es_by_latin: Dictionary = {}
 var ontology_enrichment: Dictionary = {}
+var mesh_crosswalk: Dictionary = {}
 
 func _ready() -> void:
 	catalog = AnatomyCatalogScript.new()
@@ -64,6 +65,7 @@ func _ready() -> void:
 		model_status.text = "Error al cargar el catálogo anatómico local."
 		_set_detail_text("No se pudo abrir data/anatomy_catalog_es.json. Revisa los archivos locales del atlas.")
 		return
+	_load_mesh_crosswalk()
 	_populate_system_filter()
 	_set_mode(mode, false)
 	_apply_depth_step(0)
@@ -564,7 +566,8 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		if names["es"].is_empty():
 			names["es"] = str(names["la"]) if not str(names["la"]).is_empty() else str(names["en"])
 		var display_name := str(names["es"])
-		var base_detail_key := _find_matching_local_detail_key(names)
+		var external_key := str(source_entry.get("key", source_entry.get("organ_id", "")))
+		var base_detail_key := _find_matching_local_detail_key(names, atlas_id, external_key)
 		external_entries.append({
 			"key": str(source_entry.get("key", source_entry.get("organ_id", ""))),
 			"names": names,
@@ -600,9 +603,30 @@ func _normalized_name_tokens(value: String) -> String:
 	tokens.sort()
 	return " ".join(PackedStringArray(tokens))
 
-func _find_matching_local_detail_key(names: Dictionary) -> String:
+func _load_mesh_crosswalk() -> void:
+	mesh_crosswalk.clear()
+	var path := "res://data/anatomy_mesh_crosswalk.json"
+	if not FileAccess.file_exists(path):
+		push_warning("No está disponible el cruce de mallas 3D. Se utilizará la búsqueda nominal.")
+		return
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	if parsed is Dictionary:
+		mesh_crosswalk = parsed
+	else:
+		push_warning("El cruce de mallas 3D no tiene un formato válido.")
+
+func _find_matching_local_detail_key(names: Dictionary, atlas_id: String = "", external_key: String = "") -> String:
 	if catalog == null:
 		return ""
+	# Prefer the validated ontology crosswalk over approximate name matching.
+	var all_atlases: Dictionary = mesh_crosswalk.get("external_to_local", {})
+	var atlas_map: Dictionary = all_atlases.get(atlas_id, {})
+	var mapped_record: Dictionary = atlas_map.get(external_key, {})
+	var mapped_key := str(mapped_record.get("local_key", ""))
+	if not mapped_key.is_empty() and not catalog.get_detail(mapped_key).is_empty():
+		return mapped_key
+
+	# Legacy exact-name fallback for external nodes not yet linked by ontology.
 	var candidates := [
 		str(names.get("en", "")),
 		str(names.get("es", "")),
@@ -624,6 +648,21 @@ func _find_matching_local_detail_key(names: Dictionary) -> String:
 					if not catalog.get_detail(local_key).is_empty():
 						return local_key
 	return ""
+
+func _external_mesh_options(local_key: String) -> Array:
+	var by_sex: Dictionary = mesh_crosswalk.get("local_to_external", {})
+	var current_sex: Dictionary = by_sex.get(mode, {})
+	var options: Variant = current_sex.get(local_key, [])
+	return options if options is Array else []
+
+func _external_atlas_label(atlas_id: String) -> String:
+	var labels := {
+		"z_anatomy_male": "Z-Anatomy masculino",
+		"hubmap_hra_female": "Human Reference Atlas femenino",
+		"hra_v12_male": "HRA v1.2 masculino",
+		"hra_v12_female": "HRA v1.2 femenino"
+	}
+	return str(labels.get(atlas_id, atlas_id))
 
 func _find_external_entry(key: String) -> Dictionary:
 	for entry in external_entries:
@@ -852,15 +891,31 @@ func _update_detail(entry: Dictionary) -> void:
 				var related_entry: Dictionary = catalog.get_entry(related_key)
 				if not related_entry.is_empty():
 					output += "[url=atlas://structure/" + related_key + "]" + _escape_bbcode(catalog.get_name(related_entry)) + "[/url]  "
+	var external_mesh_options := _external_mesh_options(key)
 	if viewer != null:
 		if viewer.has_mesh(key):
 			output += "\n\n[color=#79d6ad]Malla 3D localizada en el modelo actual.[/color]"
+		elif not external_mesh_options.is_empty():
+			output += "\n\n[color=#91a7c3]Esta estructura no tiene malla en el modelo base, pero existen nodos 3D verificados en otros atlas.[/color]"
 		elif str(entry.get("model_mapping_status", "")) == "info_only_no_mesh":
-			output += "\n\n[color=#91a7c3]Entrada informativa sin malla 3D en los modelos actuales. La ficha profunda está pendiente de documentación.[/color]"
+			output += "\n\n[color=#e6bd76]Todavía no se ha localizado una malla 3D independiente para esta estructura.[/color]"
 		elif str(entry.get("system", "")) == "joints":
-			output += "\n\n[color=#91a7c3]Punto de referencia: no es una malla independiente en esta fuente.[/color]"
+			output += "\n\n[color=#91a7c3]La fuente base solo proporciona un punto de referencia; no una malla articular independiente.[/color]"
 		else:
-			output += "\n\n[color=#e6bd76]La malla no se ha localizado en el modelo actual.[/color]"
+			output += "\n\n[color=#e6bd76]La malla no se ha localizado en los modelos cargados.[/color]"
+	if not external_mesh_options.is_empty():
+		output += "\n\n[b]Modelos 3D alternativos verificados[/b]"
+		var shown_options := 0
+		for mesh_option in external_mesh_options:
+			if shown_options >= 4:
+				break
+			var atlas_id := str(mesh_option.get("atlas_id", ""))
+			var external_key := str(mesh_option.get("external_key", ""))
+			if atlas_id.is_empty() or external_key.is_empty():
+				continue
+			var link := "atlas://mesh/" + atlas_id + "/" + external_key
+			output += "\n[url=" + link + "]Abrir modelo 3D en " + _escape_bbcode(_external_atlas_label(atlas_id)) + "[/url]"
+			shown_options += 1
 	var ontology_record := _get_ontology_record(key)
 	output += _ontology_detail_text(ontology_record)
 	details.clear()
@@ -1021,6 +1076,26 @@ func _on_details_meta_clicked(meta: Variant) -> void:
 	elif url.begins_with("atlas://structure/"):
 		var key := url.trim_prefix("atlas://structure/")
 		_select_structure(key, true)
+	elif url.begins_with("atlas://mesh/"):
+		var route := url.trim_prefix("atlas://mesh/").split("/", false)
+		if route.size() == 2:
+			_activate_external_mesh(route[0], route[1])
+
+func _activate_external_mesh(atlas_id: String, external_key: String) -> void:
+	for index in range(atlas_dropdown.get_item_count()):
+		if str(atlas_dropdown.get_item_metadata(index)) != atlas_id:
+			continue
+		if atlas_dropdown.is_item_disabled(index):
+			model_status.text = "Ese atlas 3D no corresponde al modelo anatómico seleccionado."
+			return
+		atlas_dropdown.select(index)
+		_load_selected_atlas(atlas_id)
+		if viewer == null or not viewer.has_mesh(external_key):
+			model_status.text = "El atlas reconoce la estructura, pero no pudo cargar su malla 3D."
+			return
+		_select_structure(external_key, true)
+		return
+	model_status.text = "No se encontró un atlas 3D compatible para esta estructura."
 
 func _create_tutor_window() -> void:
 	tutor_window = Window.new()

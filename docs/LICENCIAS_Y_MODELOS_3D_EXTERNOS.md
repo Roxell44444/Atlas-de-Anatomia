@@ -66,3 +66,10 @@ La APK integra cuatro paquetes independientes: Z-Anatomy masculino, HuBMAP/HRA f
 ## Estado
 
 El registro de fuentes y licencias está en `data/third_party_anatomy_sources.json`. CI verifica los hashes de los archivos originales, convierte y simplifica las mallas, comprueba los 3.478 nodos Z-Anatomy y los 264 nodos HRA y prueba la descarga, extracción y carga GLTF de ambos paquetes. VOXEL-MAN está identificado y su licencia documentada, pero la extracción de superficies y la alineación espacial siguen pendientes.
+
+
+## Correspondencia entre el catálogo local y los nodos 3D
+
+La CI crea un cruce separado entre las claves locales y los nodos reales de cada atlas externo. Cada correspondencia conserva el atlas de origen, la clave externa, el nodo, el archivo GLB y la licencia de la malla. El cruce solo acepta identidad UBERON coincidente o etiqueta inglesa/latina exacta con lateralidad y sexo concordantes. No se transfiere una licencia entre atlas: Z-Anatomy conserva CC BY-SA 4.0 y los paquetes HuBMAP/HRA conservan CC BY 4.0. Los sistemas de coordenadas permanecen separados.
+
+En la ficha local, las mallas externas verificadas se ofrecen como enlaces para abrir el atlas que contiene el nodo correspondiente. Las estructuras que todavía no tengan una correspondencia inequívoca se identifican como pendientes de malla y no reciben geometría sintética.

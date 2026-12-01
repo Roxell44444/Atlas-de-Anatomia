@@ -251,6 +251,23 @@ def main() -> None:
             "without_match": len(selected) - len(matched),
         }
 
+    # Separate ontology index for every local catalog entry, including entries
+    # that do not yet have a mesh in the primary Open Anatomy body model.
+    # This is a terminology cross-reference only, not a geometry assertion.
+    for atlas_id, sex in (("local_male", "male"), ("local_female", "female")):
+        selected = [
+            item for item in local_entries
+            if str(item.get("sex", "both")) in {"both", sex}
+        ]
+        matched = enrich_entries(selected, terms, primary, synonyms, xref_to_uberon)
+        atlas_records[atlas_id] = matched
+        audit[atlas_id] = {
+            "catalog_entries": len(selected),
+            "uberon_matches": len(matched),
+            "without_match": len(selected) - len(matched),
+            "scope": "all_local_catalog_entries_not_a_mesh_availability_assertion",
+        }
+
     payload = {
         "schema_version": 1,
         "source": "Uberon multi-species anatomy ontology",
