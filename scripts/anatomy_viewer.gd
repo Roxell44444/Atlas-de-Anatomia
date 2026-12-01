@@ -186,7 +186,14 @@ func load_external_atlas(atlas_id: String) -> bool:
 		loaded_count += 1
 	_index_model(false)
 	_fit_external_model_to_camera()
-	model_status_changed.emit("Atlas " + ("Z-Anatomy" if atlas_id == "z_anatomy_male" else "HuBMAP") + " cargado sin conexión: " + str(meshes_by_key.size()) + " estructuras indexadas en " + str(loaded_count) + " modelos.", true)
+	var atlas_names := {
+		"z_anatomy_male": "Z-Anatomy",
+		"hubmap_hra_female": "Human Reference Atlas femenino",
+		"hra_v12_male": "HRA v1.2 masculino",
+		"hra_v12_female": "HRA v1.2 femenino",
+		"visible_human_female_bones": "Visible Human Female · huesos individuales"
+	}
+	model_status_changed.emit("Atlas " + str(atlas_names.get(atlas_id, atlas_id)) + " cargado sin conexión: " + str(meshes_by_key.size()) + " estructuras indexadas en " + str(loaded_count) + " modelos.", true)
 	return true
 
 func _extract_bundled_external_pack(atlas_id: String) -> bool:
