@@ -21,7 +21,7 @@ def main() -> None:
     expected = {
         "z_anatomy_male", "hubmap_hra_female",
         "hra_v12_male", "hra_v12_female",
-        "base_male", "base_female"
+        "base_male", "base_female", "local_male", "local_female"
     }
     assert expected.issubset(records.keys()), "Faltan índices de atlas en la salida UBERON."
     total = 0
