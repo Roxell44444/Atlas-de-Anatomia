@@ -1,10 +1,10 @@
 {
   "_metadata": {
-    "schema_version": "1.3",
+    "schema_version": "1.4",
     "language": "es",
-    "status": "initial_douglas_college_cc_by_4_0_paraphrases",
+    "status": "expanded_douglas_college_cc_by_4_0_paraphrases",
     "commercial_use_clearance_required": true,
-    "note": "Paráfrasis originales en español con licencia de la fuente y atribución visibles. Las imágenes y figuras no se reutilizan; se licencian por separado."
+    "note": "Paráfrasis originales en español con licencia de la fuente y atribución visibles. Esta versión incorpora 19 fichas nuevas contrastadas con capítulos específicos de las primeras ediciones de Douglas College. Las imágenes y figuras no se reutilizan; se licencian por separado."
   },
   "heart": {
     "id": "heart",
@@ -1521,6 +1521,1137 @@
       "pelvis",
       "gluteal_l",
       "iliopsoas_l"
+    ]
+  },
+  "lung_r": {
+    "id": "lung_r",
+    "names": {
+      "es": "Pulmón derecho",
+      "la": "Pulmo dexter",
+      "en": "Right lung"
+    },
+    "description": "Órgano respiratorio del hemitórax derecho que contiene las vías intrapulmonares y las superficies alveolares donde se intercambian oxígeno y dióxido de carbono.",
+    "sections": [
+      {
+        "title": "Ubicación y relaciones",
+        "items": [
+          "Ocupa la cavidad pleural derecha, lateral al mediastino y superior al diafragma.",
+          "El vértice se proyecta hacia la raíz del cuello; la base descansa sobre la cúpula diafragmática.",
+          "El hilio permite el paso de bronquios, vasos pulmonares y bronquiales, linfáticos y nervios."
+        ]
+      },
+      {
+        "title": "Lóbulos y segmentos",
+        "items": [
+          "Se divide en lóbulos superior, medio e inferior, separados por fisuras.",
+          "Cada segmento broncopulmonar recibe aire por un bronquio segmentario y aporte arterial asociado.",
+          "Las ramificaciones bronquiales continúan hacia bronquiolos y unidades alveolares."
+        ]
+      },
+      {
+        "title": "Pleura",
+        "items": [
+          "La pleura visceral recubre la superficie pulmonar y penetra en sus fisuras.",
+          "La pleura parietal tapiza la pared torácica, el mediastino y el diafragma.",
+          "Entre ambas hojas existe un espacio potencial con una fina película de líquido que reduce la fricción durante los movimientos respiratorios."
+        ]
+      },
+      {
+        "title": "Intercambio gaseoso",
+        "items": [
+          "Los alvéolos ofrecen una superficie extensa en contacto estrecho con capilares.",
+          "El oxígeno difunde desde el aire alveolar hacia la sangre y el dióxido de carbono lo hace en sentido contrario.",
+          "Las zonas conductoras desplazan el aire; las regiones respiratorias contienen las superficies de intercambio."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 22.2 The Lungs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/22-2-the-lungs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "trachea",
+      "bronchi",
+      "lung_l"
+    ]
+  },
+  "lung_l": {
+    "id": "lung_l",
+    "names": {
+      "es": "Pulmón izquierdo",
+      "la": "Pulmo sinister",
+      "en": "Left lung"
+    },
+    "description": "Órgano respiratorio del hemitórax izquierdo que alberga el árbol bronquial intrapulmonar y el tejido alveolar encargado del intercambio gaseoso.",
+    "sections": [
+      {
+        "title": "Ubicación y relaciones",
+        "items": [
+          "Ocupa la cavidad pleural izquierda, lateral al mediastino y superior al diafragma.",
+          "Es más estrecho y presenta menor volumen que el pulmón derecho, en relación con la posición del corazón.",
+          "El hilio reúne el paso de bronquios, vasos pulmonares y bronquiales, linfáticos y nervios."
+        ]
+      },
+      {
+        "title": "Lóbulos y organización",
+        "items": [
+          "Se divide en lóbulos superior e inferior, separados por una fisura oblicua.",
+          "Los segmentos broncopulmonares reciben aire por bronquios segmentarios y aporte arterial asociado.",
+          "Las ramificaciones bronquiolares distribuyen el aire hasta las unidades alveolares."
+        ]
+      },
+      {
+        "title": "Pleura",
+        "items": [
+          "La pleura visceral recubre directamente el pulmón; la parietal tapiza la pared torácica, el mediastino y el diafragma.",
+          "La cavidad pleural es un espacio potencial con líquido lubricante entre ambas hojas.",
+          "El mediastino separa las cavidades pleurales derecha e izquierda."
+        ]
+      },
+      {
+        "title": "Intercambio gaseoso",
+        "items": [
+          "La pared alveolar y el endotelio capilar forman una barrera delgada para la difusión de gases.",
+          "El oxígeno pasa a la sangre y el dióxido de carbono pasa al aire alveolar para ser espirado.",
+          "El pulmón participa tanto en la ventilación como en el intercambio entre aire y sangre."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 22.2 The Lungs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/22-2-the-lungs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "trachea",
+      "bronchi",
+      "lung_r"
+    ]
+  },
+  "trachea": {
+    "id": "trachea",
+    "names": {
+      "es": "Tráquea",
+      "la": "Trachea",
+      "en": "Trachea"
+    },
+    "description": "Conducto respiratorio que continúa inferiormente a la laringe y conduce el aire hacia los bronquios principales.",
+    "sections": [
+      {
+        "title": "Trayecto y relaciones",
+        "items": [
+          "Desciende desde la laringe hacia el tórax y termina dividiéndose en los bronquios principales.",
+          "Se sitúa por delante del esófago y atraviesa el mediastino superior.",
+          "La bifurcación traqueal se denomina carina."
+        ]
+      },
+      {
+        "title": "Pared y soporte",
+        "items": [
+          "Está reforzada por anillos incompletos de cartílago hialino en forma de C.",
+          "La pared posterior se completa mediante tejido fibroelástico y músculo traqueal, que permiten ajustar el calibre.",
+          "El soporte cartilaginoso ayuda a mantener abierta la vía aérea."
+        ]
+      },
+      {
+        "title": "Mucosa y limpieza",
+        "items": [
+          "El revestimiento respiratorio contiene epitelio ciliado y células caliciformes productoras de moco.",
+          "El moco retiene partículas inhaladas y el movimiento ciliar las desplaza hacia la faringe.",
+          "La tos contribuye a expulsar material extraño de las vías respiratorias."
+        ]
+      },
+      {
+        "title": "Continuidad y función",
+        "items": [
+          "La tráquea conduce aire, pero no constituye la principal superficie de intercambio gaseoso.",
+          "Se continúa con los bronquios principales derecho e izquierdo.",
+          "La carina es una región sensible que participa en reflejos protectores de la vía aérea."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 22.1 Organs and Structures of the Respiratory System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/22-1-organs-and-structures-of-the-respiratory-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "larynx",
+      "bronchi",
+      "esophagus"
+    ]
+  },
+  "bronchi": {
+    "id": "bronchi",
+    "names": {
+      "es": "Bronquios",
+      "la": "Bronchi",
+      "en": "Bronchi"
+    },
+    "description": "Conductos principales que nacen en la bifurcación traqueal y distribuyen el aire por los pulmones mediante ramificaciones sucesivas.",
+    "sections": [
+      {
+        "title": "Origen y trayecto",
+        "items": [
+          "La tráquea se divide en bronquios principales derecho e izquierdo a nivel de la carina.",
+          "Cada bronquio principal entra en el pulmón correspondiente a través del hilio.",
+          "Dentro del pulmón, las ramas forman el árbol bronquial."
+        ]
+      },
+      {
+        "title": "Ramificación",
+        "items": [
+          "Los bronquios principales se dividen en bronquios lobares y después en bronquios segmentarios.",
+          "Cada bronquio segmentario ventila un segmento broncopulmonar.",
+          "Las ramas más pequeñas continúan hacia bronquiolos, que carecen de anillos cartilaginosos."
+        ]
+      },
+      {
+        "title": "Pared y protección",
+        "items": [
+          "Los bronquios poseen soporte cartilaginoso que contribuye a mantener la luz abierta.",
+          "Su mucosa ciliada y el moco retienen y desplazan partículas inhaladas.",
+          "El movimiento ciliar transporta secreciones hacia vías superiores para su eliminación."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Distribuyen el aire desde la tráquea a los lóbulos y segmentos pulmonares.",
+          "La ramificación aumenta el número de conductos y reparte la ventilación por el tejido pulmonar.",
+          "El intercambio gaseoso ocurre principalmente en las regiones alveolares, no en los bronquios principales."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 22.1 Organs and Structures of the Respiratory System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/22-1-organs-and-structures-of-the-respiratory-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "trachea",
+      "lung_r",
+      "lung_l"
+    ]
+  },
+  "stomach": {
+    "id": "stomach",
+    "names": {
+      "es": "Estómago",
+      "la": "Gaster",
+      "en": "Stomach"
+    },
+    "description": "Dilatación muscular del tubo digestivo situada entre el esófago y el duodeno. Almacena temporalmente el alimento, lo mezcla con secreciones y regula su paso al intestino delgado.",
+    "sections": [
+      {
+        "title": "Situación y regiones",
+        "items": [
+          "Se encuentra inferior al diafragma y comunica el esófago con el duodeno.",
+          "Sus regiones principales son cardias, fondo, cuerpo y píloro.",
+          "El cardias recibe el alimento; el fondo forma la cúpula superior; el cuerpo constituye la mayor parte del órgano y el píloro regula la salida."
+        ]
+      },
+      {
+        "title": "Curvaturas y mucosa",
+        "items": [
+          "La curvatura mayor es el borde convexo y la menor el borde cóncavo.",
+          "El epiplón menor se relaciona con la curvatura menor y el epiplón mayor con la curvatura mayor.",
+          "Cuando está vacío, la mucosa y la submucosa forman pliegues denominados rugas gástricas."
+        ]
+      },
+      {
+        "title": "Pared y glándulas",
+        "items": [
+          "La pared posee mucosa, submucosa, muscular externa y cubierta serosa.",
+          "La muscular externa añade una capa oblicua interna a las capas circular y longitudinal, lo que favorece la mezcla.",
+          "Las glándulas gástricas contienen células mucosas, parietales, principales y enteroendocrinas."
+        ]
+      },
+      {
+        "title": "Secreción y función",
+        "items": [
+          "Las células parietales secretan ácido clorhídrico y factor intrínseco; las principales liberan pepsinógeno.",
+          "El ácido contribuye a crear el medio para la actividad de la pepsina y a desnaturalizar proteínas.",
+          "Las contracciones mezclan el contenido y producen quimo; el píloro regula su liberación gradual al duodeno."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 23.4 The Stomach",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-4-the-stomach/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "esophagus",
+      "small_intestine",
+      "liver",
+      "pancreas"
+    ]
+  },
+  "esophagus": {
+    "id": "esophagus",
+    "names": {
+      "es": "Esófago",
+      "la": "Oesophagus",
+      "en": "Esophagus"
+    },
+    "description": "Tubo muscular que comunica la faringe con el estómago y transporta el bolo alimenticio mediante ondas peristálticas.",
+    "sections": [
+      {
+        "title": "Trayecto y relaciones",
+        "items": [
+          "Se extiende desde la faringe hasta el estómago y discurre por detrás de la tráquea.",
+          "Atraviesa el mediastino torácico y cruza el diafragma por el hiato esofágico.",
+          "En reposo suele estar colapsado y se distiende durante el paso del bolo."
+        ]
+      },
+      {
+        "title": "Esfínteres",
+        "items": [
+          "El esfínter esofágico superior regula el paso desde la faringe.",
+          "El esfínter esofágico inferior se encuentra en la unión gastroesofágica y ayuda a limitar el reflujo.",
+          "El diafragma contribuye al mecanismo de cierre de la unión esofagogástrica."
+        ]
+      },
+      {
+        "title": "Pared y musculatura",
+        "items": [
+          "La mucosa presenta epitelio plano estratificado no queratinizado, adaptado al roce del alimento.",
+          "La musculatura cambia a lo largo del órgano: el tercio superior es esquelético, el medio mixto y el inferior liso.",
+          "Gran parte de su superficie externa está cubierta por adventicia."
+        ]
+      },
+      {
+        "title": "Transporte y función",
+        "items": [
+          "Las ondas peristálticas impulsan el bolo hacia el estómago.",
+          "Las secreciones mucosas lubrican la luz y facilitan el desplazamiento del alimento.",
+          "El esófago es un conducto de transporte, no el principal lugar de digestión o absorción."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 23.3 The Mouth, Pharynx, and Esophagus",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-3-the-mouth-pharynx-and-esophagus/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "pharynx",
+      "trachea",
+      "stomach"
+    ]
+  },
+  "colon": {
+    "id": "colon",
+    "names": {
+      "es": "Intestino grueso (colon)",
+      "la": "Intestinum crassum",
+      "en": "Large intestine / colon"
+    },
+    "description": "Porción terminal del tubo digestivo que recibe residuos del intestino delgado, recupera agua y sales y participa en la formación y conducción de las heces.",
+    "sections": [
+      {
+        "title": "Organización y recorrido",
+        "items": [
+          "El intestino grueso comienza en el ciego y continúa por colon, recto y conducto anal.",
+          "El colon se divide en porciones ascendente, transversa, descendente y sigmoidea.",
+          "La válvula ileocecal regula el paso desde el íleon al ciego."
+        ]
+      },
+      {
+        "title": "Rasgos de la pared",
+        "items": [
+          "La mucosa del colon carece de vellosidades intestinales y presenta criptas o glándulas tubulares.",
+          "Las células caliciformes producen moco que facilita el desplazamiento del contenido.",
+          "Las tenias del colon son bandas longitudinales de músculo liso; su tono contribuye a formar las haustras."
+        ]
+      },
+      {
+        "title": "Microbiota",
+        "items": [
+          "El contenido del colon alberga una comunidad diversa de microorganismos residentes.",
+          "Las bacterias metabolizan parte de los residuos no digeridos y producen metabolitos y gases.",
+          "La mucosa y el moco ayudan a separar el contenido luminal de los tejidos de la pared."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Absorbe agua y electrolitos que permanecen en el contenido intestinal.",
+          "La microbiota contribuye a la producción de algunas vitaminas, como la vitamina K.",
+          "Los movimientos haustrales y los movimientos en masa desplazan el contenido hacia el recto."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 23.5 The Small and Large Intestines",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-5-the-small-and-large-intestines/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "small_intestine",
+      "appendix",
+      "esophagus"
+    ]
+  },
+  "spleen": {
+    "id": "spleen",
+    "names": {
+      "es": "Bazo",
+      "la": "Lien",
+      "en": "Spleen"
+    },
+    "description": "Órgano linfoide secundario muy vascularizado, situado en el abdomen superior izquierdo, que filtra la sangre y participa en respuestas inmunitarias frente a antígenos circulantes.",
+    "sections": [
+      {
+        "title": "Ubicación y relaciones",
+        "items": [
+          "Se localiza en el cuadrante superior izquierdo del abdomen, próximo al estómago y al diafragma.",
+          "Se relaciona con el estómago mediante el ligamento gastroesplénico.",
+          "Su hilio constituye el punto de entrada y salida de vasos y nervios."
+        ]
+      },
+      {
+        "title": "Organización interna",
+        "items": [
+          "La cápsula y las trabéculas de tejido conectivo proporcionan soporte al parénquima.",
+          "La pulpa roja contiene abundantes elementos sanguíneos y macrófagos.",
+          "La pulpa blanca rodea arteriolas y contiene tejido linfoide con linfocitos B y T."
+        ]
+      },
+      {
+        "title": "Circulación",
+        "items": [
+          "La arteria esplénica lleva sangre al órgano y se ramifica en vasos de menor calibre.",
+          "La sangre atraviesa redes vasculares y sinusoides antes de reunirse en el drenaje venoso.",
+          "La vena esplénica recoge la sangre que sale del órgano."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "La pulpa roja contribuye a retirar de la circulación eritrocitos envejecidos y partículas.",
+          "La pulpa blanca participa en respuestas inmunitarias frente a antígenos presentes en la sangre.",
+          "El bazo filtra sangre; los ganglios linfáticos filtran linfa."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 21.1 Anatomy of the Lymphatic and Immune Systems",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/21-1-anatomy-of-the-lymphatic-and-immune-systems/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "lymph_nodes",
+      "thymus",
+      "blood"
+    ]
+  },
+  "thymus": {
+    "id": "thymus",
+    "names": {
+      "es": "Timo",
+      "la": "Thymus",
+      "en": "Thymus"
+    },
+    "description": "Órgano linfoide primario del mediastino anterior donde los precursores de linfocitos T completan etapas fundamentales de maduración.",
+    "sections": [
+      {
+        "title": "Ubicación y forma",
+        "items": [
+          "Es un órgano bilobulado situado detrás del esternón y por delante de grandes estructuras del mediastino.",
+          "Una cápsula de tejido conectivo rodea el órgano.",
+          "Tabiques que parten de la cápsula subdividen el tejido en lobulillos."
+        ]
+      },
+      {
+        "title": "Corteza y médula",
+        "items": [
+          "Cada lobulillo presenta una corteza periférica más oscura y densamente celular.",
+          "La corteza contiene timocitos junto con células epiteliales, macrófagos y células dendríticas.",
+          "La médula es menos densa y contiene timocitos en etapas posteriores de maduración y células epiteliales especializadas."
+        ]
+      },
+      {
+        "title": "Maduración de linfocitos",
+        "items": [
+          "Los precursores de linfocitos se originan en la médula ósea y migran al timo.",
+          "En el timo, los linfocitos T atraviesan procesos de maduración y selección que contribuyen a su funcionalidad y tolerancia inmunitaria.",
+          "Los linfocitos T maduros salen hacia la sangre y órganos linfoides secundarios."
+        ]
+      },
+      {
+        "title": "Relación con el sistema inmunitario",
+        "items": [
+          "El timo es un órgano linfoide primario; el bazo y los ganglios son órganos linfoides secundarios.",
+          "Su función principal es apoyar el desarrollo de linfocitos T, no filtrar directamente la linfa.",
+          "El tejido tímico experimenta involución progresiva con la edad."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 21.1 Anatomy of the Lymphatic and Immune Systems",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/21-1-anatomy-of-the-lymphatic-and-immune-systems/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "spleen",
+      "lymph_nodes"
+    ]
+  },
+  "brain": {
+    "id": "brain",
+    "names": {
+      "es": "Encéfalo",
+      "la": "Encephalon",
+      "en": "Brain"
+    },
+    "description": "Centro principal de integración del sistema nervioso central, alojado en la cavidad craneal y formado por cerebro, diencéfalo, tronco encefálico y cerebelo.",
+    "sections": [
+      {
+        "title": "Organización general",
+        "items": [
+          "El encéfalo y la médula espinal forman el sistema nervioso central.",
+          "Se distinguen cuatro grandes regiones: cerebro, diencéfalo, tronco encefálico y cerebelo.",
+          "Estas regiones cooperan en la percepción, actividad motora, conducta, conciencia y regulación de funciones internas."
+        ]
+      },
+      {
+        "title": "Cerebro",
+        "items": [
+          "Está formado por dos hemisferios separados por la fisura longitudinal.",
+          "La corteza cerebral es sustancia gris superficial y presenta giros y surcos.",
+          "La sustancia blanca profunda contiene vías de asociación, comisurales y de proyección; el cuerpo calloso comunica ambos hemisferios.",
+          "Participa en funciones como memoria, lenguaje, emoción, percepción y planificación de movimientos."
+        ]
+      },
+      {
+        "title": "Diencéfalo y tronco",
+        "items": [
+          "El diencéfalo incluye tálamo e hipotálamo y se encuentra profundo al cerebro.",
+          "El tálamo participa en el relevo y procesamiento de gran parte de la información sensorial.",
+          "El tronco encefálico comprende mesencéfalo, puente y bulbo raquídeo y conecta el encéfalo con la médula espinal."
+        ]
+      },
+      {
+        "title": "Cerebelo y protección",
+        "items": [
+          "El cerebelo se sitúa posterior al tronco encefálico y contribuye a la coordinación y precisión del movimiento.",
+          "Las meninges rodean el encéfalo y el líquido cefalorraquídeo participa en su protección y entorno físico.",
+          "La circulación sanguínea aporta oxígeno y nutrientes al tejido nervioso."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 13.2 The Central Nervous System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/13-2-the-central-nervous-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "brainstem",
+      "cerebellum",
+      "spinal_cord",
+      "skull"
+    ]
+  },
+  "brainstem": {
+    "id": "brainstem",
+    "names": {
+      "es": "Tronco encefálico",
+      "la": "Truncus encephali",
+      "en": "Brainstem"
+    },
+    "description": "Región del encéfalo que conecta centros superiores con la médula espinal y contiene vías y núcleos asociados con numerosos nervios craneales.",
+    "sections": [
+      {
+        "title": "Componentes y posición",
+        "items": [
+          "Está formado por mesencéfalo, puente y bulbo raquídeo.",
+          "Se continúa superiormente con regiones del diencéfalo e inferiormente con la médula espinal.",
+          "El cerebelo se relaciona con su cara posterior, aunque constituye una región distinta."
+        ]
+      },
+      {
+        "title": "Mesencéfalo",
+        "items": [
+          "Se ubica entre el diencéfalo y el puente.",
+          "Incluye tectum y tegmento, separados por el trayecto del acueducto cerebral.",
+          "Sus colículos participan en circuitos de orientación y procesamiento de información visual y auditiva."
+        ]
+      },
+      {
+        "title": "Puente",
+        "items": [
+          "El puente forma una prominencia en la cara anterior del tronco encefálico.",
+          "Contiene núcleos y vías que conectan la corteza cerebral con el cerebelo.",
+          "Participa en circuitos que contribuyen a la coordinación motora."
+        ]
+      },
+      {
+        "title": "Bulbo y funciones",
+        "items": [
+          "El bulbo raquídeo continúa con la médula espinal y contiene vías ascendentes y descendentes.",
+          "Regiones del puente y bulbo participan en la regulación de funciones cardiovasculares y respiratorias.",
+          "Núcleos del tronco encefálico se relacionan con funciones sensitivas y motoras de cabeza y cuello."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 13.2 The Central Nervous System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/13-2-the-central-nervous-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "brain",
+      "cerebellum",
+      "spinal_cord"
+    ]
+  },
+  "cerebellum": {
+    "id": "cerebellum",
+    "names": {
+      "es": "Cerebelo",
+      "la": "Cerebellum",
+      "en": "Cerebellum"
+    },
+    "description": "Región del encéfalo situada detrás del tronco encefálico que integra información sensorial y motora para ajustar la coordinación y precisión del movimiento.",
+    "sections": [
+      {
+        "title": "Ubicación y aspecto",
+        "items": [
+          "Se encuentra en la región posterior del encéfalo, detrás del tronco encefálico.",
+          "Su superficie presenta numerosos pliegues y surcos; posee corteza de sustancia gris y sustancia blanca profunda.",
+          "Contiene núcleos profundos de sustancia gris que participan en sus circuitos de salida."
+        ]
+      },
+      {
+        "title": "Entradas de información",
+        "items": [
+          "Recibe información relacionada con órdenes motoras procedentes de circuitos cerebrales.",
+          "Recibe señales sensoriales del cuerpo relacionadas con posición, movimiento y equilibrio.",
+          "Integra las entradas para comparar la acción prevista con la información sobre el movimiento realizado."
+        ]
+      },
+      {
+        "title": "Salidas y coordinación",
+        "items": [
+          "Sus señales de salida se dirigen a otros centros encefálicos que influyen en las órdenes motoras.",
+          "Contribuye a la precisión, sincronización y corrección de movimientos.",
+          "Participa en el ajuste postural y el equilibrio durante cambios de posición."
+        ]
+      },
+      {
+        "title": "Relación funcional",
+        "items": [
+          "No inicia por sí solo la mayoría de los movimientos voluntarios; modula y coordina programas motores.",
+          "Trabaja en circuitos con corteza cerebral, tronco encefálico y médula espinal.",
+          "Su función se comprende como un sistema de comparación y ajuste de la actividad motora."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 13.2 The Central Nervous System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/13-2-the-central-nervous-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "brain",
+      "brainstem",
+      "spinal_cord"
+    ]
+  },
+  "spinal_cord": {
+    "id": "spinal_cord",
+    "names": {
+      "es": "Médula espinal",
+      "la": "Medulla spinalis",
+      "en": "Spinal cord"
+    },
+    "description": "Estructura alargada del sistema nervioso central situada en el conducto vertebral. Conduce información entre el encéfalo y el cuerpo e integra circuitos reflejos.",
+    "sections": [
+      {
+        "title": "Continuidad y regiones",
+        "items": [
+          "Continúa inferiormente al bulbo raquídeo y se organiza en regiones cervical, torácica, lumbar y sacra.",
+          "Los nervios espinales emergen a niveles relacionados con los forámenes intervertebrales.",
+          "Las raíces nerviosas inferiores descienden dentro del conducto vertebral antes de salir; este conjunto se denomina cauda equina."
+        ]
+      },
+      {
+        "title": "Sustancia gris",
+        "items": [
+          "En un corte transversal, la sustancia gris central tiene forma aproximada de H o mariposa.",
+          "Las astas posteriores reciben y procesan información sensorial que entra por las raíces posteriores.",
+          "Las astas anteriores contienen neuronas motoras cuyos axones salen hacia músculos esqueléticos."
+        ]
+      },
+      {
+        "title": "Sustancia blanca",
+        "items": [
+          "La sustancia blanca rodea la sustancia gris y se organiza en cordones posteriores, laterales y anteriores.",
+          "Los tractos ascendentes conducen información sensorial hacia el encéfalo.",
+          "Los tractos descendentes transportan señales motoras desde el encéfalo hacia circuitos espinales."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Es una vía principal de comunicación entre encéfalo y cuerpo.",
+          "Los circuitos locales pueden integrar reflejos sin requerir primero procesamiento cortical.",
+          "La organización segmentaria relaciona niveles medulares con grupos de nervios y regiones corporales."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 13.2 The Central Nervous System",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/13-2-the-central-nervous-system/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "brain",
+      "brainstem",
+      "spine_cervical",
+      "spine_thoracic",
+      "spine_lumbar"
+    ]
+  },
+  "skull": {
+    "id": "skull",
+    "names": {
+      "es": "Cráneo",
+      "la": "Cranium",
+      "en": "Skull"
+    },
+    "description": "Conjunto óseo de la cabeza que protege el encéfalo y proporciona soporte a la cara, las órbitas, la cavidad nasal y las arcadas dentarias.",
+    "sections": [
+      {
+        "title": "Organización general",
+        "items": [
+          "El cráneo adulto suele describirse con 22 huesos: ocho del neurocráneo y catorce del esqueleto facial.",
+          "El neurocráneo rodea la cavidad donde se aloja el encéfalo.",
+          "Los huesos faciales forman parte de las cavidades nasal y oral y contribuyen a las órbitas."
+        ]
+      },
+      {
+        "title": "Neurocráneo",
+        "items": [
+          "Incluye frontal, occipital, esfenoides y etmoides, además de los pares parietal y temporal.",
+          "La base craneal presenta fosas y orificios para el paso de vasos y nervios.",
+          "El foramen magno del occipital permite la continuidad con la médula espinal; los cóndilos occipitales articulan con el atlas."
+        ]
+      },
+      {
+        "title": "Esqueleto facial",
+        "items": [
+          "Incluye maxilares, cigomáticos, nasales, lagrimales, palatinos, cornetes nasales inferiores, vómer y mandíbula.",
+          "Los maxilares sostienen los dientes superiores y contribuyen al paladar duro y a las órbitas.",
+          "La mandíbula es el hueso móvil del cráneo y participa en la masticación."
+        ]
+      },
+      {
+        "title": "Articulaciones y protección",
+        "items": [
+          "Las suturas son articulaciones fibrosas que unen la mayoría de los huesos craneales.",
+          "La disposición de las suturas contribuye a la estabilidad de la caja craneana.",
+          "El cráneo protege el encéfalo y aloja estructuras sensoriales, además de ofrecer inserciones musculares."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 7.2 The Skull",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/7-2-the-skull/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "brain",
+      "spine_cervical",
+      "mandible",
+      "teeth"
+    ]
+  },
+  "spine_cervical": {
+    "id": "spine_cervical",
+    "names": {
+      "es": "Columna cervical",
+      "la": "Pars cervicalis columnae vertebralis",
+      "en": "Cervical vertebral column"
+    },
+    "description": "Región superior de la columna vertebral formada por siete vértebras, situada entre el cráneo y la columna torácica y especializada en sostener y orientar la cabeza.",
+    "sections": [
+      {
+        "title": "Número y ubicación",
+        "items": [
+          "Comprende siete vértebras, C1 a C7.",
+          "C1, llamada atlas, se articula con los cóndilos occipitales y sostiene el cráneo.",
+          "C2, llamada axis, participa en la rotación de la cabeza mediante su relación articular con el atlas."
+        ]
+      },
+      {
+        "title": "Estructura vertebral",
+        "items": [
+          "Las vértebras cervicales presentan cuerpo, arco vertebral, foramen y apófisis.",
+          "Los forámenes vertebrales alineados forman el conducto que protege la médula espinal.",
+          "Las apófisis proporcionan puntos de inserción muscular y ligamentosa."
+        ]
+      },
+      {
+        "title": "Articulaciones y movimiento",
+        "items": [
+          "Las articulaciones entre vértebras y discos permiten movimiento acumulativo entre segmentos.",
+          "La región cervical posibilita flexión, extensión, inclinación lateral y rotación.",
+          "La forma especializada de atlas y axis facilita movimientos particulares de la cabeza."
+        ]
+      },
+      {
+        "title": "Función y protección",
+        "items": [
+          "Sostiene la cabeza y transmite cargas al resto de la columna.",
+          "El conducto vertebral protege la porción cervical de la médula espinal.",
+          "Los nervios espinales salen por los forámenes intervertebrales."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 7.3 The Vertebral Column",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/7-3-the-vertebral-column/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "skull",
+      "spine_thoracic",
+      "spinal_cord"
+    ]
+  },
+  "spine_thoracic": {
+    "id": "spine_thoracic",
+    "names": {
+      "es": "Columna torácica",
+      "la": "Pars thoracica columnae vertebralis",
+      "en": "Thoracic vertebral column"
+    },
+    "description": "Región media de la columna formada por doce vértebras, relacionadas con las costillas y con la pared posterior del tórax.",
+    "sections": [
+      {
+        "title": "Número y ubicación",
+        "items": [
+          "Está constituida por doce vértebras, T1 a T12, entre las regiones cervical y lumbar.",
+          "Las vértebras torácicas se relacionan con las costillas mediante superficies articulares.",
+          "La región forma parte del armazón posterior de la caja torácica."
+        ]
+      },
+      {
+        "title": "Rasgos óseos",
+        "items": [
+          "Presentan facetas articulares en los cuerpos vertebrales para la unión con las costillas.",
+          "Muchas apófisis transversas también presentan superficies articulares costales.",
+          "El arco vertebral y el cuerpo delimitan el foramen vertebral por donde pasa la médula espinal."
+        ]
+      },
+      {
+        "title": "Discos y movilidad",
+        "items": [
+          "Los discos intervertebrales unen cuerpos vertebrales adyacentes y distribuyen cargas.",
+          "Las articulaciones permiten movimientos pequeños que se suman a lo largo de la columna.",
+          "La relación con las costillas limita algunos movimientos y aporta estabilidad al tórax."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Contribuye al soporte del tronco y a la protección de la médula espinal.",
+          "Sus articulaciones con las costillas ayudan a formar una caja torácica estable y móvil durante la respiración.",
+          "La región presenta una curvatura torácica primaria."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 7.3 The Vertebral Column",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/7-3-the-vertebral-column/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "spine_cervical",
+      "spine_lumbar",
+      "ribs_l",
+      "ribs_r",
+      "spinal_cord"
+    ]
+  },
+  "spine_lumbar": {
+    "id": "spine_lumbar",
+    "names": {
+      "es": "Columna lumbar",
+      "la": "Pars lumbalis columnae vertebralis",
+      "en": "Lumbar vertebral column"
+    },
+    "description": "Región inferior de la columna formada por cinco vértebras, adaptada para soportar una proporción importante del peso del tronco.",
+    "sections": [
+      {
+        "title": "Número y ubicación",
+        "items": [
+          "Comprende cinco vértebras, L1 a L5, entre la región torácica y el sacro.",
+          "Transmite cargas del tronco hacia la pelvis.",
+          "Se relaciona con músculos profundos del dorso y estructuras de la pared abdominal posterior."
+        ]
+      },
+      {
+        "title": "Morfología vertebral",
+        "items": [
+          "Los cuerpos vertebrales lumbares son grandes en relación con la carga que soportan.",
+          "Las apófisis espinosas suelen ser cortas, anchas y robustas.",
+          "La orientación de las superficies articulares contribuye a guiar el movimiento y aportar estabilidad."
+        ]
+      },
+      {
+        "title": "Discos y curvatura",
+        "items": [
+          "Los discos intervertebrales separan los cuerpos y distribuyen cargas.",
+          "La columna lumbar presenta una curvatura secundaria denominada lordosis lumbar.",
+          "Los discos cambian de forma durante el movimiento y contribuyen a amortiguar fuerzas."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Transmite el peso del tronco hacia el sacro y la pelvis.",
+          "Permite flexión, extensión e inclinación lateral con límites definidos por articulaciones, discos y ligamentos.",
+          "El conducto vertebral protege estructuras nerviosas que descienden hacia niveles inferiores."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 7.3 The Vertebral Column",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/7-3-the-vertebral-column/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "spine_cervical",
+      "spine_thoracic",
+      "pelvis",
+      "spinal_cord"
+    ]
+  },
+  "humerus_l": {
+    "id": "humerus_l",
+    "names": {
+      "es": "Húmero izquierdo",
+      "la": "Humerus sinister",
+      "en": "Left humerus"
+    },
+    "description": "Hueso largo del brazo izquierdo que articula proximalmente con la escápula y distalmente con los huesos del antebrazo.",
+    "sections": [
+      {
+        "title": "Extremo proximal",
+        "items": [
+          "La cabeza humeral se orienta medialmente y articula con la cavidad glenoidea de la escápula.",
+          "Los tubérculos mayor y menor sirven de inserción a músculos que actúan sobre el hombro.",
+          "El surco intertubercular conduce el tendón de la cabeza larga del bíceps braquial."
+        ]
+      },
+      {
+        "title": "Diáfisis",
+        "items": [
+          "La diáfisis constituye el cuerpo alargado del hueso.",
+          "La tuberosidad deltoidea, en la cara lateral, recibe la inserción del músculo deltoides.",
+          "El cuello quirúrgico marca la transición entre el extremo proximal y la diáfisis."
+        ]
+      },
+      {
+        "title": "Extremo distal",
+        "items": [
+          "El extremo distal se ensancha y participa en la articulación del codo.",
+          "La tróclea se relaciona con la ulna y el capítulo con la cabeza del radio.",
+          "Los epicóndilos medial y lateral proporcionan inserción a músculos y ligamentos."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Actúa como palanca para músculos que mueven el hombro y el codo.",
+          "Transmite fuerzas entre la cintura escapular y el antebrazo.",
+          "La lateralidad izquierda se establece en posición anatómica, con la cabeza humeral dirigida medialmente."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 8.2 Bones of the Upper Limb",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-2-bones-of-the-upper-limb/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "scapula_l",
+      "forearm_l",
+      "shoulder_l",
+      "elbow_l"
+    ]
+  },
+  "humerus_r": {
+    "id": "humerus_r",
+    "names": {
+      "es": "Húmero derecho",
+      "la": "Humerus dexter",
+      "en": "Right humerus"
+    },
+    "description": "Hueso largo del brazo derecho que articula proximalmente con la escápula y distalmente con los huesos del antebrazo.",
+    "sections": [
+      {
+        "title": "Extremo proximal",
+        "items": [
+          "La cabeza humeral se orienta medialmente y articula con la cavidad glenoidea de la escápula.",
+          "Los tubérculos mayor y menor sirven de inserción a músculos del hombro.",
+          "El surco intertubercular conduce el tendón de la cabeza larga del bíceps braquial."
+        ]
+      },
+      {
+        "title": "Diáfisis",
+        "items": [
+          "La diáfisis es el cuerpo alargado del hueso y presenta superficies de inserción muscular.",
+          "La tuberosidad deltoidea se localiza en la cara lateral.",
+          "El cuello quirúrgico marca la transición entre el extremo proximal y el cuerpo."
+        ]
+      },
+      {
+        "title": "Extremo distal",
+        "items": [
+          "El extremo distal participa en la articulación del codo con radio y ulna.",
+          "La tróclea se articula con la ulna y el capítulo con la cabeza del radio.",
+          "Los epicóndilos medial y lateral proporcionan puntos de fijación para músculos y ligamentos."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Sirve como palanca para músculos que mueven el hombro y el codo.",
+          "Transmite fuerzas entre la cintura escapular y el antebrazo.",
+          "La lateralidad derecha se identifica en posición anatómica, con la cabeza humeral dirigida medialmente."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 8.2 Bones of the Upper Limb",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-2-bones-of-the-upper-limb/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa en español contrastada con la sección de la primera edición indicada. No equivale a revisión médica clínica independiente.",
+    "related_structures": [
+      "scapula_r",
+      "forearm_r",
+      "shoulder_r",
+      "elbow_r"
     ]
   }
 }
