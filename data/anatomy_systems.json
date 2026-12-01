@@ -38,12 +38,12 @@
     "name_es": "Sistema muscular",
     "description": "Músculos esqueléticos, tendones y estructuras asociadas al movimiento.",
     "catalog_entries": 51,
-    "detailed_entries": 0,
-    "coverage_status": "partial_source_mesh_and_details_pending",
+    "detailed_entries": 50,
+    "coverage_status": "partial_with_expanded_offline_fiches",
     "mesh_systems": [
       "muscles"
     ],
-    "scope_note": "El índice permite buscar estas denominaciones sin conexión. Los datos de malla solo corresponden a las estructuras fuente verificadas; la ficha profunda permanece pendiente.",
+    "scope_note": "50 de las 51 entradas musculares del índice tienen ficha profunda con fuente CC BY 4.0. El suelo pélvico permanece pendiente de documentación específica con licencia compatible; las entradas sin malla continúan siendo informativas y no se representan como geometría 3D.",
     "info_only_entries": 10,
     "source_entries": 41,
     "anchor_entries": 0,
@@ -193,12 +193,12 @@
     "name_es": "Órganos de los sentidos",
     "description": "Órganos y receptores especializados de visión, audición, equilibrio, olfato, gusto y sensibilidad.",
     "catalog_entries": 9,
-    "detailed_entries": 0,
-    "coverage_status": "partial_source_mesh_and_details_pending",
+    "detailed_entries": 9,
+    "coverage_status": "all_current_indexed_entries_documented",
     "mesh_systems": [
       "organs"
     ],
-    "scope_note": "El índice permite buscar estas denominaciones sin conexión. Los datos de malla solo corresponden a las estructuras fuente verificadas; la ficha profunda permanece pendiente.",
+    "scope_note": "Las 9 entradas sensoriales actuales del índice disponen de ficha profunda local con fuente CC BY 4.0. Esto cubre el catálogo sensorial existente, no implica que se hayan incorporado todas las estructuras microscópicas o funcionales del sistema.",
     "info_only_entries": 7,
     "source_entries": 2,
     "anchor_entries": 0,
