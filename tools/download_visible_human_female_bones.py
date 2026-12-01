@@ -124,19 +124,25 @@ def main() -> None:
     revision = str(info.get("sha", "")).strip()
     if not revision:
         raise RuntimeError("Hugging Face no devolvió el SHA de revisión de BoneHub.")
+    # List the pinned repository tree once, then select only the female STL
+    # subtree. Avoid expanded metadata, which reduces the server page limit.
     tree_url = (
         API_ROOT + "/tree/" + urllib.parse.quote(revision, safe="")
-        + "/" + MESH_PATH + "?recursive=true&expand=true&limit=1000"
+        + "?recursive=true&limit=1000"
     )
     tree = fetch_json(tree_url)
     if not isinstance(tree, list):
         raise RuntimeError("La API de BoneHub no devolvió una lista de archivos.")
+    folder_prefix = MESH_PATH.rstrip("/") + "/"
     stl_entries = [
         row for row in tree
         if isinstance(row, dict)
         and row.get("type") == "file"
+        and str(row.get("path", "")).startswith(folder_prefix)
         and str(row.get("path", "")).lower().endswith(".stl")
     ]
+    if len(tree) >= 1000:
+        raise RuntimeError("El árbol de BoneHub alcanzó el límite de 1000 entradas; se requiere paginación explícita.")
     stl_entries.sort(key=lambda row: str(row.get("path", "")))
     if len(stl_entries) != EXPECTED_MESHES:
         raise RuntimeError(
