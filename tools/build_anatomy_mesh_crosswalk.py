@@ -23,6 +23,7 @@ ATLAS_PATHS = {
     "hubmap_hra_female": ROOT / "data" / "external_atlas_catalog_female_hra.json",
     "hra_v12_male": ROOT / "data" / "external_atlas_catalog_hra_v12_male.json",
     "hra_v12_female": ROOT / "data" / "external_atlas_catalog_hra_v12_female.json",
+    "visible_human_female_bones": ROOT / "data" / "external_atlas_catalog_visible_human_female_bones.json",
 }
 ALLOWED_LICENSES = {"CC BY 4.0", "CC BY-SA 4.0", "CC0 1.0", "Public Domain"}
 
