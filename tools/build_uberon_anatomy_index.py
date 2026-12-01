@@ -224,6 +224,7 @@ def main() -> None:
         "visible_human_female_bones": ROOT / "data" / "external_atlas_catalog_visible_human_female_bones.json",
         "visible_human_female_lower_limb_muscles": ROOT / "data" / "external_atlas_catalog_visible_human_female_lower_limb_muscles.json",
         "visible_human_male_bones": ROOT / "data" / "external_atlas_catalog_visible_human_male_bones.json",
+        "hra_v15_female": ROOT / "data" / "external_atlas_catalog_hra_v15_female.json",
     }
     atlas_records: dict[str, dict] = {}
     audit: dict[str, dict] = {}
