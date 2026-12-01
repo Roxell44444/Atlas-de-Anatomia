@@ -61,7 +61,7 @@ def main() -> None:
     DEST.mkdir(parents=True, exist_ok=True)
     summary = []
     for source in registry["sources"]:
-        if source["id"] == "voxel_man_sio":
+        if source["id"] in {"voxel_man_sio", "visible_human_female_bones"}:
             # La fuente es un volumen de 395 MB, no se descarga en cada build Android.
             summary.append({"id": source["id"], "status": source["status"], "downloaded": False})
             continue
@@ -115,7 +115,7 @@ def main() -> None:
     pack_dir = ROOT / "build" / "model-packs"
     pack_dir.mkdir(parents=True, exist_ok=True)
     for source in registry["sources"]:
-        if source["id"] == "voxel_man_sio":
+        if source["id"] in {"voxel_man_sio", "visible_human_female_bones"}:
             continue
         source_dir = DEST / source["id"]
         pack_path = pack_dir / (source["id"] + ".zip")
