@@ -85,7 +85,8 @@ func _run_validation() -> void:
 		{"id": "z_anatomy_male", "catalog_path": "res://data/external_atlas_catalog_male_zanatomy.json", "expected": 3478},
 		{"id": "hubmap_hra_female", "catalog_path": "res://data/external_atlas_catalog_female_hra.json", "expected": 264},
 		{"id": "visible_human_female_bones", "catalog_path": "res://data/external_atlas_catalog_visible_human_female_bones.json", "expected": 143},
-		{"id": "visible_human_female_lower_limb_muscles", "catalog_path": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json", "expected": 76}
+		{"id": "visible_human_female_lower_limb_muscles", "catalog_path": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json", "expected": 76},
+		{"id": "visible_human_male_bones", "catalog_path": "res://data/external_atlas_catalog_visible_human_male_bones.json", "expected": 142}
 	]
 	for external_scenario in external_scenarios:
 		var external_data: Variant = JSON.parse_string(FileAccess.get_file_as_string(str(external_scenario["catalog_path"])))
