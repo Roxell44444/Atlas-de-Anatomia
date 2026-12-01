@@ -186,6 +186,8 @@ func _build_interface() -> void:
 	atlas_dropdown.set_item_metadata(6, "visible_human_female_lower_limb_muscles")
 	atlas_dropdown.add_item("Visible Human · huesos masculinos")
 	atlas_dropdown.set_item_metadata(7, "visible_human_male_bones")
+	atlas_dropdown.add_item("HuBMAP / HRA v1.5 · femenino")
+	atlas_dropdown.set_item_metadata(8, "hra_v15_female")
 	atlas_dropdown.item_selected.connect(_on_atlas_changed)
 	layout.add_child(atlas_dropdown)
 
@@ -528,7 +530,7 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		_apply_depth_step(0)
 		_refresh_list()
 		return
-	if (atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male") or (atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones", "visible_human_female_lower_limb_muscles"] and mode != "female"):
+	if (atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male") or (atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones", "visible_human_female_lower_limb_muscles", "hra_v15_female"] and mode != "female"):
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 		_populate_system_filter()
@@ -544,7 +546,8 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json",
 		"visible_human_female_bones": "res://data/external_atlas_catalog_visible_human_female_bones.json",
 		"visible_human_female_lower_limb_muscles": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json",
-		"visible_human_male_bones": "res://data/external_atlas_catalog_visible_human_male_bones.json"
+		"visible_human_male_bones": "res://data/external_atlas_catalog_visible_human_male_bones.json",
+		"hra_v15_female": "res://data/external_atlas_catalog_hra_v15_female.json"
 	}
 	if not catalog_paths.has(atlas_id):
 		model_status.text = "Atlas anatómico desconocido."
@@ -709,7 +712,7 @@ func _set_mode(next_mode: String, save: bool) -> void:
 	if active_atlas_id in ["z_anatomy_male", "hra_v12_male", "visible_human_male_bones"] and mode != "male":
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
-	if active_atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones", "visible_human_female_lower_limb_muscles"] and mode != "female":
+	if active_atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones", "visible_human_female_lower_limb_muscles", "hra_v15_female"] and mode != "female":
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 	if viewer != null:
@@ -952,7 +955,8 @@ func _update_external_detail(entry: Dictionary) -> void:
 		"hra_v12_female": "HRA 3D Reference Object Library v1.2 · femenino",
 		"visible_human_female_bones": "Visible Human Female / BoneHub · esqueleto individualizado",
 		"visible_human_female_lower_limb_muscles": "Visible Human Female / músculos de cadera y miembro inferior · referencia separada",
-		"visible_human_male_bones": "Visible Human Male / BoneHub · esqueleto individualizado"
+		"visible_human_male_bones": "Visible Human Male / BoneHub · esqueleto individualizado",
+		"hra_v15_female": "HuBMAP / Human Reference Atlas v1.5 · referencia femenina de 866 mallas nombradas"
 	}
 	output += "[b]Atlas:[/b] " + _escape_bbcode(str(atlas_labels.get(active_atlas_id, active_atlas_id))) + "\n"
 	output += "[b]Clave:[/b] " + _escape_bbcode(str(entry.get("key", ""))) + "\n"
