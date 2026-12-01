@@ -2,7 +2,7 @@
 
 ## Fichas anatómicas incorporadas
 
-El repositorio contiene 25 fichas anatómicas en español: corazón, fémures izquierdo y derecho, riñones izquierdo y derecho, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales izquierda y derecha, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor masculino, testículos izquierdo y derecho, útero, ovarios izquierdo y derecho, vagina, clítoris y articulación coxofemoral izquierda.
+El repositorio contiene 44 fichas anatómicas profundas en español (25 iniciales y 19 incorporadas en la ampliación de diciembre de 2026): corazón, fémures izquierdo y derecho, riñones izquierdo y derecho, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales izquierda y derecha, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor masculino, testículos izquierdo y derecho, útero, ovarios izquierdo y derecho, vagina, clítoris y articulación coxofemoral izquierda; pulmones derecho e izquierdo, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, columnas cervical, torácica y lumbar, húmeros derecho e izquierdo.
 
 Las fichas se redactaron como paráfrasis originales en español a partir de capítulos concretos de las primeras ediciones de las obras de Douglas College indicadas abajo. Cada registro conserva su propio capítulo, URL, edición, licencia y atribución digital. Las fichas no reutilizan las imágenes o figuras de los libros.
 
@@ -51,3 +51,20 @@ La existencia de una ficha no implica que la estructura tenga una malla 3D indep
 ## Regla permanente
 
 Cada nueva ficha debe conservar fuente exacta, edición, capítulo, licencia, atribución exigida, URL y estado de revisión. No se habilita contenido derivado de una fuente solo porque sea gratuito o accesible. CC BY 4.0 exige conservar el crédito, el enlace a la licencia e indicar las modificaciones.
+
+
+## Capítulos incorporados en la ampliación de diciembre de 2026
+
+Las 19 fichas nuevas son paráfrasis originales de secciones concretas de las primeras ediciones, manteniendo la licencia CC BY 4.0 y la atribución digital exigida:
+
+- Volumen I, capítulo 22.1, *Organs and Structures of the Respiratory System*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/22-1-organs-and-structures-of-the-respiratory-system/
+- Volumen I, capítulo 22.2, *The Lungs*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/22-2-the-lungs/
+- Volumen I, capítulo 7.2, *The Skull*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/7-2-the-skull/
+- Volumen I, capítulo 7.3, *The Vertebral Column*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/7-3-the-vertebral-column/
+- Volumen I, capítulo 8.2, *Bones of the Upper Limb*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-2-bones-of-the-upper-limb/
+- Volumen II, capítulo 13.2, *The Central Nervous System*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/13-2-the-central-nervous-system/
+- Volumen II, capítulo 23.3, *The Mouth, Pharynx, and Esophagus*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-3-the-mouth-pharynx-and-esophagus/
+- Volumen II, capítulo 23.4, *The Stomach*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-4-the-stomach/
+- Volumen II, capítulo 23.5, *The Small and Large Intestines*: https://pressbooks.bccampus.ca/dcbiol12031209/chapter/23-5-the-small-and-large-intestines/
+
+Las fichas distinguen descripción, organización, relaciones y función en apartados separados. El estado de ficha profunda no significa validación clínica independiente; el contenido es educativo y su fuente y licencia se muestran en la aplicación.
