@@ -51,6 +51,12 @@ jobs:
       - name: Download and verify separate Z-Anatomy and HRA atlas assets
         run: python tools/download_third_party_atlases.py
 
+      - name: Build local-to-3D anatomy mesh crosswalk
+        run: python tools/build_anatomy_mesh_crosswalk.py
+
+      - name: Validate local-to-3D anatomy mesh crosswalk
+        run: python tools/validate_anatomy_mesh_crosswalk.py
+
       - name: Download and verify licensed male and female GLB models
         run: python tools/download_anatomy_models.py
 
