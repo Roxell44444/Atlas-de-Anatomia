@@ -137,6 +137,22 @@
       ]
     },
     {
+      "id": "visible_human_female_bones",
+      "name": "BoneHub / Visible Human Female — 143 huesos con malla individual",
+      "sex": "female",
+      "coverage": "Esqueleto femenino completo por hueso, derivado de CT; incluye vértebras, costillas, huesos de manos y pies. Hay limitaciones anatómicas explícitas en codo, falanges, cráneo, sacro, esternón, hioides, sesamoideos y cartílagos costales.",
+      "structures": 143,
+      "license": "CC BY 4.0",
+      "attribution": "Alavi, S. H. & Asseln, M. (2026), Visible-Human-3d-Models, BoneHub, DOI 10.57967/hf/10464; cite also Andreassen et al. (2023), DOI 10.1038/s41597-022-01905-2. Derived from NLM Visible Human aligned CT data distributed by University of Denver. Preserve attribution and source revision/hash manifest.",
+      "source_repository": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models",
+      "source_path": "visible_human_3d_models/CT/Mesh/02_Female",
+      "source_doi": "https://doi.org/10.57967/hf/10464",
+      "source_paper_doi": "https://doi.org/10.1038/s41597-022-01905-2",
+      "status": "integration_pipeline_added; 143 individual STL geometries downloaded by pinned source revision, converted to one selectable-node GLB and offline ZIP during CI; Android runtime validation pending",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Incomplete elbow region; grouped phalanges, cranium with maxilla, sacrum with coccyx, undivided sternum; hyoid, other sesamoids and costal cartilages absent. This is an individual-bone atlas, not a soft-tissue or complete all-systems female model."
+    },
+    {
       "id": "voxel_man_sio",
       "name": "VOXEL-MAN — Segmented Internal Organs of the Visible Human Male",
       "sex": "male",
