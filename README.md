@@ -13,7 +13,7 @@ Atlas anatómico educativo e interactivo, Android primero, desarrollado con Godo
 - Filtros por sistema y controles de visibilidad de piel, esqueleto, músculos, órganos, vasos y nervios.
 - Índice local con 263 entradas: 147 entradas originales de Open Anatomy 3D y 116 entradas informativas adicionales sin malla 3D, con nombres en español e inglés, claves estables y cobertura organizada en 13 categorías de sistemas.
 - Panel de ficha y guardado local de modo/selección.
-- Cuarenta y cuatro fichas anatómicas profundas: corazón, ambos fémures, ambos riñones, piel, sangre, ganglios linfáticos, tiroides, hipófisis, suprarrenales, intestino delgado, hígado, páncreas, vesícula biliar, sistema reproductor, testículos, útero, ovarios, vagina, clítoris y articulación de la cadera. Están redactadas como paráfrasis en español, con fuente CC BY 4.0 y atribución específica en cada una.
+- 44 fichas anatómicas profundas en español: las 25 iniciales más 19 nuevas para pulmones derecho e izquierdo, tráquea, bronquios, estómago, esófago, colon, bazo, timo, encéfalo, tronco encefálico, cerebelo, médula espinal, cráneo, columnas cervical/torácica/lumbar y húmeros derecho e izquierdo. Cada ficha conserva fuente, edición, licencia CC BY 4.0 y atribución específica.
 - Tutor anatómico local que busca en los índices y consulta las fichas profundas guardadas en el dispositivo. No necesita internet para ese contenido. La generación de respuestas con Gemini sigue siendo una función online opcional.
 - Dedicatoria en Información: “para amorcito de parte de motito que te ama mucho”.
 
@@ -106,7 +106,7 @@ VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human 
 - Los catálogos externos usan TA2 solo cuando hay una equivalencia exacta; si no existe, muestran el término latino o inglés de origen y marcan la traducción española como pendiente.
 - La construcción UBERON genera un índice offline de definiciones originales en inglés, identificadores y relaciones jerárquicas, con licencia CC BY 3.0. Estas relaciones ontológicas no se presentan como inserciones, irrigación o inervación.
 - La ficha externa muestra la fuente, nombre del nodo, identificador ontológico y datos del mapeo oficial cuando están disponibles.
-- El catálogo local mantiene 263 entradas y 25 fichas profundas revisadas. Las 116 entradas informativas sin malla y las estructuras de los atlas que todavía no tengan contenido profundo siguen marcadas como pendientes; la nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
+- El catálogo local mantiene 263 entradas y 44 fichas profundas con fuentes. Las 116 entradas informativas sin malla y las estructuras de los atlas que todavía no tengan contenido profundo siguen marcadas como pendientes; la nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
 
 ### Distribución sin conexión
 
