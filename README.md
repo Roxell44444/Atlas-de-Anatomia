@@ -54,7 +54,7 @@ La instalación Android incluye los paquetes completos de Z-Anatomy y HuBMAP den
 
 ## Atlas externos y licencias independientes
 
-Se incorporó un registro verificable de tres fuentes externas en `data/third_party_anatomy_sources.json` y su análisis en `docs/LICENCIAS_Y_MODELOS_3D_EXTERNOS.md`:
+Se incorporó un registro verificable de cuatro fuentes externas en `data/third_party_anatomy_sources.json` y su análisis en `docs/LICENCIAS_Y_MODELOS_3D_EXTERNOS.md`:
 
 - Z-Anatomy / BodyParts3D: 3.478 estructuras masculinas, 13 GLB por sistema, CC BY-SA 4.0.
 - HuBMAP / Human Reference Atlas: 264 estructuras del tronco femenino, siete GLB por sistema, CC BY 4.0. No es un cuerpo femenino completo.
