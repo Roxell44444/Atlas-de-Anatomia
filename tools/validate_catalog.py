@@ -89,7 +89,29 @@ def main() -> None:
 
     external_sources = read_json("data/third_party_anatomy_sources.json")
     source_by_id = {item["id"]: item for item in external_sources["sources"]}
-    assert set(source_by_id) == {"z_anatomy_male", "hubmap_hra_female", "voxel_man_sio"}
+    expected_external_sources = {
+        "z_anatomy_male",
+        "hubmap_hra_female",
+        "voxel_man_sio",
+        "visible_human_male_bones",
+        "visible_human_female_bones",
+        "visible_human_female_lower_limb_muscles",
+    }
+    assert set(source_by_id) == expected_external_sources, (
+        f"El registro de atlas externos no coincide: {sorted(source_by_id)}"
+    )
+    for source_id, expected_sex, expected_count in (
+        ("visible_human_male_bones", "male", 142),
+        ("visible_human_female_bones", "female", 143),
+        ("visible_human_female_lower_limb_muscles", "female", 76),
+    ):
+        item = source_by_id[source_id]
+        assert item["license"] == "CC BY 4.0", f"Licencia inesperada en {source_id}"
+        assert item["sex"] == expected_sex, f"Sexo incorrecto en {source_id}"
+        assert item["structures"] == expected_count, f"Recuento incorrecto en {source_id}"
+        assert item.get("source_repository"), f"Falta la procedencia en {source_id}"
+        assert item.get("attribution"), f"Falta la atribución en {source_id}"
+        assert item.get("limitations"), f"Faltan las limitaciones en {source_id}"
     assert source_by_id["z_anatomy_male"]["license"] == "CC BY-SA 4.0"
     assert len(source_by_id["z_anatomy_male"]["models"]) == 13
     assert source_by_id["hubmap_hra_female"]["license"] == "CC BY 4.0"
