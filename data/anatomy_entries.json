@@ -1,10 +1,10 @@
 {
   "_metadata": {
-    "schema_version": "1.4",
+    "schema_version": "1.5",
     "language": "es",
-    "status": "expanded_douglas_college_cc_by_4_0_paraphrases",
+    "status": "expanded_muscular_and_sensory_douglas_college_cc_by_4_0_paraphrases",
     "commercial_use_clearance_required": true,
-    "note": "Paráfrasis originales en español con licencia de la fuente y atribución visibles. Esta versión incorpora 19 fichas nuevas contrastadas con capítulos específicos de las primeras ediciones de Douglas College. Las imágenes y figuras no se reutilizan; se licencian por separado."
+    "note": "Paráfrasis originales en español con licencia de la fuente y atribución visibles. Esta versión incorpora 50 fichas del sistema muscular y 9 fichas de órganos de los sentidos. El suelo pélvico permanece pendiente de una fuente detallada compatible con la licencia de distribución. Las imágenes y figuras no se reutilizan."
   },
   "heart": {
     "id": "heart",
@@ -2652,6 +2652,3398 @@
       "forearm_r",
       "shoulder_r",
       "elbow_r"
+    ]
+  },
+  "abdominal_muscles": {
+    "id": "abdominal_muscles",
+    "names": {
+      "es": "Músculos de la pared abdominal",
+      "en": "Abdominal Wall Muscles",
+      "la": ""
+    },
+    "description": "Grupo que forma las paredes anterior y laterales del abdomen; mueve el tronco, comprime la cavidad abdominal y protege las vísceras.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "El recto del abdomen ocupa la región anterior y está envuelto por la vaina de los rectos.",
+          "En la pared anterolateral se disponen oblicuo externo, oblicuo interno y transverso del abdomen, de superficial a profundo."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Los oblicuos participan en la rotación y flexión lateral del tronco.",
+          "El recto abdominal flexiona el tronco; el transverso comprime el contenido abdominal y contribuye a la estabilidad."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "La línea alba es una banda fibrosa medial donde se unen las vainas de los rectos.",
+          "La pared abdominal coordina su actividad con el diafragma y la musculatura profunda del dorso."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "La contracción contribuye a la espiración forzada, tos, defecación y micción.",
+          "El grupo protege y sostiene órganos en una región sin pared ósea completa."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-4-axial-muscles-of-the-abdominal-wall-and-thorax/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "spine_lumbar",
+      "diaphragm"
+    ]
+  },
+  "back_muscles_l": {
+    "id": "back_muscles_l",
+    "names": {
+      "es": "Músculos de la espalda izquierdos",
+      "en": "Back Muscles (L)",
+      "la": ""
+    },
+    "description": "Conjunto de músculos del dorso que estabiliza y mueve la columna vertebral y ayuda a mantener la postura. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "El erector de la columna incluye iliocostal, longísimo y espinoso.",
+          "El grupo transversoespinoso incluye semiespinosos y multífidos; los músculos segmentarios controlan vértebras adyacentes.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La contracción bilateral del erector extiende la columna y mantiene la postura erecta.",
+          "La contracción unilateral contribuye a la inclinación lateral y, según el grupo, a la rotación."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los músculos profundos se relacionan con apófisis vertebrales y fascia toracolumbar.",
+          "La musculatura dorsal se coordina con la pared abdominal para controlar el tronco."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Estabiliza la columna durante la bipedestación y el movimiento.",
+          "Distribuye cargas y ajusta la postura mediante contracciones graduadas."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.3 Axial Muscles of the Head, Neck, and Back",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-3-axial-muscles-of-the-head-neck-and-back/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "back_muscles_r",
+      "spine_thoracic",
+      "spine_lumbar"
+    ]
+  },
+  "back_muscles_r": {
+    "id": "back_muscles_r",
+    "names": {
+      "es": "Músculos de la espalda derechos",
+      "en": "Back Muscles (R)",
+      "la": ""
+    },
+    "description": "Conjunto de músculos del dorso que estabiliza y mueve la columna vertebral y ayuda a mantener la postura. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "El erector de la columna incluye iliocostal, longísimo y espinoso.",
+          "El grupo transversoespinoso incluye semiespinosos y multífidos; los músculos segmentarios controlan vértebras adyacentes.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La contracción bilateral del erector extiende la columna y mantiene la postura erecta.",
+          "La contracción unilateral contribuye a la inclinación lateral y, según el grupo, a la rotación."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los músculos profundos se relacionan con apófisis vertebrales y fascia toracolumbar.",
+          "La musculatura dorsal se coordina con la pared abdominal para controlar el tronco."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Estabiliza la columna durante la bipedestación y el movimiento.",
+          "Distribuye cargas y ajusta la postura mediante contracciones graduadas."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.3 Axial Muscles of the Head, Neck, and Back",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-3-axial-muscles-of-the-head-neck-and-back/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "back_muscles_l",
+      "spine_thoracic",
+      "spine_lumbar"
+    ]
+  },
+  "calf_l": {
+    "id": "calf_l",
+    "names": {
+      "es": "Músculos de la pantorrilla izquierda",
+      "en": "Calf Muscles (L)",
+      "la": ""
+    },
+    "description": "Grupo muscular posterior de la pierna que actúa sobre el tobillo, participa en la flexión plantar y ayuda a sostener el cuerpo durante la marcha. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "La región posterior incluye un plano superficial y otro profundo.",
+          "Gastrocnemio y sóleo forman el tríceps sural y convergen en el tendón calcáneo.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El gastrocnemio cruza rodilla y tobillo: contribuye a flexión plantar y flexión de rodilla.",
+          "El sóleo actúa sobre el tobillo y ayuda a mantener la postura de pie."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "El tendón calcáneo transmite la fuerza al calcáneo.",
+          "Los músculos posteriores se coordinan con los grupos anterior y lateral de la pierna."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Eleva el talón durante el impulso al caminar, correr o saltar.",
+          "Controla el descenso del talón y absorbe cargas durante el apoyo."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "calf_r",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "calf_r": {
+    "id": "calf_r",
+    "names": {
+      "es": "Músculos de la pantorrilla derecha",
+      "en": "Calf Muscles (R)",
+      "la": ""
+    },
+    "description": "Grupo muscular posterior de la pierna que actúa sobre el tobillo, participa en la flexión plantar y ayuda a sostener el cuerpo durante la marcha. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "La región posterior incluye un plano superficial y otro profundo.",
+          "Gastrocnemio y sóleo forman el tríceps sural y convergen en el tendón calcáneo.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El gastrocnemio cruza rodilla y tobillo: contribuye a flexión plantar y flexión de rodilla.",
+          "El sóleo actúa sobre el tobillo y ayuda a mantener la postura de pie."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "El tendón calcáneo transmite la fuerza al calcáneo.",
+          "Los músculos posteriores se coordinan con los grupos anterior y lateral de la pierna."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Eleva el talón durante el impulso al caminar, correr o saltar.",
+          "Controla el descenso del talón y absorbe cargas durante el apoyo."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "calf_l",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "chest_muscles_l": {
+    "id": "chest_muscles_l",
+    "names": {
+      "es": "Músculos pectorales izquierdos",
+      "en": "Chest (Pectoral) Muscle (L)",
+      "la": ""
+    },
+    "description": "Grupo de músculos del tórax anterior y de la cintura pectoral que mueve el húmero, estabiliza la escápula y colabora en algunos movimientos respiratorios. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "El pectoral mayor cubre gran parte del tórax anterior y actúa sobre el húmero.",
+          "Pectoral menor, serrato anterior y subclavio se relacionan con la posición de la escápula y la clavícula.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El pectoral mayor contribuye a flexión, aducción y rotación medial del brazo.",
+          "El pectoral menor posiciona la escápula; el serrato anterior la lleva hacia delante y ayuda a mantenerla aplicada al tórax."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Estos músculos conectan tórax, clavícula, escápula y húmero.",
+          "La cintura escapular aporta una base móvil para los movimientos del brazo."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Participan en empuje, aproximación del brazo y estabilización escapular.",
+          "Algunos pueden actuar como músculos accesorios de la respiración cuando la cintura escapular está fija."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "chest_muscles_r",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "chest_muscles_r": {
+    "id": "chest_muscles_r",
+    "names": {
+      "es": "Músculos pectorales derechos",
+      "en": "Chest (Pectoral) Muscle (R)",
+      "la": ""
+    },
+    "description": "Grupo de músculos del tórax anterior y de la cintura pectoral que mueve el húmero, estabiliza la escápula y colabora en algunos movimientos respiratorios. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "El pectoral mayor cubre gran parte del tórax anterior y actúa sobre el húmero.",
+          "Pectoral menor, serrato anterior y subclavio se relacionan con la posición de la escápula y la clavícula.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El pectoral mayor contribuye a flexión, aducción y rotación medial del brazo.",
+          "El pectoral menor posiciona la escápula; el serrato anterior la lleva hacia delante y ayuda a mantenerla aplicada al tórax."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Estos músculos conectan tórax, clavícula, escápula y húmero.",
+          "La cintura escapular aporta una base móvil para los movimientos del brazo."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Participan en empuje, aproximación del brazo y estabilización escapular.",
+          "Algunos pueden actuar como músculos accesorios de la respiración cuando la cintura escapular está fija."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "chest_muscles_l",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "deltoid_l": {
+    "id": "deltoid_l",
+    "names": {
+      "es": "Deltoides izquierdo",
+      "en": "Deltoid (Shoulder) (L)",
+      "la": ""
+    },
+    "description": "Músculo superficial del hombro que cubre la articulación glenohumeral y contribuye a elevar y orientar el brazo. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Ubicación y porciones",
+        "items": [
+          "El deltoides cubre la cara lateral del hombro y se extiende desde clavícula y escápula hacia el húmero.",
+          "Se describen porciones anterior, media y posterior con orientaciones diferentes.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La porción media participa especialmente en la abducción del brazo.",
+          "La porción anterior ayuda a flexionar y rotar medialmente; la posterior ayuda a extender y rotar lateralmente."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "El deltoides trabaja con el manguito rotador para mover y estabilizar la cabeza humeral.",
+          "Sus fibras convergen hacia la tuberosidad deltoidea del húmero."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Genera fuerza en distintas direcciones según la porción activada.",
+          "Durante la elevación del brazo, la escápula rota coordinadamente para ampliar el recorrido."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "deltoid_r",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "deltoid_r": {
+    "id": "deltoid_r",
+    "names": {
+      "es": "Deltoides derecho",
+      "en": "Deltoid (Shoulder) (R)",
+      "la": ""
+    },
+    "description": "Músculo superficial del hombro que cubre la articulación glenohumeral y contribuye a elevar y orientar el brazo. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Ubicación y porciones",
+        "items": [
+          "El deltoides cubre la cara lateral del hombro y se extiende desde clavícula y escápula hacia el húmero.",
+          "Se describen porciones anterior, media y posterior con orientaciones diferentes.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La porción media participa especialmente en la abducción del brazo.",
+          "La porción anterior ayuda a flexionar y rotar medialmente; la posterior ayuda a extender y rotar lateralmente."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "El deltoides trabaja con el manguito rotador para mover y estabilizar la cabeza humeral.",
+          "Sus fibras convergen hacia la tuberosidad deltoidea del húmero."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Genera fuerza en distintas direcciones según la porción activada.",
+          "Durante la elevación del brazo, la escápula rota coordinadamente para ampliar el recorrido."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "deltoid_l",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "diaphragm": {
+    "id": "diaphragm",
+    "names": {
+      "es": "Diafragma",
+      "en": "Diaphragm",
+      "la": "Diaphragma"
+    },
+    "description": "Músculo esquelético en forma de cúpula que separa las cavidades torácica y abdominal y constituye el principal motor de la inspiración tranquila.",
+    "sections": [
+      {
+        "title": "Ubicación",
+        "items": [
+          "En reposo presenta una forma abovedada; su superficie superior es convexa y la inferior es cóncava.",
+          "Forma el suelo torácico y el techo de la cavidad abdominal."
+        ]
+      },
+      {
+        "title": "Fijaciones y orificios",
+        "items": [
+          "Sus fibras se originan en el esternón, las costillas inferiores y las vértebras lumbares y convergen en un tendón central.",
+          "La vena cava inferior, el esófago y la aorta atraviesan aberturas específicas."
+        ]
+      },
+      {
+        "title": "Acción respiratoria",
+        "items": [
+          "Al contraerse desciende y se aplana, aumenta el volumen torácico y favorece la entrada de aire.",
+          "Al relajarse recupera su cúpula y contribuye a la espiración tranquila."
+        ]
+      },
+      {
+        "title": "Coordinación",
+        "items": [
+          "Trabaja junto con los músculos intercostales para cambiar las dimensiones del tórax.",
+          "La cooperación con la pared abdominal participa en tos, defecación, micción y parto."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-4-axial-muscles-of-the-abdominal-wall-and-thorax/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": []
+  },
+  "foot_muscles_l": {
+    "id": "foot_muscles_l",
+    "names": {
+      "es": "Músculos del pie izquierdo",
+      "en": "Foot Muscles (L)",
+      "la": ""
+    },
+    "description": "Conjunto de músculos intrínsecos y extrínsecos del pie que controla los dedos, sostiene los arcos y ajusta la estabilidad durante el apoyo y la marcha. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "Los músculos extrínsecos se originan en la pierna y envían tendones al pie; los intrínsecos se originan e insertan dentro del pie.",
+          "Los músculos plantares se organizan en planos y regiones medial, central y lateral.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Los músculos del pie flexionan, extienden, abducen y aducen los dedos.",
+          "Los músculos intrínsecos ayudan a mantener los arcos plantares y distribuir las cargas."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los grupos del pie se coordinan con los músculos anterior, lateral y posterior de la pierna.",
+          "Los tendones se fijan a huesos del tarso, metatarso y falanges; la fascia plantar complementa la estabilidad."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "El pie se adapta al terreno durante el contacto y el apoyo y se vuelve una palanca durante el impulso.",
+          "La musculatura intrínseca contribuye a la precisión de los dedos y al control del arco plantar."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "foot_muscles_r",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "foot_muscles_r": {
+    "id": "foot_muscles_r",
+    "names": {
+      "es": "Músculos del pie derecho",
+      "en": "Foot Muscles (R)",
+      "la": ""
+    },
+    "description": "Conjunto de músculos intrínsecos y extrínsecos del pie que controla los dedos, sostiene los arcos y ajusta la estabilidad durante el apoyo y la marcha. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "Los músculos extrínsecos se originan en la pierna y envían tendones al pie; los intrínsecos se originan e insertan dentro del pie.",
+          "Los músculos plantares se organizan en planos y regiones medial, central y lateral.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Los músculos del pie flexionan, extienden, abducen y aducen los dedos.",
+          "Los músculos intrínsecos ayudan a mantener los arcos plantares y distribuir las cargas."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los grupos del pie se coordinan con los músculos anterior, lateral y posterior de la pierna.",
+          "Los tendones se fijan a huesos del tarso, metatarso y falanges; la fascia plantar complementa la estabilidad."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "El pie se adapta al terreno durante el contacto y el apoyo y se vuelve una palanca durante el impulso.",
+          "La musculatura intrínseca contribuye a la precisión de los dedos y al control del arco plantar."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "foot_muscles_l",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "forearm_muscles_l": {
+    "id": "forearm_muscles_l",
+    "names": {
+      "es": "Músculos del antebrazo izquierdo",
+      "en": "Forearm Muscles (L)",
+      "la": ""
+    },
+    "description": "Grupo de músculos del antebrazo organizado en compartimentos flexores y extensores que mueve la muñeca y los dedos y participa en pronación y supinación. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Compartimentos",
+        "items": [
+          "El compartimento anterior contiene principalmente flexores de muñeca y dedos y músculos pronadores.",
+          "El compartimento posterior contiene extensores de muñeca y dedos y músculos supinadores.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Los flexores producen flexión de muñeca y dedos; algunos contribuyen a la pronación.",
+          "Los extensores llevan muñeca y dedos hacia la extensión; pronadores y supinadores rotan el radio respecto de la ulna."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los tendones atraviesan la muñeca y llegan a la mano.",
+          "Los grupos trabajan con músculos intrínsecos para movimientos de fuerza y precisión."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite agarrar, soltar, girar objetos y mantener la muñeca estable durante la prensión.",
+          "La coactivación de flexores y extensores regula la posición de la mano."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "forearm_muscles_r"
+    ]
+  },
+  "forearm_muscles_r": {
+    "id": "forearm_muscles_r",
+    "names": {
+      "es": "Músculos del antebrazo derecho",
+      "en": "Forearm Muscles (R)",
+      "la": ""
+    },
+    "description": "Grupo de músculos del antebrazo organizado en compartimentos flexores y extensores que mueve la muñeca y los dedos y participa en pronación y supinación. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Compartimentos",
+        "items": [
+          "El compartimento anterior contiene principalmente flexores de muñeca y dedos y músculos pronadores.",
+          "El compartimento posterior contiene extensores de muñeca y dedos y músculos supinadores.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Los flexores producen flexión de muñeca y dedos; algunos contribuyen a la pronación.",
+          "Los extensores llevan muñeca y dedos hacia la extensión; pronadores y supinadores rotan el radio respecto de la ulna."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los tendones atraviesan la muñeca y llegan a la mano.",
+          "Los grupos trabajan con músculos intrínsecos para movimientos de fuerza y precisión."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite agarrar, soltar, girar objetos y mantener la muñeca estable durante la prensión.",
+          "La coactivación de flexores y extensores regula la posición de la mano."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "forearm_muscles_l"
+    ]
+  },
+  "gluteal_l": {
+    "id": "gluteal_l",
+    "names": {
+      "es": "Músculos glúteos izquierdos",
+      "en": "Gluteal Muscles (L)",
+      "la": ""
+    },
+    "description": "Grupo de músculos de la región glútea que mueve el fémur, estabiliza la cadera y ayuda a mantener la pelvis nivelada durante la marcha. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Capas y componentes",
+        "items": [
+          "El glúteo mayor es el más superficial y potente del grupo.",
+          "Glúteo medio y menor se sitúan profundos al mayor; los rotadores profundos contribuyen a estabilizar la cabeza femoral.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El glúteo mayor extiende y rota lateralmente el muslo; sus fibras superiores pueden colaborar en la abducción.",
+          "Glúteo medio y menor abducen y ayudan a rotar medialmente el muslo; los rotadores profundos contribuyen a la rotación lateral."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Muchos músculos glúteos se originan en la pelvis y se insertan en el fémur o el tracto iliotibial.",
+          "Glúteo medio y menor estabilizan la pelvis cuando el peso descansa sobre una sola pierna."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Facilita la extensión de cadera al levantarse, subir escalones y correr.",
+          "Los abductores ayudan a evitar la caída de la pelvis durante la marcha."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "gluteal_r",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "gluteal_r": {
+    "id": "gluteal_r",
+    "names": {
+      "es": "Músculos glúteos derechos",
+      "en": "Gluteal Muscles (R)",
+      "la": ""
+    },
+    "description": "Grupo de músculos de la región glútea que mueve el fémur, estabiliza la cadera y ayuda a mantener la pelvis nivelada durante la marcha. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Capas y componentes",
+        "items": [
+          "El glúteo mayor es el más superficial y potente del grupo.",
+          "Glúteo medio y menor se sitúan profundos al mayor; los rotadores profundos contribuyen a estabilizar la cabeza femoral.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El glúteo mayor extiende y rota lateralmente el muslo; sus fibras superiores pueden colaborar en la abducción.",
+          "Glúteo medio y menor abducen y ayudan a rotar medialmente el muslo; los rotadores profundos contribuyen a la rotación lateral."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Muchos músculos glúteos se originan en la pelvis y se insertan en el fémur o el tracto iliotibial.",
+          "Glúteo medio y menor estabilizan la pelvis cuando el peso descansa sobre una sola pierna."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Facilita la extensión de cadera al levantarse, subir escalones y correr.",
+          "Los abductores ayudan a evitar la caída de la pelvis durante la marcha."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "gluteal_l",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "hamstrings_l": {
+    "id": "hamstrings_l",
+    "names": {
+      "es": "Músculos isquiotibiales izquierdos",
+      "en": "Hamstrings (Back Thigh) (L)",
+      "la": ""
+    },
+    "description": "Grupo del compartimento posterior del muslo, formado principalmente por bíceps femoral, semitendinoso y semimembranoso, que actúa sobre cadera y rodilla. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "Incluye bíceps femoral en la región lateral y semitendinoso y semimembranoso en la región medial.",
+          "La mayoría de las porciones se relaciona proximalmente con la tuberosidad isquiática; la cabeza corta del bíceps femoral se origina en el fémur.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El grupo flexiona la rodilla y ayuda a extender la cadera.",
+          "Bíceps femoral contribuye a rotación lateral de la pierna flexionada; semitendinoso y semimembranoso contribuyen a rotación medial."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los tendones distales rodean la región posterior de la rodilla y se fijan a tibia o fíbula según el músculo.",
+          "Actúan en oposición funcional al cuádriceps durante la extensión de rodilla."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Desacelera la extensión de rodilla y ayuda a controlar la cadera.",
+          "Participa en la estabilidad dinámica durante marcha, carrera y saltos."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "hamstrings_r",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "hamstrings_r": {
+    "id": "hamstrings_r",
+    "names": {
+      "es": "Músculos isquiotibiales derechos",
+      "en": "Hamstrings (Back Thigh) (R)",
+      "la": ""
+    },
+    "description": "Grupo del compartimento posterior del muslo, formado principalmente por bíceps femoral, semitendinoso y semimembranoso, que actúa sobre cadera y rodilla. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "Incluye bíceps femoral en la región lateral y semitendinoso y semimembranoso en la región medial.",
+          "La mayoría de las porciones se relaciona proximalmente con la tuberosidad isquiática; la cabeza corta del bíceps femoral se origina en el fémur.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El grupo flexiona la rodilla y ayuda a extender la cadera.",
+          "Bíceps femoral contribuye a rotación lateral de la pierna flexionada; semitendinoso y semimembranoso contribuyen a rotación medial."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los tendones distales rodean la región posterior de la rodilla y se fijan a tibia o fíbula según el músculo.",
+          "Actúan en oposición funcional al cuádriceps durante la extensión de rodilla."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Desacelera la extensión de rodilla y ayuda a controlar la cadera.",
+          "Participa en la estabilidad dinámica durante marcha, carrera y saltos."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "hamstrings_l",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "hand_muscles_l": {
+    "id": "hand_muscles_l",
+    "names": {
+      "es": "Músculos de la mano izquierda",
+      "en": "Hand Muscles (L)",
+      "la": ""
+    },
+    "description": "Conjunto de músculos intrínsecos de la mano que controla los movimientos precisos del pulgar y los dedos y complementa los tendones que llegan desde el antebrazo. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "Incluye grupos tenares e hipotenares, lumbricales e interóseos.",
+          "Los tenares se relacionan con el pulgar y los hipotenares con el quinto dedo; los interóseos ocupan espacios entre metacarpianos.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Los tenares participan en oposición, abducción y flexión del pulgar.",
+          "Los hipotenares mueven el quinto dedo; los interóseos permiten abducción y aducción de los dedos.",
+          "Los lumbricales ayudan a flexionar articulaciones metacarpofalángicas y extender las interfalángicas."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los músculos intrínsecos trabajan con tendones flexores y extensores procedentes del antebrazo.",
+          "La posición de la muñeca influye en la eficacia de la prensión."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite manipulación precisa, oposición del pulgar, escritura y ajuste de la fuerza de agarre.",
+          "La coordinación de músculos pequeños se combina con la fuerza generada en el antebrazo."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "hand_muscles_r"
+    ]
+  },
+  "hand_muscles_r": {
+    "id": "hand_muscles_r",
+    "names": {
+      "es": "Músculos de la mano derecha",
+      "en": "Hand Muscles (R)",
+      "la": ""
+    },
+    "description": "Conjunto de músculos intrínsecos de la mano que controla los movimientos precisos del pulgar y los dedos y complementa los tendones que llegan desde el antebrazo. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "Incluye grupos tenares e hipotenares, lumbricales e interóseos.",
+          "Los tenares se relacionan con el pulgar y los hipotenares con el quinto dedo; los interóseos ocupan espacios entre metacarpianos.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Los tenares participan en oposición, abducción y flexión del pulgar.",
+          "Los hipotenares mueven el quinto dedo; los interóseos permiten abducción y aducción de los dedos.",
+          "Los lumbricales ayudan a flexionar articulaciones metacarpofalángicas y extender las interfalángicas."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los músculos intrínsecos trabajan con tendones flexores y extensores procedentes del antebrazo.",
+          "La posición de la muñeca influye en la eficacia de la prensión."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite manipulación precisa, oposición del pulgar, escritura y ajuste de la fuerza de agarre.",
+          "La coordinación de músculos pequeños se combina con la fuerza generada en el antebrazo."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "hand_muscles_l"
+    ]
+  },
+  "iliopsoas_l": {
+    "id": "iliopsoas_l",
+    "names": {
+      "es": "Músculo iliopsoas izquierdo",
+      "en": "Hip Flexor (Iliopsoas) (L)",
+      "la": ""
+    },
+    "description": "Grupo flexor profundo de la cadera formado por psoas mayor e ilíaco, que conecta la columna lumbar y la pelvis con el fémur. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes y trayecto",
+        "items": [
+          "El psoas mayor se origina en la región toracolumbar y el ilíaco ocupa la fosa ilíaca.",
+          "Ambos convergen y se insertan en el trocánter menor del fémur.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El iliopsoas es un flexor potente de la cadera y eleva el muslo hacia el tronco.",
+          "Con el fémur fijo puede ayudar a flexionar el tronco sobre la pelvis."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "El psoas mayor se relaciona con la columna lumbar y atraviesa la pelvis hacia la región anterior de la cadera.",
+          "El tendón común cruza por delante de la articulación coxofemoral."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Actúa al caminar, correr, subir escalones y levantar la pierna.",
+          "Su función se coordina con abdominales y extensores de cadera para estabilizar la pelvis."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "iliopsoas_r",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "iliopsoas_r": {
+    "id": "iliopsoas_r",
+    "names": {
+      "es": "Músculo iliopsoas derecho",
+      "en": "Hip Flexor (Iliopsoas) (R)",
+      "la": ""
+    },
+    "description": "Grupo flexor profundo de la cadera formado por psoas mayor e ilíaco, que conecta la columna lumbar y la pelvis con el fémur. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes y trayecto",
+        "items": [
+          "El psoas mayor se origina en la región toracolumbar y el ilíaco ocupa la fosa ilíaca.",
+          "Ambos convergen y se insertan en el trocánter menor del fémur.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El iliopsoas es un flexor potente de la cadera y eleva el muslo hacia el tronco.",
+          "Con el fémur fijo puede ayudar a flexionar el tronco sobre la pelvis."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "El psoas mayor se relaciona con la columna lumbar y atraviesa la pelvis hacia la región anterior de la cadera.",
+          "El tendón común cruza por delante de la articulación coxofemoral."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Actúa al caminar, correr, subir escalones y levantar la pierna.",
+          "Su función se coordina con abdominales y extensores de cadera para estabilizar la pelvis."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "iliopsoas_l",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "adductors_l": {
+    "id": "adductors_l",
+    "names": {
+      "es": "Músculos aductores izquierdos",
+      "en": "Inner Thigh (Adductors) (L)",
+      "la": ""
+    },
+    "description": "Grupo muscular de la región medial del muslo que aproxima el fémur hacia la línea media y contribuye a estabilizar la pelvis y la cadera. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "Incluye aductor largo, corto y mayor, grácil y pectíneo.",
+          "Se distribuyen en la región medial del muslo y se originan principalmente en el pubis y ramas del pubis e isquion.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La acción común es la aducción del muslo en la articulación de la cadera.",
+          "Algunos componentes también ayudan a flexionar o extender la cadera según la posición y la porción activada."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Se sitúan medialmente respecto de los grupos anterior y posterior del muslo.",
+          "Se coordinan con abductores glúteos para controlar el movimiento lateral del fémur."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Ayudan a aproximar las piernas y mantener la estabilidad durante la marcha.",
+          "Su acción complementa la de glúteos, flexores y extensores de cadera."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "adductors_r",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "adductors_r": {
+    "id": "adductors_r",
+    "names": {
+      "es": "Músculos aductores derechos",
+      "en": "Inner Thigh (Adductors) (R)",
+      "la": ""
+    },
+    "description": "Grupo muscular de la región medial del muslo que aproxima el fémur hacia la línea media y contribuye a estabilizar la pelvis y la cadera. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "Incluye aductor largo, corto y mayor, grácil y pectíneo.",
+          "Se distribuyen en la región medial del muslo y se originan principalmente en el pubis y ramas del pubis e isquion.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La acción común es la aducción del muslo en la articulación de la cadera.",
+          "Algunos componentes también ayudan a flexionar o extender la cadera según la posición y la porción activada."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Se sitúan medialmente respecto de los grupos anterior y posterior del muslo.",
+          "Se coordinan con abductores glúteos para controlar el movimiento lateral del fémur."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Ayudan a aproximar las piernas y mantener la estabilidad durante la marcha.",
+          "Su acción complementa la de glúteos, flexores y extensores de cadera."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "adductors_l",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "intercostals_l": {
+    "id": "intercostals_l",
+    "names": {
+      "es": "Músculos intercostales izquierdos",
+      "en": "Intercostal Muscles (L)",
+      "la": ""
+    },
+    "description": "Músculos que ocupan los espacios entre costillas y modifican las dimensiones de la caja torácica durante la respiración. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Capas",
+        "items": [
+          "En cada espacio intercostal se describen músculos externos, internos e íntimos.",
+          "Los externos son más superficiales; los internos y los íntimos se sitúan en planos más profundos.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Los intercostales externos elevan las costillas y favorecen la expansión torácica durante la inspiración.",
+          "Los internos participan especialmente en la espiración forzada al aproximar las costillas; los íntimos colaboran con ellos."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Se fijan a costillas adyacentes y ocupan los espacios intercostales.",
+          "Trabajan junto con el diafragma para modificar el volumen del tórax."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "La contracción coordinada cambia la posición de las costillas y la presión dentro de la cavidad torácica.",
+          "Ayudan a estabilizar los espacios intercostales durante la respiración."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-4-axial-muscles-of-the-abdominal-wall-and-thorax/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "intercostals_r"
+    ]
+  },
+  "intercostals_r": {
+    "id": "intercostals_r",
+    "names": {
+      "es": "Músculos intercostales derechos",
+      "en": "Intercostal Muscles (R)",
+      "la": ""
+    },
+    "description": "Músculos que ocupan los espacios entre costillas y modifican las dimensiones de la caja torácica durante la respiración. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Capas",
+        "items": [
+          "En cada espacio intercostal se describen músculos externos, internos e íntimos.",
+          "Los externos son más superficiales; los internos y los íntimos se sitúan en planos más profundos.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Los intercostales externos elevan las costillas y favorecen la expansión torácica durante la inspiración.",
+          "Los internos participan especialmente en la espiración forzada al aproximar las costillas; los íntimos colaboran con ellos."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Se fijan a costillas adyacentes y ocupan los espacios intercostales.",
+          "Trabajan junto con el diafragma para modificar el volumen del tórax."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "La contracción coordinada cambia la posición de las costillas y la presión dentro de la cavidad torácica.",
+          "Ayudan a estabilizar los espacios intercostales durante la respiración."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-4-axial-muscles-of-the-abdominal-wall-and-thorax/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "intercostals_l"
+    ]
+  },
+  "neck_muscles_l": {
+    "id": "neck_muscles_l",
+    "names": {
+      "es": "Músculos del cuello izquierdos",
+      "en": "Neck Muscles (L)",
+      "la": ""
+    },
+    "description": "Grupo de músculos cervicales que mueve y estabiliza la cabeza, la columna cervical y la cintura escapular, y puede colaborar en la inspiración forzada. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "Incluye músculos superficiales y profundos anteriores, laterales y posteriores del cuello.",
+          "El esternocleidomastoideo es un músculo superficial importante; esplenios, semiespinosos, longísimos y escalenos participan en movimientos cervicales.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La contracción unilateral del esternocleidomastoideo rota la cabeza hacia el lado contrario e inclina el cuello hacia su propio lado.",
+          "La contracción bilateral de músculos cervicales puede flexionar o extender cabeza y cuello según el grupo.",
+          "Los escalenos pueden ayudar a elevar costillas durante una inspiración profunda."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los músculos cervicales se fijan al cráneo, clavícula, esternón y vértebras cervicales y torácicas.",
+          "Los planos posteriores se continúan funcionalmente con grupos profundos de la espalda."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Sostienen la cabeza y permiten orientar el rostro y la mirada.",
+          "La actividad coordinada estabiliza el cuello durante el movimiento de las extremidades."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.3 Axial Muscles of the Head, Neck, and Back",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-3-axial-muscles-of-the-head-neck-and-back/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "neck_muscles_r"
+    ]
+  },
+  "neck_muscles_r": {
+    "id": "neck_muscles_r",
+    "names": {
+      "es": "Músculos del cuello derechos",
+      "en": "Neck Muscles (R)",
+      "la": ""
+    },
+    "description": "Grupo de músculos cervicales que mueve y estabiliza la cabeza, la columna cervical y la cintura escapular, y puede colaborar en la inspiración forzada. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "Incluye músculos superficiales y profundos anteriores, laterales y posteriores del cuello.",
+          "El esternocleidomastoideo es un músculo superficial importante; esplenios, semiespinosos, longísimos y escalenos participan en movimientos cervicales.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La contracción unilateral del esternocleidomastoideo rota la cabeza hacia el lado contrario e inclina el cuello hacia su propio lado.",
+          "La contracción bilateral de músculos cervicales puede flexionar o extender cabeza y cuello según el grupo.",
+          "Los escalenos pueden ayudar a elevar costillas durante una inspiración profunda."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los músculos cervicales se fijan al cráneo, clavícula, esternón y vértebras cervicales y torácicas.",
+          "Los planos posteriores se continúan funcionalmente con grupos profundos de la espalda."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Sostienen la cabeza y permiten orientar el rostro y la mirada.",
+          "La actividad coordinada estabiliza el cuello durante el movimiento de las extremidades."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.3 Axial Muscles of the Head, Neck, and Back",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-3-axial-muscles-of-the-head-neck-and-back/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "neck_muscles_l"
+    ]
+  },
+  "quadriceps_l": {
+    "id": "quadriceps_l",
+    "names": {
+      "es": "Cuádriceps izquierdo",
+      "en": "Quadriceps (Front Thigh) (L)",
+      "la": ""
+    },
+    "description": "Grupo muscular del compartimento anterior del muslo formado por cuatro cabezas que convergen en el tendón del cuádriceps y extienden la rodilla. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "Incluye recto femoral, vasto lateral, vasto medial y vasto intermedio.",
+          "Los tres vastos se originan en el fémur; el recto femoral cruza también la articulación de la cadera.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La función principal del grupo es extender la rodilla.",
+          "El recto femoral también puede flexionar la cadera.",
+          "Los vastos contribuyen al control de la trayectoria de la patela."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Ocupa la región anterior del muslo y rodea el fémur por varios lados.",
+          "El tendón del cuádriceps envuelve la patela y continúa mediante el ligamento patelar hacia la tibia."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite ponerse de pie, caminar y subir o bajar escalones.",
+          "Absorbe y genera fuerzas importantes al saltar y correr."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "quadriceps_r",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "quadriceps_r": {
+    "id": "quadriceps_r",
+    "names": {
+      "es": "Cuádriceps derecho",
+      "en": "Quadriceps (Front Thigh) (R)",
+      "la": ""
+    },
+    "description": "Grupo muscular del compartimento anterior del muslo formado por cuatro cabezas que convergen en el tendón del cuádriceps y extienden la rodilla. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "Incluye recto femoral, vasto lateral, vasto medial y vasto intermedio.",
+          "Los tres vastos se originan en el fémur; el recto femoral cruza también la articulación de la cadera.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "La función principal del grupo es extender la rodilla.",
+          "El recto femoral también puede flexionar la cadera.",
+          "Los vastos contribuyen al control de la trayectoria de la patela."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Ocupa la región anterior del muslo y rodea el fémur por varios lados.",
+          "El tendón del cuádriceps envuelve la patela y continúa mediante el ligamento patelar hacia la tibia."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite ponerse de pie, caminar y subir o bajar escalones.",
+          "Absorbe y genera fuerzas importantes al saltar y correr."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "quadriceps_l",
+      "pelvis",
+      "femur_l",
+      "femur_r"
+    ]
+  },
+  "rotator_cuff_l": {
+    "id": "rotator_cuff_l",
+    "names": {
+      "es": "Manguito rotador izquierdo",
+      "en": "Rotator Cuff (L)",
+      "la": ""
+    },
+    "description": "Grupo de cuatro músculos escapulares cuyos tendones rodean la articulación glenohumeral y ayudan a mantener centrada la cabeza del húmero. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "Está formado por supraespinoso, infraespinoso, redondo menor y subescapular.",
+          "Los músculos se originan en distintas superficies de la escápula y se insertan alrededor de la cabeza y los tubérculos del húmero.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El supraespinoso ayuda a iniciar y mantener la abducción del brazo.",
+          "Infraespinoso y redondo menor participan en rotación lateral; el subescapular en rotación medial.",
+          "La acción conjunta comprime y estabiliza la cabeza humeral en la cavidad glenoidea."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Trabaja con el deltoides y otros músculos que mueven el húmero.",
+          "Los tendones se integran con la cápsula articular glenohumeral."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite movimiento amplio del hombro con control de la cabeza humeral.",
+          "La estabilidad dinámica es esencial durante elevación, rotación y carga del miembro superior."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "rotator_cuff_r",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "rotator_cuff_r": {
+    "id": "rotator_cuff_r",
+    "names": {
+      "es": "Manguito rotador derecho",
+      "en": "Rotator Cuff (R)",
+      "la": ""
+    },
+    "description": "Grupo de cuatro músculos escapulares cuyos tendones rodean la articulación glenohumeral y ayudan a mantener centrada la cabeza del húmero. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "Está formado por supraespinoso, infraespinoso, redondo menor y subescapular.",
+          "Los músculos se originan en distintas superficies de la escápula y se insertan alrededor de la cabeza y los tubérculos del húmero.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El supraespinoso ayuda a iniciar y mantener la abducción del brazo.",
+          "Infraespinoso y redondo menor participan en rotación lateral; el subescapular en rotación medial.",
+          "La acción conjunta comprime y estabiliza la cabeza humeral en la cavidad glenoidea."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Trabaja con el deltoides y otros músculos que mueven el húmero.",
+          "Los tendones se integran con la cápsula articular glenohumeral."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite movimiento amplio del hombro con control de la cabeza humeral.",
+          "La estabilidad dinámica es esencial durante elevación, rotación y carga del miembro superior."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "rotator_cuff_l",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "shin_muscles_l": {
+    "id": "shin_muscles_l",
+    "names": {
+      "es": "Músculos anteriores de la pierna izquierda",
+      "en": "Shin Muscles (L)",
+      "la": ""
+    },
+    "description": "Grupo muscular de la región anterior de la pierna que controla la dorsiflexión del tobillo y la extensión de los dedos. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Ubicación y componentes",
+        "items": [
+          "El compartimento anterior se encuentra junto a la cara anterior de la tibia y la fíbula.",
+          "Incluye tibial anterior, extensor largo de los dedos y extensor largo del dedo gordo.",
+          "Sus tendones pasan por delante del tobillo hacia el dorso del pie.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El tibial anterior dorsiflexiona el tobillo y contribuye a la inversión del pie.",
+          "Los extensores largos elevan los dedos y ayudan a la dorsiflexión.",
+          "La contracción excéntrica controla el descenso del antepié después del contacto inicial."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "El grupo anterior se opone funcionalmente a los músculos posteriores que realizan flexión plantar.",
+          "Los tendones discurren por delante del tobillo y se coordinan con músculos intrínsecos del pie."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Eleva el antepié durante la fase de balanceo para evitar que los dedos arrastren.",
+          "Controla el contacto del pie con el suelo al comenzar el apoyo."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "shin_muscles_r",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "shin_muscles_r": {
+    "id": "shin_muscles_r",
+    "names": {
+      "es": "Músculos anteriores de la pierna derecha",
+      "en": "Shin Muscles (R)",
+      "la": ""
+    },
+    "description": "Grupo muscular de la región anterior de la pierna que controla la dorsiflexión del tobillo y la extensión de los dedos. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Ubicación y componentes",
+        "items": [
+          "El compartimento anterior se encuentra junto a la cara anterior de la tibia y la fíbula.",
+          "Incluye tibial anterior, extensor largo de los dedos y extensor largo del dedo gordo.",
+          "Sus tendones pasan por delante del tobillo hacia el dorso del pie.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "El tibial anterior dorsiflexiona el tobillo y contribuye a la inversión del pie.",
+          "Los extensores largos elevan los dedos y ayudan a la dorsiflexión.",
+          "La contracción excéntrica controla el descenso del antepié después del contacto inicial."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "El grupo anterior se opone funcionalmente a los músculos posteriores que realizan flexión plantar.",
+          "Los tendones discurren por delante del tobillo y se coordinan con músculos intrínsecos del pie."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Eleva el antepié durante la fase de balanceo para evitar que los dedos arrastren.",
+          "Controla el contacto del pie con el suelo al comenzar el apoyo."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "shin_muscles_l",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "shoulder_muscles_l": {
+    "id": "shoulder_muscles_l",
+    "names": {
+      "es": "Músculos de la cintura escapular izquierda",
+      "en": "Shoulder Girdle Muscles (L)",
+      "la": ""
+    },
+    "description": "Conjunto de músculos que posiciona y estabiliza la cintura escapular y crea una base para mover el húmero en la articulación del hombro. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "Los músculos que posicionan la escápula se sitúan en las caras anterior y posterior del tórax.",
+          "Incluyen serrato anterior, pectoral menor, trapecio y romboides; el subclavio ayuda a estabilizar la clavícula.",
+          "Deltoides y manguito rotador actúan directamente sobre el húmero.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Trapecio y romboides participan en elevación, retracción y rotación de la escápula.",
+          "Serrato anterior la desplaza hacia delante y ayuda a mantenerla aplicada al tórax.",
+          "Pectoral menor contribuye a posicionar la escápula y subclavio estabiliza la clavícula."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "La escápula y la clavícula forman una base móvil para la articulación del hombro.",
+          "La posición de la escápula se coordina con la elevación del húmero."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "La cintura escapular distribuye cargas entre el brazo y el tronco.",
+          "La estabilidad escapular facilita movimientos amplios y coordinados del miembro superior."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "shoulder_muscles_r",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "shoulder_muscles_r": {
+    "id": "shoulder_muscles_r",
+    "names": {
+      "es": "Músculos de la cintura escapular derecha",
+      "en": "Shoulder Girdle Muscles (R)",
+      "la": ""
+    },
+    "description": "Conjunto de músculos que posiciona y estabiliza la cintura escapular y crea una base para mover el húmero en la articulación del hombro. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "Los músculos que posicionan la escápula se sitúan en las caras anterior y posterior del tórax.",
+          "Incluyen serrato anterior, pectoral menor, trapecio y romboides; el subclavio ayuda a estabilizar la clavícula.",
+          "Deltoides y manguito rotador actúan directamente sobre el húmero.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Trapecio y romboides participan en elevación, retracción y rotación de la escápula.",
+          "Serrato anterior la desplaza hacia delante y ayuda a mantenerla aplicada al tórax.",
+          "Pectoral menor contribuye a posicionar la escápula y subclavio estabiliza la clavícula."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "La escápula y la clavícula forman una base móvil para la articulación del hombro.",
+          "La posición de la escápula se coordina con la elevación del húmero."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "La cintura escapular distribuye cargas entre el brazo y el tronco.",
+          "La estabilidad escapular facilita movimientos amplios y coordinados del miembro superior."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "shoulder_muscles_l",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "trapezius_l": {
+    "id": "trapezius_l",
+    "names": {
+      "es": "Trapecio izquierdo",
+      "en": "Trapezius (L)",
+      "la": ""
+    },
+    "description": "Músculo superficial amplio del dorso superior y el cuello que une cráneo y columna vertebral con clavícula y escápula. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Ubicación",
+        "items": [
+          "Se extiende desde el cráneo y las vértebras cervicales y torácicas hacia clavícula y espina de la escápula.",
+          "Sus fibras superiores, medias e inferiores presentan orientaciones y acciones diferentes.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Las fibras superiores ayudan a elevar la escápula y pueden colaborar en extensión del cuello.",
+          "Las fibras medias retraen la escápula hacia la columna.",
+          "Las fibras inferiores ayudan a deprimir y rotar la escápula; el conjunto contribuye a la rotación superior al elevar el brazo."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Trabaja con serrato anterior y otros músculos escapulares durante la elevación del miembro superior.",
+          "Se relaciona con músculos posteriores del cuello y la espalda."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Estabiliza la escápula durante la carga y el movimiento.",
+          "Participa en encoger los hombros, aproximar escápulas y orientar la cavidad glenoidea."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "trapezius_r",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "trapezius_r": {
+    "id": "trapezius_r",
+    "names": {
+      "es": "Trapecio derecho",
+      "en": "Trapezius (R)",
+      "la": ""
+    },
+    "description": "Músculo superficial amplio del dorso superior y el cuello que une cráneo y columna vertebral con clavícula y escápula. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Ubicación",
+        "items": [
+          "Se extiende desde el cráneo y las vértebras cervicales y torácicas hacia clavícula y espina de la escápula.",
+          "Sus fibras superiores, medias e inferiores presentan orientaciones y acciones diferentes.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Las fibras superiores ayudan a elevar la escápula y pueden colaborar en extensión del cuello.",
+          "Las fibras medias retraen la escápula hacia la columna.",
+          "Las fibras inferiores ayudan a deprimir y rotar la escápula; el conjunto contribuye a la rotación superior al elevar el brazo."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Trabaja con serrato anterior y otros músculos escapulares durante la elevación del miembro superior.",
+          "Se relaciona con músculos posteriores del cuello y la espalda."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Estabiliza la escápula durante la carga y el movimiento.",
+          "Participa en encoger los hombros, aproximar escápulas y orientar la cavidad glenoidea."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "trapezius_l",
+      "scapula_l",
+      "scapula_r",
+      "humerus_l",
+      "humerus_r"
+    ]
+  },
+  "upper_arm_muscles_l": {
+    "id": "upper_arm_muscles_l",
+    "names": {
+      "es": "Músculos del brazo izquierdo",
+      "en": "Upper Arm Muscles (L)",
+      "la": ""
+    },
+    "description": "Grupo de músculos del brazo situado entre hombro y codo, organizado en compartimentos que flexionan y extienden el antebrazo. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Compartimentos",
+        "items": [
+          "El compartimento anterior incluye bíceps braquial, braquial y coracobraquial.",
+          "El compartimento posterior está dominado por el tríceps braquial.",
+          "Los músculos se relacionan con húmero y articulaciones del hombro y del codo.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Bíceps y braquial contribuyen a la flexión del codo; el bíceps también supina el antebrazo.",
+          "El tríceps extiende el codo y su cabeza larga cruza también el hombro.",
+          "El coracobraquial ayuda a flexionar y aducir el brazo en el hombro."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los músculos anteriores y posteriores realizan acciones opuestas en el codo.",
+          "Sus tendones se fijan a escápula, húmero, radio o ulna según el músculo."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite acercar objetos al cuerpo, empujar y controlar la posición del antebrazo.",
+          "La coactivación de flexores y extensores estabiliza el codo durante la manipulación."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "upper_arm_muscles_r"
+    ]
+  },
+  "upper_arm_muscles_r": {
+    "id": "upper_arm_muscles_r",
+    "names": {
+      "es": "Músculos del brazo derecho",
+      "en": "Upper Arm Muscles (R)",
+      "la": ""
+    },
+    "description": "Grupo de músculos del brazo situado entre hombro y codo, organizado en compartimentos que flexionan y extienden el antebrazo. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Compartimentos",
+        "items": [
+          "El compartimento anterior incluye bíceps braquial, braquial y coracobraquial.",
+          "El compartimento posterior está dominado por el tríceps braquial.",
+          "Los músculos se relacionan con húmero y articulaciones del hombro y del codo.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Bíceps y braquial contribuyen a la flexión del codo; el bíceps también supina el antebrazo.",
+          "El tríceps extiende el codo y su cabeza larga cruza también el hombro.",
+          "El coracobraquial ayuda a flexionar y aducir el brazo en el hombro."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Los músculos anteriores y posteriores realizan acciones opuestas en el codo.",
+          "Sus tendones se fijan a escápula, húmero, radio o ulna según el músculo."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite acercar objetos al cuerpo, empujar y controlar la posición del antebrazo.",
+          "La coactivación de flexores y extensores estabiliza el codo durante la manipulación."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "upper_arm_muscles_l"
+    ]
+  },
+  "biceps_brachii_l": {
+    "id": "biceps_brachii_l",
+    "names": {
+      "es": "Bíceps braquial izquierdo",
+      "en": "Left biceps brachii",
+      "la": "Musculus biceps brachii sinister"
+    },
+    "description": "Músculo del compartimento anterior del brazo con dos cabezas proximales que cruzan hombro y codo y contribuyen a flexionar el codo y supinar el antebrazo. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Cabezas y fijaciones",
+        "items": [
+          "La cabeza larga se origina en la región supraglenoidea de la escápula y la cabeza corta en el proceso coracoides.",
+          "Ambas cabezas se reúnen en un vientre que desciende por la cara anterior del brazo.",
+          "El tendón distal se fija en la tuberosidad del radio y continúa mediante la aponeurosis bicipital.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Flexiona el codo, especialmente cuando el antebrazo está supinado.",
+          "Es un supinador potente del antebrazo.",
+          "Al cruzar el hombro puede colaborar en la flexión del brazo."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Se sitúa superficialmente en el compartimento anterior y se relaciona con el músculo braquial.",
+          "Su inserción radial explica su efecto sobre pronación y supinación."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Participa en llevar la mano hacia el hombro y girar la palma hacia arriba.",
+          "Su acción depende de la posición del hombro, codo y antebrazo."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "biceps_brachii_r"
+    ]
+  },
+  "biceps_brachii_r": {
+    "id": "biceps_brachii_r",
+    "names": {
+      "es": "Bíceps braquial derecho",
+      "en": "Right biceps brachii",
+      "la": "Musculus biceps brachii dexter"
+    },
+    "description": "Músculo del compartimento anterior del brazo con dos cabezas proximales que cruzan hombro y codo y contribuyen a flexionar el codo y supinar el antebrazo. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Cabezas y fijaciones",
+        "items": [
+          "La cabeza larga se origina en la región supraglenoidea de la escápula y la cabeza corta en el proceso coracoides.",
+          "Ambas cabezas se reúnen en un vientre que desciende por la cara anterior del brazo.",
+          "El tendón distal se fija en la tuberosidad del radio y continúa mediante la aponeurosis bicipital.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Flexiona el codo, especialmente cuando el antebrazo está supinado.",
+          "Es un supinador potente del antebrazo.",
+          "Al cruzar el hombro puede colaborar en la flexión del brazo."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Se sitúa superficialmente en el compartimento anterior y se relaciona con el músculo braquial.",
+          "Su inserción radial explica su efecto sobre pronación y supinación."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Participa en llevar la mano hacia el hombro y girar la palma hacia arriba.",
+          "Su acción depende de la posición del hombro, codo y antebrazo."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "biceps_brachii_l"
+    ]
+  },
+  "triceps_brachii_l": {
+    "id": "triceps_brachii_l",
+    "names": {
+      "es": "Tríceps braquial izquierdo",
+      "en": "Left triceps brachii",
+      "la": "Musculus triceps brachii sinister"
+    },
+    "description": "Músculo del compartimento posterior del brazo con tres cabezas que convergen en un tendón común para extender el codo. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Cabezas y fijaciones",
+        "items": [
+          "El tríceps braquial está formado por cabezas larga, lateral y medial.",
+          "La cabeza larga se origina en la escápula; las cabezas lateral y medial se originan en la cara posterior del húmero.",
+          "Las tres cabezas convergen en un tendón que se inserta en el olécranon de la ulna.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Su función principal es extender el antebrazo en la articulación del codo.",
+          "La cabeza larga cruza también el hombro y puede colaborar en extensión y aducción del brazo."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Ocupa la cara posterior del brazo, en oposición a los flexores del compartimento anterior.",
+          "Su tendón pasa por detrás del codo y se fija en el olécranon."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite alejar la mano del hombro y empujar objetos mediante extensión del codo.",
+          "La cabeza larga también contribuye al movimiento y estabilidad del hombro."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "triceps_brachii_r"
+    ]
+  },
+  "triceps_brachii_r": {
+    "id": "triceps_brachii_r",
+    "names": {
+      "es": "Tríceps braquial derecho",
+      "en": "Right triceps brachii",
+      "la": "Musculus triceps brachii dexter"
+    },
+    "description": "Músculo del compartimento posterior del brazo con tres cabezas que convergen en un tendón común para extender el codo. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Cabezas y fijaciones",
+        "items": [
+          "El tríceps braquial está formado por cabezas larga, lateral y medial.",
+          "La cabeza larga se origina en la escápula; las cabezas lateral y medial se originan en la cara posterior del húmero.",
+          "Las tres cabezas convergen en un tendón que se inserta en el olécranon de la ulna.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Su función principal es extender el antebrazo en la articulación del codo.",
+          "La cabeza larga cruza también el hombro y puede colaborar en extensión y aducción del brazo."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Ocupa la cara posterior del brazo, en oposición a los flexores del compartimento anterior.",
+          "Su tendón pasa por detrás del codo y se fija en el olécranon."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Permite alejar la mano del hombro y empujar objetos mediante extensión del codo.",
+          "La cabeza larga también contribuye al movimiento y estabilidad del hombro."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "triceps_brachii_l"
+    ]
+  },
+  "gastrocnemius_l": {
+    "id": "gastrocnemius_l",
+    "names": {
+      "es": "Gastrocnemio izquierdo",
+      "en": "Left gastrocnemius",
+      "la": "Musculus gastrocnemius sinister"
+    },
+    "description": "Músculo superficial y biarticular de la pantorrilla que cruza rodilla y tobillo y contribuye a la flexión plantar. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Origen y trayecto",
+        "items": [
+          "El gastrocnemio tiene dos cabezas que se originan en los cóndilos femorales medial y lateral.",
+          "Desciende por la región posterior y se une al sóleo para formar el tendón calcáneo.",
+          "El tendón calcáneo se inserta en el calcáneo.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Contribuye a la flexión plantar del tobillo, como al ponerse de puntillas.",
+          "Al cruzar la rodilla también puede contribuir a flexionarla.",
+          "Su fuerza ayuda a impulsar el cuerpo durante marcha, carrera y salto."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Es superficial al sóleo en gran parte de la pantorrilla.",
+          "Forma el tríceps sural junto con el sóleo.",
+          "El tendón calcáneo transmite la fuerza al calcáneo."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Participa en el impulso y en el control de la posición del tobillo.",
+          "Su acción cambia con la flexión de la rodilla porque cruza dos articulaciones."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "gastrocnemius_r",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "gastrocnemius_r": {
+    "id": "gastrocnemius_r",
+    "names": {
+      "es": "Gastrocnemio derecho",
+      "en": "Right gastrocnemius",
+      "la": "Musculus gastrocnemius dexter"
+    },
+    "description": "Músculo superficial y biarticular de la pantorrilla que cruza rodilla y tobillo y contribuye a la flexión plantar. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Origen y trayecto",
+        "items": [
+          "El gastrocnemio tiene dos cabezas que se originan en los cóndilos femorales medial y lateral.",
+          "Desciende por la región posterior y se une al sóleo para formar el tendón calcáneo.",
+          "El tendón calcáneo se inserta en el calcáneo.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Contribuye a la flexión plantar del tobillo, como al ponerse de puntillas.",
+          "Al cruzar la rodilla también puede contribuir a flexionarla.",
+          "Su fuerza ayuda a impulsar el cuerpo durante marcha, carrera y salto."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Es superficial al sóleo en gran parte de la pantorrilla.",
+          "Forma el tríceps sural junto con el sóleo.",
+          "El tendón calcáneo transmite la fuerza al calcáneo."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "Participa en el impulso y en el control de la posición del tobillo.",
+          "Su acción cambia con la flexión de la rodilla porque cruza dos articulaciones."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "gastrocnemius_l",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "soleus_l": {
+    "id": "soleus_l",
+    "names": {
+      "es": "Sóleo izquierdo",
+      "en": "Left soleus",
+      "la": "Musculus soleus sinister"
+    },
+    "description": "Músculo ancho y profundo de la pantorrilla que actúa sobre el tobillo y contribuye al mantenimiento de la postura de pie. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Ubicación y fijaciones",
+        "items": [
+          "El sóleo se encuentra profundo al gastrocnemio en la región posterior de la pierna.",
+          "Se origina en tibia y fíbula y se une al tendón calcáneo.",
+          "El tendón común se inserta en el calcáneo.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Realiza flexión plantar del tobillo.",
+          "No cruza la rodilla, por lo que su acción no depende de la posición de esa articulación como la del gastrocnemio.",
+          "Contribuye a controlar el avance de la tibia sobre el pie durante el apoyo."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Se integra con el gastrocnemio en el tríceps sural.",
+          "El tendón calcáneo transmite la fuerza al calcáneo.",
+          "Se coordina con músculos anteriores de la pierna que realizan dorsiflexión."
+        ]
+      },
+      {
+        "title": "Función postural",
+        "items": [
+          "Es relevante para mantener el equilibrio en bipedestación y controlar el balanceo corporal.",
+          "Su actividad sostenida ayuda a estabilizar el tobillo durante la marcha."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "soleus_r",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "soleus_r": {
+    "id": "soleus_r",
+    "names": {
+      "es": "Sóleo derecho",
+      "en": "Right soleus",
+      "la": "Musculus soleus dexter"
+    },
+    "description": "Músculo ancho y profundo de la pantorrilla que actúa sobre el tobillo y contribuye al mantenimiento de la postura de pie. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Ubicación y fijaciones",
+        "items": [
+          "El sóleo se encuentra profundo al gastrocnemio en la región posterior de la pierna.",
+          "Se origina en tibia y fíbula y se une al tendón calcáneo.",
+          "El tendón común se inserta en el calcáneo.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones",
+        "items": [
+          "Realiza flexión plantar del tobillo.",
+          "No cruza la rodilla, por lo que su acción no depende de la posición de esa articulación como la del gastrocnemio.",
+          "Contribuye a controlar el avance de la tibia sobre el pie durante el apoyo."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Se integra con el gastrocnemio en el tríceps sural.",
+          "El tendón calcáneo transmite la fuerza al calcáneo.",
+          "Se coordina con músculos anteriores de la pierna que realizan dorsiflexión."
+        ]
+      },
+      {
+        "title": "Función postural",
+        "items": [
+          "Es relevante para mantener el equilibrio en bipedestación y controlar el balanceo corporal.",
+          "Su actividad sostenida ayuda a estabilizar el tobillo durante la marcha."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "soleus_l",
+      "lower_leg_l",
+      "lower_leg_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "sternocleidomastoid_l": {
+    "id": "sternocleidomastoid_l",
+    "names": {
+      "es": "Esternocleidomastoideo izquierdo",
+      "en": "Left sternocleidomastoid",
+      "la": "Musculus sternocleidomastoideus sinister"
+    },
+    "description": "Músculo superficial del cuello que conecta esternón y clavícula con la región mastoidea del cráneo y orienta la cabeza. La ficha corresponde al lado izquierdo; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Origen y trayecto",
+        "items": [
+          "Presenta una cabeza esternal y otra clavicular.",
+          "Sus fibras ascienden oblicuamente por la cara anterolateral del cuello.",
+          "Se inserta en el proceso mastoides del temporal y en una región del occipital.",
+          "La organización descrita corresponde al miembro izquierdo en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones unilaterales",
+        "items": [
+          "La contracción unilateral inclina la cabeza hacia el mismo lado y la rota hacia el lado opuesto.",
+          "Esta acción ayuda a orientar el rostro y la mirada.",
+          "El movimiento se coordina con otros músculos cervicales."
+        ]
+      },
+      {
+        "title": "Acciones bilaterales",
+        "items": [
+          "La contracción simultánea puede flexionar la región cervical y colaborar en movimientos de la cabeza.",
+          "Con la cabeza fija, puede ayudar a elevar esternón y clavícula durante inspiración forzada."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Divide topográficamente regiones anterior y posterior del cuello.",
+          "Se encuentra superficial a músculos cervicales profundos y se relaciona con clavícula y esternón.",
+          "La actividad de ambos lados debe coordinarse para mantener la cabeza centrada."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.3 Axial Muscles of the Head, Neck, and Back",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-3-axial-muscles-of-the-head-neck-and-back/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "sternocleidomastoid_r"
+    ]
+  },
+  "sternocleidomastoid_r": {
+    "id": "sternocleidomastoid_r",
+    "names": {
+      "es": "Esternocleidomastoideo derecho",
+      "en": "Right sternocleidomastoid",
+      "la": "Musculus sternocleidomastoideus dexter"
+    },
+    "description": "Músculo superficial del cuello que conecta esternón y clavícula con la región mastoidea del cráneo y orienta la cabeza. La ficha corresponde al lado derecho; el lado opuesto presenta una organización equivalente en espejo.",
+    "sections": [
+      {
+        "title": "Origen y trayecto",
+        "items": [
+          "Presenta una cabeza esternal y otra clavicular.",
+          "Sus fibras ascienden oblicuamente por la cara anterolateral del cuello.",
+          "Se inserta en el proceso mastoides del temporal y en una región del occipital.",
+          "La organización descrita corresponde al miembro derecho en posición anatómica."
+        ]
+      },
+      {
+        "title": "Acciones unilaterales",
+        "items": [
+          "La contracción unilateral inclina la cabeza hacia el mismo lado y la rota hacia el lado opuesto.",
+          "Esta acción ayuda a orientar el rostro y la mirada.",
+          "El movimiento se coordina con otros músculos cervicales."
+        ]
+      },
+      {
+        "title": "Acciones bilaterales",
+        "items": [
+          "La contracción simultánea puede flexionar la región cervical y colaborar en movimientos de la cabeza.",
+          "Con la cabeza fija, puede ayudar a elevar esternón y clavícula durante inspiración forzada."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Divide topográficamente regiones anterior y posterior del cuello.",
+          "Se encuentra superficial a músculos cervicales profundos y se relaciona con clavícula y esternón.",
+          "La actividad de ambos lados debe coordinarse para mantener la cabeza centrada."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 11.3 Axial Muscles of the Head, Neck, and Back",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-3-axial-muscles-of-the-head-neck-and-back/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "sternocleidomastoid_l"
+    ]
+  },
+  "eye_l": {
+    "id": "eye_l",
+    "names": {
+      "es": "Ojo izquierdo",
+      "en": "Eye (L)",
+      "la": ""
+    },
+    "description": "Órgano de la visión situado en la órbita izquierda que enfoca la luz sobre la retina y transforma la información luminosa en señales nerviosas.",
+    "sections": [
+      {
+        "title": "Cubiertas y protección",
+        "items": [
+          "La esclerótica mantiene la forma del globo ocular y continúa anteriormente con la córnea transparente.",
+          "La conjuntiva recubre la cara interna de los párpados y parte de la superficie anterior de la esclerótica.",
+          "Párpados, pestañas y aparato lagrimal protegen y lubrican la superficie ocular."
+        ]
+      },
+      {
+        "title": "Medios transparentes",
+        "items": [
+          "La córnea y el cristalino refractan la luz hacia la retina.",
+          "El humor acuoso ocupa las cámaras anterior y posterior; el humor vítreo llena la cavidad posterior.",
+          "El cuerpo ciliar y las fibras zonulares ajustan la forma del cristalino durante la acomodación."
+        ]
+      },
+      {
+        "title": "Retina y vía visual",
+        "items": [
+          "La retina contiene bastones y conos que convierten la luz en señales eléctricas.",
+          "Los axones de las células ganglionares forman el nervio óptico.",
+          "La mácula y la fóvea se relacionan con la visión central detallada; el disco óptico es la salida del nervio y carece de fotorreceptores."
+        ]
+      },
+      {
+        "title": "Función y coordinación",
+        "items": [
+          "El iris regula el diámetro pupilar y la cantidad de luz que entra.",
+          "La acomodación ajusta el enfoque según la distancia del objeto.",
+          "Los movimientos coordinados de ambos ojos permiten orientar la mirada y mantener la visión binocular."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 14.1 Sensory Perception",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "eye_l",
+      "eye_r",
+      "retina",
+      "cornea",
+      "crystalline_lens"
+    ]
+  },
+  "eye_r": {
+    "id": "eye_r",
+    "names": {
+      "es": "Ojo derecho",
+      "en": "Eye (R)",
+      "la": ""
+    },
+    "description": "Órgano de la visión situado en la órbita derecha que enfoca la luz sobre la retina y transforma la información luminosa en señales nerviosas.",
+    "sections": [
+      {
+        "title": "Cubiertas y protección",
+        "items": [
+          "La esclerótica mantiene la forma del globo ocular y continúa anteriormente con la córnea transparente.",
+          "La conjuntiva recubre la cara interna de los párpados y parte de la superficie anterior de la esclerótica.",
+          "Párpados, pestañas y aparato lagrimal protegen y lubrican la superficie ocular."
+        ]
+      },
+      {
+        "title": "Medios transparentes",
+        "items": [
+          "La córnea y el cristalino refractan la luz hacia la retina.",
+          "El humor acuoso ocupa las cámaras anterior y posterior; el humor vítreo llena la cavidad posterior.",
+          "El cuerpo ciliar y las fibras zonulares ajustan la forma del cristalino durante la acomodación."
+        ]
+      },
+      {
+        "title": "Retina y vía visual",
+        "items": [
+          "La retina contiene bastones y conos que convierten la luz en señales eléctricas.",
+          "Los axones de las células ganglionares forman el nervio óptico.",
+          "La mácula y la fóvea se relacionan con la visión central detallada; el disco óptico es la salida del nervio y carece de fotorreceptores."
+        ]
+      },
+      {
+        "title": "Función y coordinación",
+        "items": [
+          "El iris regula el diámetro pupilar y la cantidad de luz que entra.",
+          "La acomodación ajusta el enfoque según la distancia del objeto.",
+          "Los movimientos coordinados de ambos ojos permiten orientar la mirada y mantener la visión binocular."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 14.1 Sensory Perception",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "eye_l",
+      "eye_r",
+      "retina",
+      "cornea",
+      "crystalline_lens"
+    ]
+  },
+  "retina": {
+    "id": "retina",
+    "names": {
+      "es": "Retina",
+      "en": "Retina",
+      "la": "Retina"
+    },
+    "description": "Capa nerviosa fotosensible que tapiza la parte interna posterior del globo ocular y convierte la luz en señales transmitidas por el nervio óptico.",
+    "sections": [
+      {
+        "title": "Capas y ubicación",
+        "items": [
+          "La retina se encuentra en la pared interna del segmento posterior del ojo, profunda a las cubiertas vasculares y fibrosas.",
+          "Contiene fotorreceptores, interneuronas y células ganglionares organizadas en circuitos.",
+          "La retina neural se apoya sobre el epitelio pigmentario."
+        ]
+      },
+      {
+        "title": "Bastones y conos",
+        "items": [
+          "Los bastones son muy sensibles a niveles bajos de iluminación y contribuyen a la visión con poca luz.",
+          "Los conos funcionan mejor con iluminación suficiente y permiten distinguir colores y detalles finos.",
+          "La distribución de ambos tipos de fotorreceptores no es uniforme."
+        ]
+      },
+      {
+        "title": "Mácula, fóvea y disco",
+        "items": [
+          "La mácula es una región central especializada en visión de alta resolución.",
+          "La fóvea presenta elevada densidad de conos y es importante para la visión fina.",
+          "El disco óptico es la zona donde convergen los axones que forman el nervio óptico y no contiene fotorreceptores."
+        ]
+      },
+      {
+        "title": "Vía de la información",
+        "items": [
+          "La señal pasa desde los fotorreceptores a células bipolares y luego a células ganglionares.",
+          "Los axones de las células ganglionares forman el nervio óptico y llevan información hacia el encéfalo.",
+          "En el quiasma óptico, parte de las fibras de las hemirretinas mediales cruzan al lado opuesto."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 14.1 Sensory Perception",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "eye_l",
+      "eye_r",
+      "cornea",
+      "crystalline_lens"
+    ]
+  },
+  "cornea": {
+    "id": "cornea",
+    "names": {
+      "es": "Córnea",
+      "en": "Cornea",
+      "la": "Cornea"
+    },
+    "description": "Estructura transparente y avascular que forma la parte anterior de la cubierta fibrosa del ojo, protege el contenido ocular y aporta una parte importante de la refracción.",
+    "sections": [
+      {
+        "title": "Ubicación",
+        "items": [
+          "Ocupa la región anterior del globo ocular y se continúa periféricamente con la esclerótica en el limbo.",
+          "Su superficie externa está cubierta por la película lagrimal.",
+          "La transparencia depende de la organización regular de sus fibras y de su estado de hidratación."
+        ]
+      },
+      {
+        "title": "Organización",
+        "items": [
+          "Está formada por capas especializadas de epitelio, estroma y endotelio.",
+          "El estroma constituye la mayor parte del espesor y contiene láminas ordenadas de colágeno.",
+          "El endotelio regula el movimiento de líquido y contribuye a mantener la transparencia."
+        ]
+      },
+      {
+        "title": "Función óptica",
+        "items": [
+          "La córnea refracta la luz que entra al ojo y dirige los rayos hacia el cristalino y la retina.",
+          "Su curvatura contribuye al enfoque de la imagen.",
+          "La película lagrimal mantiene una superficie lisa para la refracción."
+        ]
+      },
+      {
+        "title": "Protección y sensibilidad",
+        "items": [
+          "Constituye una barrera física frente a partículas y microorganismos.",
+          "Sus terminaciones nerviosas libres confieren elevada sensibilidad a estímulos potencialmente lesivos.",
+          "El reflejo corneal contribuye a proteger la superficie ocular."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 14.1 Sensory Perception",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "brain",
+      "tongue",
+      "nasal_cavity"
+    ]
+  },
+  "crystalline_lens": {
+    "id": "crystalline_lens",
+    "names": {
+      "es": "Cristalino",
+      "en": "Crystalline lens",
+      "la": "Lens crystallina"
+    },
+    "description": "Estructura transparente y biconvexa situada detrás del iris que ajusta el enfoque de la luz sobre la retina mediante cambios de curvatura.",
+    "sections": [
+      {
+        "title": "Ubicación y soporte",
+        "items": [
+          "Se encuentra posterior al iris y anterior al humor vítreo.",
+          "Se mantiene suspendido por fibras zonulares que lo conectan con el cuerpo ciliar.",
+          "Es transparente y carece de vasos sanguíneos propios."
+        ]
+      },
+      {
+        "title": "Estructura",
+        "items": [
+          "Está rodeado por una cápsula elástica y presenta corteza periférica y núcleo central.",
+          "Las fibras del cristalino se organizan de forma compacta y transparente.",
+          "La transparencia depende de la disposición de sus proteínas y de la organización de las fibras."
+        ]
+      },
+      {
+        "title": "Acomodación",
+        "items": [
+          "Cuando el músculo ciliar se contrae, disminuye la tensión de las fibras zonulares y el cristalino puede hacerse más convexo para enfocar objetos cercanos.",
+          "Cuando el músculo ciliar se relaja, aumenta la tensión zonular y el cristalino se aplana para la visión lejana.",
+          "Este cambio de forma se denomina acomodación."
+        ]
+      },
+      {
+        "title": "Función óptica",
+        "items": [
+          "El cristalino refracta la luz junto con la córnea y ayuda a enfocar una imagen sobre la retina.",
+          "La pupila regula la cantidad de luz que entra; la acomodación ajusta el enfoque según la distancia."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 14.1 Sensory Perception",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "brain",
+      "tongue",
+      "nasal_cavity"
+    ]
+  },
+  "cochlea": {
+    "id": "cochlea",
+    "names": {
+      "es": "Cóclea",
+      "en": "Cochlea",
+      "la": "Cochlea"
+    },
+    "description": "Estructura en espiral del oído interno que transforma vibraciones mecánicas del líquido coclear en señales nerviosas relacionadas con la audición.",
+    "sections": [
+      {
+        "title": "Ubicación y compartimentos",
+        "items": [
+          "Se encuentra en el laberinto del oído interno, dentro del hueso temporal.",
+          "Contiene escala vestibular, conducto coclear o escala media y escala timpánica.",
+          "Las escalas vestibular y timpánica contienen perilinfa; el conducto coclear contiene endolinfa."
+        ]
+      },
+      {
+        "title": "Órgano de Corti",
+        "items": [
+          "El órgano de Corti se localiza sobre la membrana basilar dentro del conducto coclear.",
+          "Contiene células ciliadas sensoriales con estereocilios que se desplazan cuando vibra la membrana basilar.",
+          "La desviación de los estereocilios modifica canales iónicos y genera señales en fibras del nervio coclear."
+        ]
+      },
+      {
+        "title": "Transmisión del sonido",
+        "items": [
+          "Las vibraciones del estribo se transmiten por la ventana oval y generan ondas de presión en los líquidos cocleares.",
+          "El movimiento de las membranas desplaza la membrana basilar y estimula las células ciliadas.",
+          "La ventana redonda ayuda a compensar los cambios de presión del líquido."
+        ]
+      },
+      {
+        "title": "Codificación y vía",
+        "items": [
+          "La zona de máxima vibración de la membrana basilar varía con la frecuencia: las altas se representan cerca de la base y las bajas hacia el ápice.",
+          "Las señales viajan por la porción coclear del nervio vestibulococlear hacia el tronco encefálico.",
+          "La cóclea convierte energía mecánica en información neural; la interpretación consciente ocurre en circuitos centrales."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 14.1 Sensory Perception",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "brain",
+      "tongue",
+      "nasal_cavity"
+    ]
+  },
+  "vestibular_apparatus": {
+    "id": "vestibular_apparatus",
+    "names": {
+      "es": "Aparato vestibular",
+      "en": "Vestibular apparatus",
+      "la": "Apparatus vestibularis"
+    },
+    "description": "Conjunto de estructuras sensoriales del oído interno que detecta aceleraciones angulares y lineales y contribuye al equilibrio y la orientación espacial.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "Incluye el vestíbulo, con utrículo y sáculo, y tres conductos semicirculares dispuestos en planos aproximadamente perpendiculares.",
+          "El utrículo y el sáculo contienen regiones sensoriales denominadas máculas.",
+          "Cada conducto semicircular presenta una ampolla con una cresta sensorial."
+        ]
+      },
+      {
+        "title": "Aceleración lineal",
+        "items": [
+          "Las máculas del utrículo y el sáculo detectan aceleraciones lineales y la orientación de la cabeza respecto de la gravedad.",
+          "Los otolitos y la masa gelatinosa asociada desplazan los cilios de las células sensoriales cuando cambia la posición o la aceleración.",
+          "Las señales contribuyen a ajustar postura, mirada y equilibrio."
+        ]
+      },
+      {
+        "title": "Aceleración angular",
+        "items": [
+          "Los conductos semicirculares detectan rotaciones de la cabeza.",
+          "El movimiento de la endolinfa desplaza la cúpula de la ampolla y dobla los estereocilios de las células ciliadas.",
+          "Los tres planos permiten detectar rotaciones en distintas direcciones."
+        ]
+      },
+      {
+        "title": "Vía vestibular",
+        "items": [
+          "Las señales viajan por la porción vestibular del nervio vestibulococlear.",
+          "Las conexiones centrales participan en reflejos que estabilizan la mirada y ajustan la actividad de los músculos posturales.",
+          "El sistema vestibular trabaja junto con la visión y la propiocepción."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 14.1 Sensory Perception",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "brain",
+      "tongue",
+      "nasal_cavity"
+    ]
+  },
+  "olfactory_epithelium": {
+    "id": "olfactory_epithelium",
+    "names": {
+      "es": "Epitelio olfatorio",
+      "en": "Olfactory epithelium",
+      "la": "Epithelium olfactorium"
+    },
+    "description": "Región especializada de la mucosa nasal, situada en la parte superior de la cavidad nasal, donde neuronas receptoras detectan moléculas olorosas.",
+    "sections": [
+      {
+        "title": "Ubicación y células",
+        "items": [
+          "Ocupa una región pequeña de la parte superior de la cavidad nasal.",
+          "Contiene neuronas sensoriales bipolares, células de sostén y células basales.",
+          "Las dendritas de las neuronas receptoras se proyectan hacia la capa de moco."
+        ]
+      },
+      {
+        "title": "Detección de olores",
+        "items": [
+          "Las moléculas volátiles inhaladas se disuelven en el moco y contactan con los receptores de las dendritas.",
+          "Los receptores olfatorios son proteínas de membrana acopladas a proteínas G que generan una respuesta eléctrica.",
+          "Las neuronas receptoras pueden renovarse a partir de células basales."
+        ]
+      },
+      {
+        "title": "Trayecto nervioso",
+        "items": [
+          "Los axones atraviesan la lámina cribosa del etmoides y alcanzan el bulbo olfatorio.",
+          "Desde el bulbo, la información continúa por el tracto olfatorio hacia áreas corticales y estructuras del sistema límbico.",
+          "La vía olfatoria tiene conexiones particulares con circuitos de memoria y emoción."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "El epitelio olfatorio transforma señales químicas del aire en impulsos nerviosos.",
+          "El olfato contribuye a reconocer alimentos, sustancias ambientales y señales de posible peligro.",
+          "Las conexiones con circuitos límbicos explican la asociación de olores con recuerdos y emociones."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 14.1 Sensory Perception",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "brain",
+      "tongue",
+      "nasal_cavity"
+    ]
+  },
+  "taste_buds": {
+    "id": "taste_buds",
+    "names": {
+      "es": "Botones gustativos",
+      "en": "Taste buds",
+      "la": "Caliculi gustatorii"
+    },
+    "description": "Pequeños órganos sensoriales situados principalmente en papilas de la lengua y otras superficies de la cavidad oral, que detectan sustancias disueltas en la saliva.",
+    "sections": [
+      {
+        "title": "Ubicación y estructura",
+        "items": [
+          "Se encuentran en papilas de la lengua, incluidas fungiformes, foliadas y circunvaladas.",
+          "Cada botón contiene células receptoras gustativas, células de sostén y células basales.",
+          "Las microvellosidades de las células receptoras se proyectan hacia un poro gustativo."
+        ]
+      },
+      {
+        "title": "Modalidades del gusto",
+        "items": [
+          "Se reconocen cinco cualidades gustativas principales: dulce, salado, ácido, amargo y umami.",
+          "Los estímulos deben disolverse en la saliva para interactuar con los receptores.",
+          "Los mecanismos de transducción varían: iones participan directamente en la respuesta salada y ácida, mientras otras modalidades utilizan receptores acoplados a proteínas G."
+        ]
+      },
+      {
+        "title": "Inervación y vía",
+        "items": [
+          "La sensibilidad gustativa viaja por fibras de los nervios facial, glosofaríngeo y vago.",
+          "El facial conduce información de la región anterior de la lengua; el glosofaríngeo de regiones posteriores; el vago recoge señales de zonas próximas a la faringe.",
+          "Las señales se dirigen al tronco encefálico y continúan hacia circuitos centrales de percepción."
+        ]
+      },
+      {
+        "title": "Función",
+        "items": [
+          "El gusto contribuye a reconocer nutrientes y a identificar sustancias potencialmente nocivas.",
+          "La percepción del sabor se combina estrechamente con la información olfatoria.",
+          "La saliva facilita la disolución de las moléculas que estimulan los receptores."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology II (1st ed.) — 14.1 Sensory Perception",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol12031209/chapter/14-1-sensory-perception/",
+    "source_edition": "Douglas College Human Anatomy & Physiology II (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology II (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol12031209",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "brain",
+      "tongue",
+      "nasal_cavity"
     ]
   }
 }
