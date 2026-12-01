@@ -170,6 +170,22 @@
       "limitations": "Only hip, thigh and lower-leg muscles. No upper-limb, trunk or neck muscles. Source geometry had been fitted to a different female HRA v1.10 reference; remains a separate atlas and is not aligned to BoneHub female skeleton or HRA v1.2."
     },
     {
+      "id": "visible_human_male_bones",
+      "name": "BoneHub / Visible Human Male — 142 huesos con malla individual",
+      "sex": "male",
+      "coverage": "Esqueleto masculino completo por hueso, derivado de CT; incluye cráneo, columna, costillas, cintura escapular, miembros superiores e inferiores, manos y pies",
+      "structures": 142,
+      "license": "CC BY 4.0",
+      "attribution": "Alavi, S. H. & Asseln, M. (2026), Visible-Human-3d-Models, BoneHub, DOI 10.57967/hf/10464; cite also Andreassen et al. (2023), DOI 10.1038/s41597-022-01905-2. Derived from NLM Visible Human aligned CT data distributed by University of Denver.",
+      "source_repository": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models",
+      "source_path": "visible_human_3d_models/CT/Mesh/01_Male",
+      "source_doi": "https://doi.org/10.57967/hf/10464",
+      "source_paper_doi": "https://doi.org/10.1038/s41597-022-01905-2",
+      "status": "integration_pipeline_added; 142 individual STL geometries converted to a selectable-node GLB and offline ZIP during CI; Android validation pending",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Incomplete elbow region; grouped phalanges, cranium with maxilla, sacrum with coccyx, undivided sternum; hyoid, other sesamoids and costal cartilages absent. Single adult cadaveric male reference, not representative of all anatomical variation."
+    },
+    {
       "id": "voxel_man_sio",
       "name": "VOXEL-MAN — Segmented Internal Organs of the Visible Human Male",
       "sex": "male",
