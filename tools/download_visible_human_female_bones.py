@@ -73,21 +73,43 @@ def normalize_name(stem: str) -> tuple[str, str]:
     return english, side
 
 
-def stl_mesh(data: bytes, source_name: str) -> trimesh.Trimesh:
+def stl_coordinate_system(data: bytes) -> str:
+    # Slicer records SPACE=RAS/LPS in the 80-byte STL header. Its documented
+    # default for STL without that marker is LPS; the source meshes were
+    # exported from 3D Slicer and subsequently cleaned while retaining geometry.
+    header = data[:80].decode("ascii", errors="ignore").upper()
+    if "SPACE=RAS" in header:
+        return "RAS"
+    if "SPACE=LPS" in header:
+        return "LPS"
+    return "LPS"
+
+
+def stl_mesh(data: bytes, source_name: str, source_space: str) -> trimesh.Trimesh:
     mesh = trimesh.load(io.BytesIO(data), file_type="stl", force="mesh", process=False)
     if not isinstance(mesh, trimesh.Trimesh) or len(mesh.faces) == 0 or len(mesh.vertices) == 0:
         raise RuntimeError(f"STL sin geometría de superficie: {source_name}")
     bounds = np.asarray(mesh.bounds, dtype=np.float64)
     if not np.isfinite(bounds).all() or np.any(bounds[1] <= bounds[0]):
         raise RuntimeError(f"STL con límites inválidos: {source_name}")
-    # STL coordinates are exported from the aligned medical CT in millimetres.
-    # Convert to metres and rotate RAS-style medical coordinates to glTF Y-up.
-    transform = np.array([
-        [0.001, 0.0, 0.0, 0.0],
-        [0.0, 0.0, 0.001, 0.0],
-        [0.0, -0.001, 0.0, 0.0],
-        [0.0, 0.0, 0.0, 1.0],
-    ], dtype=np.float64)
+    # CT surface coordinates are in millimetres. Convert to metres and map
+    # anatomical lateral/superior/posterior axes to the glTF Y-up convention.
+    # Both transforms preserve handedness; LPS is the documented Slicer STL
+    # default when the header does not explicitly declare SPACE=RAS.
+    if source_space == "RAS":
+        transform = np.array([
+            [0.001, 0.0, 0.0, 0.0],
+            [0.0, 0.0, 0.001, 0.0],
+            [0.0, -0.001, 0.0, 0.0],
+            [0.0, 0.0, 0.0, 1.0],
+        ], dtype=np.float64)
+    else:
+        transform = np.array([
+            [-0.001, 0.0, 0.0, 0.0],
+            [0.0, 0.0, 0.001, 0.0],
+            [0.0, 0.001, 0.0, 0.0],
+            [0.0, 0.0, 0.0, 1.0],
+        ], dtype=np.float64)
     mesh.apply_transform(transform)
     return mesh
 
@@ -123,6 +145,7 @@ def main() -> None:
         )
 
     scene = trimesh.Scene()
+    source_coordinate_systems: set[str] = set()
     structures: list[dict] = []
     source_manifest: list[dict] = []
     for index, entry in enumerate(stl_entries, start=1):
@@ -140,7 +163,9 @@ def main() -> None:
         expected_sha = str(lfs.get("oid", "")).removeprefix("sha256:")
         if expected_sha and len(expected_sha) == 64 and source_hash != expected_sha:
             raise RuntimeError(f"SHA-256 no coincide con el registro upstream: {path}")
-        mesh = stl_mesh(raw, name)
+        source_space = stl_coordinate_system(raw)
+        source_coordinate_systems.add(source_space)
+        mesh = stl_mesh(raw, name, source_space)
         scene.add_geometry(mesh, node_name=name, geom_name=name)
 
         english, side = normalize_name(name)
@@ -159,6 +184,7 @@ def main() -> None:
             "source_path": path,
             "source_sha256": source_hash,
             "source_size_bytes": len(raw),
+            "source_coordinate_system": source_space,
             "side": side,
             "limitations": LIMITATIONS,
             "translation_status": "english_fallback",
@@ -172,6 +198,14 @@ def main() -> None:
             "triangles": int(len(mesh.faces)),
         })
         print(f"[{index}/{EXPECTED_MESHES}] Verificada {name}: {len(mesh.faces):,} triángulos.")
+
+    if len(source_coordinate_systems) != 1:
+        raise RuntimeError(f"Los STL no comparten un sistema de coordenadas consistente: {sorted(source_coordinate_systems)}")
+    source_space = next(iter(source_coordinate_systems))
+    bounds = np.asarray(scene.bounds, dtype=np.float64)
+    dimensions = bounds[1] - bounds[0]
+    if not np.isfinite(dimensions).all() or not (0.4 <= dimensions[1] <= 2.5):
+        raise RuntimeError(f"Altura esquelética inesperada tras convertir mm y ejes: {dimensions.tolist()} m")
 
     source_glb = WORK / MODEL_FILE
     source_bytes = scene.export(file_type="glb")
@@ -222,7 +256,8 @@ def main() -> None:
         "source_revision": revision,
         "source_doi": "https://doi.org/10.57967/hf/10464",
         "source_paper_doi": "https://doi.org/10.1038/s41597-022-01905-2",
-        "coordinate_space": "Visible Human Female aligned CT-derived surface meshes; source coordinate orientation preserved except for documented millimetre-to-metre scale and RAS-to-glTF Y-up axis conversion; separate atlas",
+        "source_coordinate_convention": source_space,
+        "coordinate_space": "Visible Human Female CT-derived STL; source millimetres converted to metres and anatomical axes transformed to glTF Y-up; original specimen coordinate space retained, not registered to other atlases",
         "limitations": LIMITATIONS,
         "models": [MODEL_FILE],
         "systems": [{"system": "skeletal", "count": len(structures)}],
