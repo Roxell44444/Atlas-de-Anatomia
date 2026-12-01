@@ -540,7 +540,8 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		"hubmap_hra_female": "res://data/external_atlas_catalog_female_hra.json",
 		"hra_v12_male": "res://data/external_atlas_catalog_hra_v12_male.json",
 		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json",
-		"visible_human_female_bones": "res://data/external_atlas_catalog_visible_human_female_bones.json"
+		"visible_human_female_bones": "res://data/external_atlas_catalog_visible_human_female_bones.json",
+		"visible_human_female_lower_limb_muscles": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json"
 	}
 	if not catalog_paths.has(atlas_id):
 		model_status.text = "Atlas anatómico desconocido."
@@ -944,7 +945,8 @@ func _update_external_detail(entry: Dictionary) -> void:
 		"hubmap_hra_female": "HuBMAP / Human Reference Atlas",
 		"hra_v12_male": "HRA 3D Reference Object Library v1.2 · masculino",
 		"hra_v12_female": "HRA 3D Reference Object Library v1.2 · femenino",
-		"visible_human_female_bones": "Visible Human Female / BoneHub · esqueleto individualizado"
+		"visible_human_female_bones": "Visible Human Female / BoneHub · esqueleto individualizado",
+		"visible_human_female_lower_limb_muscles": "Visible Human Female / músculos de cadera y miembro inferior · referencia separada"
 	}
 	output += "[b]Atlas:[/b] " + _escape_bbcode(str(atlas_labels.get(active_atlas_id, active_atlas_id))) + "\n"
 	output += "[b]Clave:[/b] " + _escape_bbcode(str(entry.get("key", ""))) + "\n"
