@@ -120,7 +120,8 @@ func load_external_atlas(atlas_id: String) -> bool:
 		"z_anatomy_male": "res://data/external_atlas_catalog_male_zanatomy.json",
 		"hubmap_hra_female": "res://data/external_atlas_catalog_female_hra.json",
 		"hra_v12_male": "res://data/external_atlas_catalog_hra_v12_male.json",
-		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json"
+		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json",
+		"visible_human_female_bones": "res://data/external_atlas_catalog_visible_human_female_bones.json"
 	}
 	if not catalog_paths.has(atlas_id):
 		model_status_changed.emit("No se reconoce el identificador del atlas externo.", false)
