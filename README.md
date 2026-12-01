@@ -64,7 +64,7 @@ Se incorporó un registro verificable de siete fuentes externas en `data/third_p
 - HuBMAP / Human Reference Atlas Female v1.5: atlas femenino con 866 mallas nombradas y verificadas frente al GLB de referencia; licencia CC BY 4.0. Veintidós registros fuente sin nombre/ID se excluyen expresamente.
 - Visible Human Female / Andreassen et al.: 76 músculos de cadera, muslo y pierna, CC BY 4.0. Se extraen de dos chunks publicados con hashes fijados y se convierten en un GLB de 76 nodos. Esta referencia muscular permanece separada: no está registrada al esqueleto BoneHub ni al HRA v1.2.
 
-El selector del visor permite elegir el modelo base, Z-Anatomy masculino, HuBMAP femenino, HRA v1.2 de ambos sexos y, en la rama de integración, cuatro atlas adicionales: 142 huesos masculinos BoneHub, 143 huesos femeninos BoneHub, 76 músculos femeninos del miembro inferior y 866 mallas femeninas HuBMAP/HRA v1.5. Los catálogos externos se pueden buscar y filtrar por sistema; cada estructura enlaza con el nombre del nodo 3D del modelo de origen. Los paquetes completos están incluidos en la instalación y se extraen localmente. El visor conserva los materiales originales de estos atlas y centra automáticamente el modelo.
+El selector del visor permite elegir el modelo base, Z-Anatomy masculino, HuBMAP femenino, HRA v1.2 de ambos sexos y, en la rama de integración, cuatro atlas adicionales: 142 huesos masculinos BoneHub, 143 huesos femeninos BoneHub, 76 músculos femeninos del miembro inferior y 866 mallas femeninas HuBMAP/HRA v1.5. Los catálogos externos se pueden buscar y filtrar por sistema; cada estructura enlaza con el nombre del nodo 3D del modelo de origen. La rama de integración prepara los paquetes offline; se incorporarán a la APK solo tras superar las pruebas Android. El visor conserva los materiales originales de estos atlas y centra automáticamente el modelo.
 
 Los paquetes completos están publicados también en la rama `atlas-model-assets` y se incluyen dentro de la APK para funcionamiento offline:
 - Z-Anatomy masculino: 3.478 estructuras, 13 GLB por sistema, paquete ZIP de aproximadamente 88,9 MB, CC BY-SA 4.0.
@@ -78,7 +78,7 @@ VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human 
 ## Última compilación Android validada
 
 - Ejecución de GitHub Actions: [#46292120548](https://github.com/Roxell44444/Atlas-de-Anatomia/actions/runs/46292120548), resultado **success**.
-- La validación confirmó que los cuatro atlas externos están empaquetados físicamente dentro del APK y se reconstruyen sin conexión.
+- En la APK anterior de `main`, la validación confirmó que los cuatro paquetes externos originales estaban empaquetados físicamente y se reconstruían sin conexión. Los cuatro atlas nuevos descritos arriba están pendientes de la nueva validación CI.
 - Z-Anatomy masculino: 3.478 estructuras, 13 GLB, 88.951.779 bytes.
 - HRA femenino anterior: 264 estructuras, 7 GLB, 26.262.344 bytes.
 - HRA CCF v1.2 masculino: 627 estructuras, 2 GLB, 87.600.783 bytes.
