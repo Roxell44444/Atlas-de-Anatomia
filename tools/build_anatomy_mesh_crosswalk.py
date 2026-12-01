@@ -195,8 +195,23 @@ def build() -> dict:
                     local_key, str(local_names.get("en", "")),
                     str(local_names.get("es", "")), str(local_names.get("la", "")),
                 ])
-                if local_side != external_side:
+                if local_side and local_side != external_side:
                     continue
+                if external_side and not local_side:
+                    # A non-lateralized local concept may represent both sides,
+                    # but only when the local catalog has no side-specific sibling.
+                    related = local_by_uberon.get(external_uberon, [])
+                    has_lateral_siblings = any(
+                        side_hint([
+                            str(candidate.get("key", "")),
+                            str((candidate.get("names", {}) or {}).get("en", "")),
+                            str((candidate.get("names", {}) or {}).get("la", "")),
+                        ])
+                        for candidate in related
+                        if str(candidate.get("key", "")) != local_key
+                    )
+                    if has_lateral_siblings:
+                        continue
                 filtered.append(local)
 
             if len(filtered) != 1:
