@@ -29,7 +29,7 @@ EXPECTED_SOURCE_ENTRIES = 888
 EXPECTED_SELECTABLE = 866
 EXPECTED_UNNAMED = 22
 ATLAS_ID = "hra_v15_female"
-MODEL_FILE = "hra_v15_female.gltf.glb"
+MODEL_FILE = "hra_v15_female.glb"
 RUNTIME = ROOT / "assets" / "external_atlases" / ATLAS_ID
 CATALOG = ROOT / "data" / "external_atlas_catalog_hra_v15_female.json"
 WORK = ROOT / "build" / "hra-v15-female"
@@ -152,7 +152,7 @@ def main() -> None:
     if len(matched) != EXPECTED_SELECTABLE:
         raise RuntimeError("No se validaron todos los nodos seleccionables.")
 
-    decoded_glb = RUNTIME / MODEL_FILE
+    decoded_glb = RUNTIME / MODEL_FILE.replace(".glb", ".godot.glb")
     # Preserve the upstream simplification and decode only meshopt/quantization.
     subprocess.run(
         [
