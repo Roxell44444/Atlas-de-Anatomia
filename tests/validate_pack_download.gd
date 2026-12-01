@@ -42,6 +42,12 @@ const PACKS := [
 		"catalog": "res://data/external_atlas_catalog_visible_human_male_bones.json",
 		"expected_structures": 142,
 		"expected_models": 1
+	},
+	{
+		"id": "hra_v15_female",
+		"catalog": "res://data/external_atlas_catalog_hra_v15_female.json",
+		"expected_structures": 866,
+		"expected_models": 1
 	}
 ]
 
