@@ -155,7 +155,13 @@ def main() -> None:
     decoded_glb = RUNTIME / MODEL_FILE
     # Preserve the upstream simplification and decode only meshopt/quantization.
     subprocess.run(
-        ["node", str(ROOT / "tools" / "decode_glb.mjs", source_glb, decoded_glb, "0")],
+        [
+            "node",
+            str(ROOT / "tools" / "decode_glb.mjs"),
+            str(source_glb),
+            str(decoded_glb),
+            "0",
+        ],
         cwd=ROOT,
         check=True,
     )
