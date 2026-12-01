@@ -46,6 +46,14 @@
 - Limitaciones publicadas: codo incompleto; falanges por dedo; cráneo con maxilar agrupados; sacro con cóccix; esternón indiviso; hioides, otros sesamoideos y cartílagos costales ausentes. Se muestran en la ficha de cada malla.
 - Se mantiene como atlas independiente de HRA y Open Anatomy porque los sujetos, coordenadas y cobertura no son iguales. No se superpone hasta realizar un registro espacial independiente.
 
+### 6. Visible Human Female — 76 músculos de cadera y miembro inferior
+
+- Publicación primaria: Andreassen et al. (2023), *Three Dimensional Lower Extremity Musculoskeletal Geometry of the Visible Human Female and Male*, Scientific Data 10, 34. DOI: https://doi.org/10.1038/s41597-022-01905-2. Licencia CC BY 4.0.
+- Se distribuyen 76 geometrías femeninas de músculos individuales de cadera, muslo y pierna, extraídas de los chunks `female-13.bin` y `female-14.bin` del atlas derivado Human-Atlas. La revisión, manifiesto y hashes se fijan en el script de compilación.
+- Se conservan 76 nodos independientes para selección. No se reutiliza el código de la aplicación Human-Atlas.
+- La fuente derivada documenta que estas mallas se registraron con transformaciones de escala, rotación y traslación sobre otro modelo femenino HRA v1.10. Por eso se mantienen como atlas independiente. No se afirman coincidencias espaciales con el esqueleto BoneHub ni con HRA v1.2.
+- Cobertura limitada: no incluye musculatura del miembro superior, tronco ni cuello. No debe mostrarse como musculatura femenina completa.
+
 ### Licencias de nomenclatura y ontología usadas por los catálogos
 
 - **Terminologia Anatomica 2 (TA2.csv): CC BY-SA 4.0.** El proyecto incorpora 7.298 términos con identificador, inglés, latín y español en `data/ta2_spanish_terms.json`. La equivalencia española se asigna por coincidencia exacta con el inglés o latín del término fuente; cuando no se encuentra, el atlas conserva el nombre latino/inglés y marca la traducción como pendiente. Las traducciones TA2 mantienen su atribución/licencia separada y no cambian la licencia de las mallas HRA.
@@ -70,15 +78,15 @@ Los paquetes preparados se publican en la rama `atlas-model-assets` del reposito
 - `packs/z_anatomy_male.zip` — 88.951.779 bytes, Z-Anatomy, CC BY-SA 4.0.
 - `packs/hubmap_hra_female.zip` — 26.262.344 bytes, Human Reference Atlas, CC BY 4.0.
 
-La APK integra cuatro paquetes de atlas anatómicos principales: Z-Anatomy masculino, HuBMAP/HRA femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. La nueva rama de integración añade un quinto paquete independiente para los 143 huesos femeninos Visible Human. La aplicación extrae los GLB preparados en `user://external_atlases/<atlas_id>/` al seleccionar cada atlas por primera vez y carga las escenas mediante `GLTFDocument`. La extracción y la carga posteriores no requieren internet. Cada ZIP conserva `NOTICE`, `LICENSE` y, para HRA v1.2, la tabla oficial ASCT+B usada para vincular estructuras y modelos.
+La APK validada anteriormente integra cuatro paquetes de atlas anatómicos principales: Z-Anatomy masculino, HuBMAP/HRA femenino anterior, HRA CCF v1.2 masculino y HRA CCF v1.2 femenino. La rama de integración añade dos paquetes femeninos independientes —143 huesos y 76 músculos—, que todavía deben superar CI antes de considerarse incluidos en una APK. La aplicación extrae los GLB preparados en `user://external_atlases/<atlas_id>/` al seleccionar cada atlas por primera vez y carga las escenas mediante `GLTFDocument`. La extracción y la carga posteriores no requieren internet. Cada ZIP conserva `NOTICE`, `LICENSE` y, para HRA v1.2, la tabla oficial ASCT+B usada para vincular estructuras y modelos.
 
 ## Estado
 
-El registro de fuentes y licencias está en `data/third_party_anatomy_sources.json`. CI verifica los hashes de los archivos originales, convierte y simplifica las mallas y comprueba los nodos de los atlas incluidos. La rama `visible-human-female-bones` incorpora el pipeline y las pruebas para 143 huesos femeninos; la importación y el empaquetado Android todavía deben pasar CI antes de declararse completados. VOXEL-MAN está identificado y su licencia documentada, pero la extracción de superficies y la alineación espacial siguen pendientes.
+El registro de fuentes y licencias está en `data/third_party_anatomy_sources.json`. CI verifica los hashes de los archivos originales, convierte y simplifica las mallas y comprueba los nodos de los atlas incluidos. La rama `visible-human-female-bones` incorpora dos pipelines y sus pruebas para 143 huesos y 76 músculos femeninos; la importación y el empaquetado Android todavía deben pasar CI antes de declararse completados. VOXEL-MAN está identificado y su licencia documentada, pero la extracción de superficies y la alineación espacial siguen pendientes.
 
 
 ## Correspondencia entre el catálogo local y los nodos 3D
 
-La CI crea un cruce separado entre las claves locales y los nodos reales de cada atlas externo. Cada correspondencia conserva el atlas de origen, la clave externa, el nodo, el archivo GLB y la licencia de la malla. El cruce solo acepta identidad UBERON coincidente o etiqueta inglesa/latina exacta con lateralidad y sexo concordantes. No se transfiere una licencia entre atlas: Z-Anatomy conserva CC BY-SA 4.0 y los paquetes HuBMAP/HRA y BoneHub conservan CC BY 4.0. Los sistemas de coordenadas permanecen separados.
+La CI crea un cruce separado entre las claves locales y los nodos reales de cada atlas externo. Cada correspondencia conserva el atlas de origen, la clave externa, el nodo, el archivo GLB y la licencia de la malla. El cruce solo acepta identidad UBERON coincidente o etiqueta inglesa/latina exacta con lateralidad y sexo concordantes. No se transfiere una licencia entre atlas: Z-Anatomy conserva CC BY-SA 4.0 y los paquetes HuBMAP/HRA, BoneHub y Visible Human Female Muscles conservan CC BY 4.0. Los sistemas de coordenadas permanecen separados.
 
 En la ficha local, las mallas externas verificadas se ofrecen como enlaces para abrir el atlas que contiene el nodo correspondiente. Las estructuras que todavía no tengan una correspondencia inequívoca se identifican como pendientes de malla y no reciben geometría sintética.
