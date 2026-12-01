@@ -709,6 +709,7 @@ func _set_mode(next_mode: String, save: bool) -> void:
 	atlas_dropdown.set_item_disabled(5, mode != "female")
 	atlas_dropdown.set_item_disabled(6, mode != "female")
 	atlas_dropdown.set_item_disabled(7, mode != "male")
+	atlas_dropdown.set_item_disabled(8, mode != "female")
 	if active_atlas_id in ["z_anatomy_male", "hra_v12_male", "visible_human_male_bones"] and mode != "male":
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
