@@ -30,6 +30,12 @@ const PACKS := [
 		"catalog": "res://data/external_atlas_catalog_visible_human_female_bones.json",
 		"expected_structures": 143,
 		"expected_models": 1
+	},
+	{
+		"id": "visible_human_female_lower_limb_muscles",
+		"catalog": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json",
+		"expected_structures": 76,
+		"expected_models": 1
 	}
 ]
 
