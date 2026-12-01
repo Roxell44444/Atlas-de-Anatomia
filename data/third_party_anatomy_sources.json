@@ -153,6 +153,23 @@
       "limitations": "Incomplete elbow region; grouped phalanges, cranium with maxilla, sacrum with coccyx, undivided sternum; hyoid, other sesamoids and costal cartilages absent. This is an individual-bone atlas, not a soft-tissue or complete all-systems female model."
     },
     {
+      "id": "visible_human_female_lower_limb_muscles",
+      "name": "Visible Human Female — músculos de cadera y miembro inferior",
+      "sex": "female",
+      "coverage": "76 mallas musculares individuales de cadera, muslo y pierna; referencia femenina independiente basada en el conjunto Visible Human Female",
+      "structures": 76,
+      "license": "CC BY 4.0",
+      "attribution": "Andreassen, T. E. et al. (2023), Scientific Data 10, 34, DOI 10.1038/s41597-022-01905-2, CC BY 4.0. Geometría redistribuida desde Human-Atlas by slorksmo, commit 5bb5713aab18d7fe9380c3339eb09f173491ea06, que documenta las conversiones y el registro de superficies en public/ATTRIBUTION.md. No se reutiliza código de la aplicación.",
+      "source_repository": "https://github.com/slorksmo/Human-Atlas",
+      "source_revision": "5bb5713aab18d7fe9380c3339eb09f173491ea06",
+      "source_manifest": "public/models/atlas-female.json",
+      "source_files": ["public/models/female-13.bin", "public/models/female-14.bin"],
+      "source_doi": "https://doi.org/10.1038/s41597-022-01905-2",
+      "status": "integration_pipeline_added; extracts exactly 76 female lower-limb muscle meshes from source manifest/chunks, preserving independent nodes and coordinate frame; Android validation pending",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Only hip, thigh and lower-leg muscles. No upper-limb, trunk or neck muscles. Source geometry had been fitted to a different female HRA v1.10 reference; remains a separate atlas and is not aligned to BoneHub female skeleton or HRA v1.2."
+    },
+    {
       "id": "voxel_man_sio",
       "name": "VOXEL-MAN — Segmented Internal Organs of the Visible Human Male",
       "sex": "male",
