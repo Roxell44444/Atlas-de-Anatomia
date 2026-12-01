@@ -963,6 +963,12 @@ func _update_external_detail(entry: Dictionary) -> void:
 	output += "[b]Atlas:[/b] " + _escape_bbcode(str(atlas_labels.get(active_atlas_id, active_atlas_id))) + "\n"
 	output += "[b]Clave:[/b] " + _escape_bbcode(str(entry.get("key", ""))) + "\n"
 	output += "[b]Nombre original (EN):[/b] " + _escape_bbcode(str(names.get("en", ""))) + "\n"
+	var source_description := str(entry.get("source_description", "")).strip_edges()
+	if not source_description.is_empty():
+		output += "\n[b]Descripción anatómica de la fuente[/b]\n" + _escape_bbcode(source_description) + "\n"
+	var fma_id := str(entry.get("fma_id", ""))
+	if not fma_id.is_empty():
+		output += "[b]Identificador FMA:[/b] " + _escape_bbcode(fma_id) + "\n"
 	output += "[b]Nodo 3D:[/b] " + _escape_bbcode(str(entry.get("external_node_name", ""))) + "\n"
 	var translation_status := str(entry.get("translation_status", "source_spanish"))
 	if translation_status in ["latin_or_english_fallback", "english_fallback"]:
