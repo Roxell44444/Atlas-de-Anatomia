@@ -195,6 +195,77 @@ def main() -> None:
         f"Se esperaban al menos 44 fichas profundas; hay {len(details) - 1}"
     )
 
+
+    required_muscular_and_sensory_fiches = {
+        "abdominal_muscles",
+        "back_muscles_l",
+        "back_muscles_r",
+        "calf_l",
+        "calf_r",
+        "chest_muscles_l",
+        "chest_muscles_r",
+        "deltoid_l",
+        "deltoid_r",
+        "diaphragm",
+        "foot_muscles_l",
+        "foot_muscles_r",
+        "forearm_muscles_l",
+        "forearm_muscles_r",
+        "gluteal_l",
+        "gluteal_r",
+        "hamstrings_l",
+        "hamstrings_r",
+        "hand_muscles_l",
+        "hand_muscles_r",
+        "iliopsoas_l",
+        "iliopsoas_r",
+        "adductors_l",
+        "adductors_r",
+        "intercostals_l",
+        "intercostals_r",
+        "neck_muscles_l",
+        "neck_muscles_r",
+        "quadriceps_l",
+        "quadriceps_r",
+        "rotator_cuff_l",
+        "rotator_cuff_r",
+        "shin_muscles_l",
+        "shin_muscles_r",
+        "shoulder_muscles_l",
+        "shoulder_muscles_r",
+        "trapezius_l",
+        "trapezius_r",
+        "upper_arm_muscles_l",
+        "upper_arm_muscles_r",
+        "biceps_brachii_l",
+        "biceps_brachii_r",
+        "triceps_brachii_l",
+        "triceps_brachii_r",
+        "gastrocnemius_l",
+        "gastrocnemius_r",
+        "soleus_l",
+        "soleus_r",
+        "sternocleidomastoid_l",
+        "sternocleidomastoid_r",
+        "eye_l",
+        "eye_r",
+        "retina",
+        "cornea",
+        "crystalline_lens",
+        "cochlea",
+        "vestibular_apparatus",
+        "olfactory_epithelium",
+        "taste_buds"
+    }
+    missing_muscular_and_sensory_fiches = required_muscular_and_sensory_fiches - set(details)
+    assert not missing_muscular_and_sensory_fiches, (
+        "Faltan fichas musculares o sensoriales: "
+        + ", ".join(sorted(missing_muscular_and_sensory_fiches))
+    )
+    assert len(details) - 1 >= 103, (
+        f"Se esperaban al menos 103 fichas profundas; hay {len(details) - 1}"
+    )
+
     metadata = details.get("_metadata", {})
     assert metadata.get("commercial_use_clearance_required") is True, (
         "El catálogo de fichas debe exigir revisión de licencia antes de distribución."
