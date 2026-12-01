@@ -129,9 +129,27 @@ def main() -> None:
     extras = set(localized_keys) - set(source_keys)
     for item in localized:
         if item["key"] in extras:
-            assert item.get("model_mapping_status") == "info_only_no_mesh", f"Extra debe declararse sin malla: {item['key']}"
-            assert item.get("content_status") == "planned_needs_research", f"Extra debe declarar contenido pendiente: {item['key']}"
-            assert item.get("review_status") == "nomenclature_seed_only", f"Extra debe indicar revisión de nomenclatura pendiente: {item['key']}"
+            assert item.get("model_mapping_status") == "info_only_no_mesh", (
+                f"Extra debe declararse sin malla 3D: {item['key']}"
+            )
+            detail = details.get(item["key"])
+            if detail:
+                assert item.get("content_status") == "reviewed_educational_sample", (
+                    f"Extra con ficha debe declararla como contenido revisado: {item['key']}"
+                )
+                assert item.get("review_status") == "educational_content_reviewed", (
+                    f"Extra con ficha debe separar revisión educativa de disponibilidad de malla: {item['key']}"
+                )
+                assert detail.get("review_status") == "approved_for_distribution", (
+                    f"Ficha informativa sin malla con revisión incompleta: {item['key']}"
+                )
+            else:
+                assert item.get("content_status") == "planned_needs_research", (
+                    f"Extra sin ficha debe declarar contenido pendiente: {item['key']}"
+                )
+                assert item.get("review_status") == "nomenclature_seed_only", (
+                    f"Extra sin ficha debe indicar que solo se revisó la nomenclatura: {item['key']}"
+                )
 
     expected_systems = {
         "integumentary", "skeletal", "muscular", "nervous", "endocrine",

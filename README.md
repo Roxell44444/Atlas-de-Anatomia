@@ -13,7 +13,7 @@ Atlas anatómico educativo e interactivo, Android primero, desarrollado con Godo
 - Filtros por sistema y controles de visibilidad de piel, esqueleto, músculos, órganos, vasos y nervios.
 - Índice local con 263 entradas: 147 entradas originales de Open Anatomy 3D y 116 entradas informativas adicionales sin malla 3D, con nombres en español e inglés, claves estables y cobertura organizada en 13 categorías de sistemas.
 - Panel de ficha y guardado local de modo/selección.
-- 249 fichas anatómicas profundas en español: 25 iniciales, 19 de la ampliación general, 50 musculares, 9 sensoriales, 68 cardiovasculares/urinarias/endocrinas/linfáticas/reproductivas y 78 nuevas nerviosas (12), esqueléticas (43), respiratorias (8) y digestivas (15). Cada ficha conserva fuente, edición, licencia CC BY 4.0 y atribución específica.
+- 249 fichas anatómicas profundas en español: 25 iniciales, 19 de la ampliación general, 50 musculares, 9 sensoriales, 68 cardiovasculares/urinarias/endocrinas/linfáticas/reproductivas y 78 nuevas nerviosas (12), esqueléticas (43), respiratorias (8) y digestivas (15). Cada ficha conserva fuente, edición, licencia CC BY 4.0 y atribución específica. De las 116 entradas informativas sin malla 3D independiente, 103 ya tienen ficha educativa profunda y 13 conservan contenido pendiente.
 - Tutor anatómico local que busca en los índices y consulta las fichas profundas guardadas en el dispositivo. No necesita internet para ese contenido. La generación de respuestas con Gemini sigue siendo una función online opcional.
 - Dedicatoria en Información: “para amorcito de parte de motito que te ama mucho”.
 

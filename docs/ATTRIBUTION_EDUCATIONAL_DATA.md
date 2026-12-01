@@ -121,3 +121,8 @@ Las 78 fichas nuevas son paráfrasis originales en español de las primeras edic
 - Capítulo 22.2, *The Lungs*: https://pressbooks.bccampus.ca/dcbiol11031109/chapter/22-2-the-lungs/
 
 La atribución digital requerida para reutilización parcial se conserva por separado en cada ficha. No se reutilizan figuras ni imágenes de los libros. Los recuentos por sistema se refieren a las entradas existentes en el índice local y no pretenden abarcar toda la anatomía humana. Una ficha educativa no constituye una malla 3D independiente.
+
+
+## Distinción entre revisión educativa y disponibilidad de geometría
+
+El catálogo separa dos estados diferentes: si una entrada tiene una ficha educativa revisada y si existe una malla 3D independiente. Una estructura con ficha, pero sin malla, se conserva como entrada informativa seleccionable en el índice y no se presenta como geometría 3D. Las entradas sin ficha mantienen el estado de investigación pendiente. El validador comprueba ambos estados por separado para evitar que la ampliación textual se interprete como una nueva malla.

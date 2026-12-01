@@ -3217,7 +3217,14 @@
     "content_origin": "original_spanish_paraphrase",
     "review_status": "approved_for_distribution",
     "review_scope": "Paráfrasis anatómica educativa en español contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
-    "related_structures": []
+    "related_structures": [
+      "intercostals_l",
+      "intercostals_r",
+      "lung_l",
+      "lung_r",
+      "pleura",
+      "respiratory_mucosa"
+    ]
   },
   "foot_muscles_l": {
     "id": "foot_muscles_l",
@@ -8730,7 +8737,12 @@
         ]
       }
     ],
-    "related_structures": [],
+    "related_structures": [
+      "bladder",
+      "prostate",
+      "penis",
+      "scrotum"
+    ],
     "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
     "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
     "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
@@ -8781,7 +8793,12 @@
         ]
       }
     ],
-    "related_structures": [],
+    "related_structures": [
+      "bladder",
+      "vagina",
+      "vulva",
+      "cervix"
+    ],
     "source_title": "Douglas College Human Anatomy & Physiology II (4th ed.) — Unit 10: The Urinary System",
     "source_url": "https://pressbooks.bccampus.ca/dcbiol120312094thed/chapter/unit-10-the-urinary-system/",
     "source_edition": "Douglas College Human Anatomy & Physiology II (4th ed.)",
