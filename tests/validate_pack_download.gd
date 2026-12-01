@@ -1,6 +1,6 @@
 extends SceneTree
 
-# Verifica los cuatro paquetes offline y la correspondencia entre los nodos
+# Verifica los paquetes offline y la correspondencia entre los nodos
 # del índice de estructuras y las mallas reales de cada GLB.
 const PACKS := [
 	{
