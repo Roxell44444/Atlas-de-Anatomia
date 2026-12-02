@@ -1,11 +1,42 @@
 extends SceneTree
 
 const CatalogScript = preload("res://scripts/anatomy_catalog.gd")
+const AtlasRegistry = preload("res://scripts/anatomy_atlas_registry.gd")
 
 func _initialize() -> void:
 	call_deferred("_run_validation")
 
 func _run_validation() -> void:
+	# Enforce the sex-specific atlas selector: male references cannot be
+	# opened from female mode and female references cannot be opened from male.
+	var atlas_mode_cases := [
+		{"id": "z_anatomy_male", "sex": "male"},
+		{"id": "visible_human_male_bones", "sex": "male"},
+		{"id": "hra_v12_male", "sex": "male"},
+		{"id": "hubmap_hra_female", "sex": "female"},
+		{"id": "hra_v12_female", "sex": "female"},
+		{"id": "visible_human_female_bones", "sex": "female"},
+		{"id": "visible_human_female_lower_limb_muscles", "sex": "female"},
+		{"id": "hra_v15_female", "sex": "female"}
+	]
+	for atlas_case in atlas_mode_cases:
+		var atlas_id := str(atlas_case["id"])
+		var required_mode := str(atlas_case["sex"])
+		var opposite_mode := "female" if required_mode == "male" else "male"
+		if not AtlasRegistry.is_compatible_with_mode(atlas_id, required_mode):
+			push_error("FALLO: atlas incompatible con su modo anatómico: " + atlas_id)
+			quit(1)
+			return
+		if AtlasRegistry.is_compatible_with_mode(atlas_id, opposite_mode):
+			push_error("FALLO: el atlas " + atlas_id + " se puede abrir en modo " + opposite_mode)
+			quit(1)
+			return
+	if not AtlasRegistry.is_compatible_with_mode("base", "male") or not AtlasRegistry.is_compatible_with_mode("base", "female"):
+		push_error("FALLO: el modelo anatómico base debe admitir ambos modos.")
+		quit(1)
+		return
+	print("OK selector: los 8 atlas externos respetan el modo anatómico masculino/femenino.")
+
 	var catalog = CatalogScript.new()
 	if not catalog.load_all():
 		push_error("FALLO: el catálogo local no se pudo cargar.")
