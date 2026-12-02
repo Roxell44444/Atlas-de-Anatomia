@@ -12,6 +12,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import urllib.request
 import zipfile
 from collections import Counter
@@ -105,8 +106,12 @@ def main() -> None:
         raise RuntimeError(f"Tamaño del modelo HRA v1.5 inesperado: {len(model_raw)} bytes.")
     if git_blob_sha1(model_raw) != MODEL_GIT_SHA1:
         raise RuntimeError("El hash Git blob del modelo HRA v1.5 no coincide con la revisión fijada.")
-    source_glb = WORK / "female-atlas-source.glb"
-    source_glb.write_bytes(model_raw)
+    # Keep the upstream compressed source outside the Godot project tree.
+    # Otherwise Godot's editor importer scans it and emits unsupported-extension
+    # errors even though the decoded runtime GLB is valid.
+    with tempfile.TemporaryDirectory(prefix="atlas-hra-v15-") as temp_dir:
+        source_glb = Path(temp_dir) / "female-atlas-source.glb"
+        source_glb.write_bytes(model_raw)
 
     catalog_raw = fetch(f"{BASE_URL}/{CATALOG_PATH}")
     if git_blob_sha1(catalog_raw) != CATALOG_GIT_SHA1:
@@ -202,7 +207,7 @@ def main() -> None:
         })
 
     with zipfile.ZipFile(PACK, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
-        archive.write(decoded_glb, arcname=MODEL_FILE)
+        archive.write(decoded_glb, arcname=MODEL_FILE.replace(".glb", ".godot.glb"))
         archive.writestr(
             "NOTICE",
             ATTRIBUTION + "\n\n"
