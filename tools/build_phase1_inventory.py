@@ -41,6 +41,7 @@ def main() -> None:
     expected_base_meshes = {"male": 128, "female": 133}
     sex_report = {}
     system_report = {}
+    crosswalk = read_json(DATA / "anatomy_mesh_crosswalk.json")
     for sex in ("male", "female"):
         rows = [
             row for row in localized
@@ -56,8 +57,14 @@ def main() -> None:
         info_only = [row for row in rows if row.get("model_mapping_status") == "info_only_no_mesh"]
         anchors = [row for row in rows if row.get("model_mapping_status") == "anchor_only_no_independent_mesh"]
         fiche_rows = [row for row in rows if row["key"] in detail_keys]
+        verified = crosswalk.get("coverage", {}).get(sex, {})
+        mapped = sum(1 for item in verified.values() if item.get("status") == "mapped")
+        unmapped = sum(1 for item in verified.values() if item.get("status") == "not_mapped")
         assert len(source_mesh_rows) == expected_base_meshes[sex], (
             f"Conteo base {sex}: {len(source_mesh_rows)}; esperado {expected_base_meshes[sex]}"
+        )
+        assert mapped + unmapped == len(verified) and len(verified) > 0, (
+            f"Cobertura externa no verificable para {sex}"
         )
         sex_report[sex] = {
             "catalog_entries_in_scope": len(rows),
@@ -66,9 +73,32 @@ def main() -> None:
             "anatomical_anchors_without_independent_mesh": len(anchors),
             "deep_fiches_linked_by_local_key": len(fiche_rows),
             "catalog_entries_without_deep_fiche": len(rows) - len(fiche_rows),
+            "structures_with_verified_external_mesh": mapped,
+            "structures_without_verified_external_mesh": unmapped,
+            "external_mesh_coverage_percent": round(100 * mapped / max(1, len(verified)), 1),
         }
-        counts = Counter(str(row.get("atlas_system_id", row.get("system", "unclassified"))) for row in rows)
-        system_report[sex] = dict(sorted(counts.items()))
+        by_system = {}
+        for row in rows:
+            system = str(row.get("atlas_system_id", row.get("system", "unclassified")))
+            group = by_system.setdefault(system, {
+                "catalog_entries": 0,
+                "base_meshes": 0,
+                "information_only": 0,
+                "anchors_without_mesh": 0,
+                "deep_fiches": 0,
+            })
+            group["catalog_entries"] += 1
+            if row["key"] in source_keys and row.get("model_mapping_status") not in {
+                "info_only_no_mesh", "anchor_only_no_independent_mesh"
+            }:
+                group["base_meshes"] += 1
+            if row.get("model_mapping_status") == "info_only_no_mesh":
+                group["information_only"] += 1
+            if row.get("model_mapping_status") == "anchor_only_no_independent_mesh":
+                group["anchors_without_mesh"] += 1
+            if row["key"] in detail_keys:
+                group["deep_fiches"] += 1
+        system_report[sex] = dict(sorted(by_system.items()))
 
     atlas_report = {}
     for atlas_id, filename in ATLAS_FILES.items():
@@ -155,6 +185,9 @@ def main() -> None:
         ("Puntos de referencia sin malla propia", "anatomical_anchors_without_independent_mesh"),
         ("Fichas profundas vinculadas por clave", "deep_fiches_linked_by_local_key"),
         ("Entradas sin ficha profunda", "catalog_entries_without_deep_fiche"),
+        ("Estructuras con malla externa verificada", "structures_with_verified_external_mesh"),
+        ("Estructuras sin malla externa verificada", "structures_without_verified_external_mesh"),
+        ("Cobertura externa verificada (%)", "external_mesh_coverage_percent"),
     ]
     for label, key in fields:
         lines.append(f"| {label} | {sex_report['male'][key]} | {sex_report['female'][key]} |")
@@ -162,12 +195,18 @@ def main() -> None:
         "",
         "## Catálogos por sistema",
         "",
-        "| Sistema | Masculino | Femenino |",
-        "|---|---:|---:|",
+        "| Sistema | Sexo | Entradas | Mallas base | Informativas | Anclas | Fichas profundas |",
+        "|---|---|---:|---:|---:|---:|---:|",
     ]
     all_systems = sorted(set(system_report["male"]) | set(system_report["female"]))
     for system in all_systems:
-        lines.append(f"| {system} | {system_report['male'].get(system, 0)} | {system_report['female'].get(system, 0)} |")
+        for sex in ("male", "female"):
+            group = system_report[sex].get(system, {})
+            lines.append(
+                f"| {system} | {sex} | {group.get('catalog_entries', 0)} | "
+                f"{group.get('base_meshes', 0)} | {group.get('information_only', 0)} | "
+                f"{group.get('anchors_without_mesh', 0)} | {group.get('deep_fiches', 0)} |"
+            )
     lines += [
         "",
         "## Atlas externos independientes",
