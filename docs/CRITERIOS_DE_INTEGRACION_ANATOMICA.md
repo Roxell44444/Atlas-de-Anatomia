@@ -33,6 +33,15 @@ Aumentar la cobertura sin presentar geometrías de sujetos distintos como si fue
 - La documentación también describe el uso de huesos procedentes del sujeto masculino para cubrir regiones ausentes en la referencia femenina, además de músculos de miembro inferior de una fuente femenina distinta.
 - Decisión: no fusionar esas piezas con el cuerpo femenino principal. Podrían evaluarse como atlas compuesto independiente, pero las piezas prestadas deben conservar una etiqueta de procedencia inequívoca.
 
+
+### HuBMAP / HRA Female v1.10 (candidato de actualización)
+
+- DOI declarado para la versión: `10.48539/HBM637.DWBM.744`; licencia indicada: CC BY 4.0.
+- La biblioteca Ana3D describe 1.166 estructuras y enumera órganos, vasos, nervios y parte del esqueleto. La documentación de otros visores que redistribuyen v1.10 informa recuentos distintos de nodos nombrados (por ejemplo, 875), por lo que **no se deben tratar 1.166, 888 y 875 como recuentos equivalentes** sin reconciliar sus catálogos, conceptos compuestos y nodos GLB.
+- La descripción del conjunto señala que es un conjunto de órganos de referencia, no un cuerpo completo: faltan la mayoría de huesos y músculos. Por tanto, no sustituye a los atlas de huesos/músculos femeninos ni completa por sí solo el modelo femenino.
+- Fuente GLB oficial anunciada: `https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/assets/3d-vh-f-united.glb`.
+- Decisión: **candidato para evaluación, no integrado**. Antes de aceptarlo hay que fijar versión y hashes, descargar el GLB oficial, contar nodos con geometría, contrastar cada identificador del catálogo con el nodo real, verificar licencia/atribución y comprobar que sus coordenadas no se mezclen con otros atlas. También hay que comparar su cobertura con v1.5 para evitar duplicar paquetes sin beneficio real.
+
 ## Política de aceptación
 
 Un candidato solo pasa a integración cuando se cumplen todas estas condiciones:
