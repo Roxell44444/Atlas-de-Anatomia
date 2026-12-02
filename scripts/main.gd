@@ -2,6 +2,7 @@ extends Control
 
 const AnatomyCatalogScript = preload("res://scripts/anatomy_catalog.gd")
 const AnatomyViewerScript = preload("res://scripts/anatomy_viewer.gd")
+const AnatomyAtlasRegistry = preload("res://scripts/anatomy_atlas_registry.gd")
 const SAVE_PATH := "user://atlas_progress.cfg"
 const TUTOR_BACKEND_URL := ""
 const DEPTH_STEPS := [
@@ -531,7 +532,7 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		_apply_depth_step(0)
 		_refresh_list()
 		return
-	if (atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male") or (atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones", "visible_human_female_lower_limb_muscles", "hra_v15_female"] and mode != "female"):
+	if not AnatomyAtlasRegistry.is_compatible_with_mode(atlas_id, mode):
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 		_populate_system_filter()
