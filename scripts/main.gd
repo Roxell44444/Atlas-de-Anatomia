@@ -1011,34 +1011,26 @@ func _update_external_detail(entry: Dictionary) -> void:
 	if not source_sha.is_empty():
 		output += "\n[b]SHA-256 verificado:[/b] " + _escape_bbcode(source_sha)
 	var local_detail_key := str(entry.get("base_detail_key", ""))
-	if not local_detail_key.is_empty() and catalog != null:
+	if local_detail_key.is_empty():
+		local_detail_key = str(entry.get("key", ""))
+	if catalog != null and not local_detail_key.is_empty():
 		var local_entry: Dictionary = catalog.get_entry(local_detail_key)
 		var local_detail: Dictionary = catalog.get_detail(local_detail_key)
-		if not local_entry.is_empty() and not local_detail.is_empty():
-			output += "\n\n[color=#79d6ad][b]Ficha anatómica local vinculada por correspondencia verificada[/b][/color]"
-			output += "\n[b]Nombre local:[/b] " + _escape_bbcode(catalog.get_name(local_entry))
+		if not local_detail.is_empty():
+			output += "\n\n[color=#79d6ad][b]Ficha anatómica ampliada[/b][/color]"
+			if not local_entry.is_empty():
+				output += "\n[b]Nombre local:[/b] " + _escape_bbcode(catalog.get_name(local_entry))
 			output += "\n[b]Descripción[/b]\n" + _escape_bbcode(str(local_detail.get("description", "")))
 			for section in local_detail.get("sections", []):
 				output += "\n\n[b]" + _escape_bbcode(str(section.get("title", ""))) + "[/b]\n"
 				for line in section.get("items", []):
 					output += "• " + _escape_bbcode(str(line)) + "\n"
 			output += "\n[color=#91a7c3]Fuente de la ficha: " + _escape_bbcode(str(local_detail.get("source_title", ""))) + "[/color]"
+		else:
+			output += "\n\n[color=#e6bd76]La ficha anatómica profunda de esta estructura todavía necesita documentación específica y revisión.[/color]"
 	output += "\n[b]Atribución de modelos y mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
 	if translation_status == "ta2_cc_by_sa_4_0":
 		output += "\n[b]Atribución de la nomenclatura TA2:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_attribution", "Z-Anatomy Terminologia Anatomica 2 (TA2.csv), CC BY-SA 4.0.")))
-	var local_detail_key := str(entry.get("base_detail_key", ""))
-	if local_detail_key.is_empty():
-		local_detail_key = str(entry.get("key", ""))
-	var local_detail := catalog.get_detail(local_detail_key)
-	if not local_detail.is_empty():
-		output += "\n\n[b]Ficha anatómica ampliada[/b]\n"
-		output += _escape_bbcode(str(local_detail.get("description", "")))
-		for section in local_detail.get("sections", []):
-			output += "\n\n[b]" + _escape_bbcode(str(section.get("title", ""))) + "[/b]\n"
-			for line in section.get("items", []):
-				output += "• " + _escape_bbcode(str(line)) + "\n"
-	else:
-		output += "\n\n[color=#e6bd76]La ficha anatómica profunda de esta estructura todavía necesita documentación específica y revisión. La jerarquía y nomenclatura sí están disponibles offline.[/color]"
 	var ontology_record := _get_ontology_record(str(entry.get("key", "")))
 	output += _ontology_detail_text(ontology_record)
 	details.clear()
