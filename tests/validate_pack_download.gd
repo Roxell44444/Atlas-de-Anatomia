@@ -85,12 +85,32 @@ func _run() -> void:
 			return
 
 		var expected_files: Dictionary = {}
+		var seen_structure_keys: Dictionary = {}
+		var seen_nodes_by_file: Dictionary = {}
 		for entry in structures:
+			var structure_key := str(entry.get("key", "")).strip_edges()
+			var node_name := str(entry.get("node_name", "")).strip_edges()
 			var filename := str(entry.get("mesh_file", "")).replace(".glb", ".godot.glb")
+			if structure_key.is_empty() or node_name.is_empty():
+				push_error("FALLO: estructura sin clave o nombre de nodo 3D en " + pack_id)
+				quit(1)
+				return
+			if seen_structure_keys.has(structure_key):
+				push_error("FALLO: clave anatómica duplicada " + structure_key + " en " + pack_id)
+				quit(1)
+				return
+			seen_structure_keys[structure_key] = true
 			if filename.is_empty() or filename == ".godot.glb":
 				push_error("FALLO: estructura sin archivo GLB en " + pack_id)
 				quit(1)
+			var normalized_node := _normalize_node_name(node_name)
+			var nodes_for_file: Dictionary = seen_nodes_by_file.get(filename, {})
+			if nodes_for_file.has(normalized_node):
+				push_error("FALLO: dos estructuras apuntan al mismo nodo GLB " + node_name + " en " + filename)
+				quit(1)
 				return
+			nodes_for_file[normalized_node] = true
+			seen_nodes_by_file[filename] = nodes_for_file
 			expected_files[filename] = true
 
 		var models_metadata: Array = parsed.get("models", [])
