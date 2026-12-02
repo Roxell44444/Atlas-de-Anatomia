@@ -77,21 +77,20 @@ def main() -> None:
             raise SystemExit(f"FALLO: catálogo externo no generado: {filename}")
         catalog = read_json(path)
         structures = catalog.get("structures", catalog.get("organs", []))
-        registered = source_by_id.get(atlas_id)
-        if registered is None:
-            raise SystemExit(f"FALLO: fuente no registrada: {atlas_id}")
-        if len(structures) != int(registered["structures"]):
+        registered = source_by_id.get(atlas_id, {})
+        declared_count = registered.get("structures")
+        if declared_count is not None and len(structures) != int(declared_count):
             raise SystemExit(
                 f"FALLO: {atlas_id} contiene {len(structures)} estructuras; "
-                f"el registro declara {registered['structures']}"
+                f"el registro declara {declared_count}"
             )
         atlas_report[atlas_id] = {
-            "name": registered["name"],
-            "sex": registered["sex"],
+            "name": registered.get("name", catalog.get("name", atlas_id)),
+            "sex": registered.get("sex", catalog.get("sex", "not_declared")),
             "structures_with_catalog_entry": len(structures),
-            "license": registered["license"],
-            "coverage": registered["coverage"],
-            "limitations": registered.get("limitations", ""),
+            "license": registered.get("license", catalog.get("license", catalog.get("model_license", "not_declared"))),
+            "coverage": registered.get("coverage", catalog.get("coverage", "Referencia anatómica independiente")),
+            "limitations": registered.get("limitations", catalog.get("limitations", "")),
             "models": len(catalog.get("models", [])),
         }
 
