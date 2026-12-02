@@ -682,7 +682,8 @@ func _external_atlas_label(atlas_id: String) -> String:
 		"hra_v12_female": "HRA v1.2 femenino",
 		"visible_human_female_bones": "Visible Human femenino · huesos individuales",
 		"visible_human_female_lower_limb_muscles": "Visible Human femenino · músculos de miembro inferior",
-		"visible_human_male_bones": "Visible Human masculino · huesos individuales"
+		"visible_human_male_bones": "Visible Human masculino · huesos individuales",
+		"hra_v15_female": "HuBMAP / HRA v1.5 femenino · 866 mallas nombradas"
 	}
 	return str(labels.get(atlas_id, atlas_id))
 
