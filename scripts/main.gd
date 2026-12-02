@@ -706,18 +706,13 @@ func _set_mode(next_mode: String, save: bool) -> void:
 	mode = next_mode
 	male_button.text = "✓ Masculino" if mode == "male" else "Masculino"
 	female_button.text = "✓ Femenino" if mode == "female" else "Femenino"
-	atlas_dropdown.set_item_disabled(1, mode != "male")
-	atlas_dropdown.set_item_disabled(2, mode != "female")
-	atlas_dropdown.set_item_disabled(3, mode != "male")
-	atlas_dropdown.set_item_disabled(4, mode != "female")
-	atlas_dropdown.set_item_disabled(5, mode != "female")
-	atlas_dropdown.set_item_disabled(6, mode != "female")
-	atlas_dropdown.set_item_disabled(7, mode != "male")
-	atlas_dropdown.set_item_disabled(8, mode != "female")
-	if active_atlas_id in ["z_anatomy_male", "hra_v12_male", "visible_human_male_bones"] and mode != "male":
-		active_atlas_id = "base"
-		atlas_dropdown.select(0)
-	if active_atlas_id in ["hubmap_hra_female", "hra_v12_female", "visible_human_female_bones", "visible_human_female_lower_limb_muscles", "hra_v15_female"] and mode != "female":
+	for item_index in range(atlas_dropdown.item_count):
+		var item_atlas_id := str(atlas_dropdown.get_item_metadata(item_index))
+		atlas_dropdown.set_item_disabled(
+			item_index,
+			not AnatomyAtlasRegistry.is_compatible_with_mode(item_atlas_id, mode)
+		)
+	if not AnatomyAtlasRegistry.is_compatible_with_mode(active_atlas_id, mode):
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 	if viewer != null:
