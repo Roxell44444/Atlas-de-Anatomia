@@ -1,6 +1,4 @@
 extends RefCounted
-class_name AnatomyAtlasRegistry
-
 # A reference atlas may only be opened with the matching anatomical sex mode.
 # Independent reference subjects remain separate; this does not imply that
 # their geometry is merged into the base male/female body model.
