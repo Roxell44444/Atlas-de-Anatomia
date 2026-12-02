@@ -991,12 +991,6 @@ func _update_external_detail(entry: Dictionary) -> void:
 	output += "[b]Licencia de la tabla de mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("mapping_license", external_catalog.get("license", "")))) + "\n"
 	if not str(external_catalog.get("terminology_license", "")).is_empty():
 		output += "[b]Licencia de la nomenclatura española:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_license", ""))) + "\n"
-	var ontology_atlases: Dictionary = ontology_enrichment.get("atlas_records", {})
-	var source_records: Dictionary = ontology_atlases.get(active_atlas_id, {})
-	var ontology_record: Dictionary = source_records.get(str(entry.get("key", "")), {})
-	var ontology_definition := str(ontology_record.get("definition_en", ""))
-	if not ontology_definition.is_empty():
-		output += "\n\n[b]Definición anatómica de referencia (inglés):[/b]\n" + _escape_bbcode(ontology_definition)
 	var limitations := str(entry.get("limitations", ""))
 	if not limitations.is_empty():
 		output += "\n\n[color=#e6bd76][b]Limitaciones documentadas de esta fuente:[/b][/color]\n" + _escape_bbcode(limitations)
