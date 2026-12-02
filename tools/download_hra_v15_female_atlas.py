@@ -109,9 +109,8 @@ def main() -> None:
     # Keep the upstream compressed source outside the Godot project tree.
     # Otherwise Godot's editor importer scans it and emits unsupported-extension
     # errors even though the decoded runtime GLB is valid.
-    with tempfile.TemporaryDirectory(prefix="atlas-hra-v15-") as temp_dir:
-        source_glb = Path(temp_dir) / "female-atlas-source.glb"
-        source_glb.write_bytes(model_raw)
+    source_glb = Path(tempfile.gettempdir()) / f"atlas-hra-v15-{MODEL_GIT_SHA1}.glb"
+    source_glb.write_bytes(model_raw)
 
     catalog_raw = fetch(f"{BASE_URL}/{CATALOG_PATH}")
     if git_blob_sha1(catalog_raw) != CATALOG_GIT_SHA1:
@@ -171,6 +170,7 @@ def main() -> None:
         check=True,
     )
     decoded_nodes = read_glb_json(decoded_glb)
+    source_glb.unlink(missing_ok=True)
     decoded_names = {
         str(node.get("name", "")).strip()
         for node in decoded_nodes.get("nodes", [])
