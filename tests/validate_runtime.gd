@@ -1,5 +1,7 @@
 extends SceneTree
 
+const MainScript = preload("res://scripts/main.gd")
+
 const CatalogScript = preload("res://scripts/anatomy_catalog.gd")
 const AtlasRegistry = preload("res://scripts/anatomy_atlas_registry.gd")
 
