@@ -71,6 +71,9 @@ jobs:
       - name: Validate local-to-3D anatomy mesh crosswalk
         run: python tools/validate_anatomy_mesh_crosswalk.py
 
+      - name: Build Phase 1 anatomy coverage inventory
+        run: python tools/build_phase1_inventory.py
+
       - name: Download and verify licensed male and female GLB models
         run: python tools/download_anatomy_models.py
 
@@ -183,6 +186,16 @@ jobs:
 
       - name: Verify offline atlas archives are inside the exported APK
         run: python tools/validate_apk_offline_assets.py build/atlas-anatomia-debug.apk
+
+      - name: Upload Phase 1 anatomy inventory report
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase1-anatomy-inventory
+          path: |
+            data/phase1_anatomy_inventory.json
+            docs/INVENTARIO_ANATOMICO_FASE1.md
+          if-no-files-found: error
+          retention-days: 30
 
       - name: Upload Android APK
         uses: actions/upload-artifact@v4
