@@ -38,6 +38,44 @@ def main() -> None:
     detail_keys = set(details) - {"_metadata"}
     local_rows = {str(row["key"]): row for row in localized}
 
+    # Freeze the currently audited baseline so a source/catalog change cannot
+    # silently make the published coverage report look healthier or worse.
+    expected_counts = {
+        "source_catalog": 147,
+        "localized_catalog": 263,
+        "deep_fiches": 249,
+        "information_only": 116,
+        "information_only_with_fiche": 103,
+        "information_only_pending_fiche": 13,
+        "catalog_without_fiche": 14,
+    }
+    info_only_keys = {
+        str(row["key"]) for row in localized
+        if row.get("model_mapping_status") == "info_only_no_mesh"
+    }
+    missing_fiche_keys = set(local_rows) - detail_keys
+    info_only_with_fiche = info_only_keys & detail_keys
+    info_only_pending = info_only_keys - detail_keys
+    observed_counts = {
+        "source_catalog": len(source),
+        "localized_catalog": len(localized),
+        "deep_fiches": len(detail_keys),
+        "information_only": len(info_only_keys),
+        "information_only_with_fiche": len(info_only_with_fiche),
+        "information_only_pending_fiche": len(info_only_pending),
+        "catalog_without_fiche": len(missing_fiche_keys),
+    }
+    if observed_counts != expected_counts:
+        raise SystemExit(
+            "FALLO: cambió la cobertura auditada del catálogo/fichas. "
+            f"Esperado={expected_counts}; observado={observed_counts}"
+        )
+    if not info_only_pending <= missing_fiche_keys or len(missing_fiche_keys - info_only_pending) != 1:
+        raise SystemExit(
+            "FALLO: la distribución de las 14 fichas pendientes cambió; "
+            "se esperaban 13 entradas informativas y 1 entrada de la fuente base."
+        )
+
     expected_base_meshes = {"male": 128, "female": 133}
     sex_report = {}
     system_report = {}
