@@ -155,6 +155,23 @@ def main() -> None:
     assert len(source_keys) == len(set(source_keys)), "Claves repetidas en catálogo fuente"
     assert len(localized_keys) == len(set(localized_keys)), "Claves repetidas en catálogo ES"
     assert set(source_keys).issubset(set(localized_keys)), "Faltan claves de la fuente en el catálogo español"
+    catalog_keys = set(localized_keys)
+    detail_keys = set(details) - {"_metadata"}
+    orphan_detail_keys = detail_keys - catalog_keys
+    assert not orphan_detail_keys, (
+        "Hay fichas anatómicas sin una estructura correspondiente en el catálogo: "
+        + ", ".join(sorted(orphan_detail_keys))
+    )
+    assert all(str(key).strip() for key in detail_keys), "Hay fichas con claves vacías"
+    assert len(detail_keys) >= 249, (
+        f"Se esperaba conservar al menos 249 fichas anatómicas profundas; hay {len(detail_keys)}"
+    )
+    catalog_by_key = {str(item["key"]): item for item in localized}
+    for detail_key in detail_keys:
+        scoped_sex = str(catalog_by_key[detail_key].get("sex", "both"))
+        assert scoped_sex in {"both", "male", "female"}, (
+            f"Ámbito sexual no válido para la ficha {detail_key}: {scoped_sex}"
+        )
     extras = set(localized_keys) - set(source_keys)
     for item in localized:
         if item["key"] in extras:
