@@ -86,7 +86,9 @@ func _run() -> void:
 
 		var expected_files: Dictionary = {}
 		var seen_structure_keys: Dictionary = {}
-		var seen_nodes_by_file: Dictionary = {}
+		# Runtime indexes external GLTF nodes by normalized name across the
+		# whole atlas, so names must be unique across all model files in a pack.
+		var seen_runtime_node_names: Dictionary = {}
 		for entry in structures:
 			var structure_key := str(entry.get("key", "")).strip_edges()
 			var node_name := str(entry.get("node_name", "")).strip_edges()
@@ -104,13 +106,11 @@ func _run() -> void:
 				push_error("FALLO: estructura sin archivo GLB en " + pack_id)
 				quit(1)
 			var normalized_node := _normalize_node_name(node_name)
-			var nodes_for_file: Dictionary = seen_nodes_by_file.get(filename, {})
-			if nodes_for_file.has(normalized_node):
-				push_error("FALLO: dos estructuras apuntan al mismo nodo GLB " + node_name + " en " + filename)
+			if seen_runtime_node_names.has(normalized_node):
+				push_error("FALLO: nombre de nodo GLB duplicado en el atlas: " + node_name + " (" + filename + ")")
 				quit(1)
 				return
-			nodes_for_file[normalized_node] = true
-			seen_nodes_by_file[filename] = nodes_for_file
+			seen_runtime_node_names[normalized_node] = filename
 			expected_files[filename] = true
 
 		var models_metadata: Array = parsed.get("models", [])
