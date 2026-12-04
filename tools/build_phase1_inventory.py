@@ -43,11 +43,11 @@ def main() -> None:
     expected_counts = {
         "source_catalog": 147,
         "localized_catalog": 263,
-        "deep_fiches": 262,
+        "deep_fiches": 263,
         "information_only": 116,
         "information_only_with_fiche": 116,
         "information_only_pending_fiche": 0,
-        "catalog_without_fiche": 14,
+        "catalog_without_fiche": 0,
     }
     info_only_keys = {
         str(row["key"]) for row in localized
@@ -70,10 +70,10 @@ def main() -> None:
             "FALLO: cambió la cobertura auditada del catálogo/fichas. "
             f"Esperado={expected_counts}; observado={observed_counts}"
         )
-    if not info_only_pending <= missing_fiche_keys or len(missing_fiche_keys - info_only_pending) != 1:
+    if info_only_pending or missing_fiche_keys:
         raise SystemExit(
-            "FALLO: la distribución de las 14 fichas pendientes cambió; "
-            "se esperaban 13 entradas informativas y 1 entrada de la fuente base."
+            "FALLO: el catálogo debe tener ficha profunda para cada entrada; "
+            f"pendientes informativas={sorted(info_only_pending)}, pendientes totales={sorted(missing_fiche_keys)}"
         )
 
     expected_base_meshes = {"male": 128, "female": 133}
