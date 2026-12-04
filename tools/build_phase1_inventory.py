@@ -43,10 +43,10 @@ def main() -> None:
     expected_counts = {
         "source_catalog": 147,
         "localized_catalog": 263,
-        "deep_fiches": 249,
+        "deep_fiches": 262,
         "information_only": 116,
-        "information_only_with_fiche": 103,
-        "information_only_pending_fiche": 13,
+        "information_only_with_fiche": 116,
+        "information_only_pending_fiche": 0,
         "catalog_without_fiche": 14,
     }
     info_only_keys = {
