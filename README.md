@@ -110,7 +110,7 @@ VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human 
 - Los catálogos externos usan TA2 solo cuando hay una equivalencia exacta; si no existe, muestran el término latino o inglés de origen y marcan la traducción española como pendiente.
 - La construcción UBERON genera un índice offline de definiciones originales en inglés, identificadores y relaciones jerárquicas, con licencia CC BY 3.0. Estas relaciones ontológicas no se presentan como inserciones, irrigación o inervación.
 - La ficha externa muestra la fuente, nombre del nodo, identificador ontológico y datos del mapeo oficial cuando están disponibles.
-- El catálogo local mantiene 263 entradas y 249 fichas anatómicas profundas con fuente y atribución. Las 14 entradas restantes no tienen ficha profunda y se mantienen pendientes. En el sistema muscular tienen ficha 50 de 51 entradas; el suelo pélvico sigue pendiente de una fuente detallada compatible con la licencia del proyecto. La nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
+- El catálogo local mantiene 263 entradas y 262 fichas anatómicas profundas con fuente y atribución. Solo queda pendiente una ficha: músculos del suelo pélvico, que requiere una fuente detallada compatible con la licencia del proyecto. Las 116 entradas informativas añadidas ya tienen ficha, pero no por ello adquieren geometría 3D. La nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
 
 ### Distribución sin conexión
 
