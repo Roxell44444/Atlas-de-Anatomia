@@ -35,7 +35,7 @@ La fuente declara 147 entradas; 12 son puntos de referencia articulares y no mal
 
 Las veinticinco fichas iniciales usan capítulos específicos de *Douglas College Human Anatomy and Physiology I (1st ed.)* y *II (1st ed.)*, que declaran CC BY 4.0. Cada ficha conserva URL del capítulo y la atribución digital obligatoria “Download for free at…”. Se redactaron como paráfrasis originales en español, sin reutilizar figuras; `docs/ATTRIBUTION_EDUCATIONAL_DATA.md` explica las licencias y sus límites.
 
-Los nombres y la indexación de las 263 entradas están disponibles sin conexión. Las 116 entradas añadidas son informativas y no aparecen como mallas del modelo. Las 116 ya tienen ficha educativa profunda; queda pendiente una ficha de una entrada del catálogo base. La información pendiente se identifica explícitamente y no se rellena con afirmaciones genéricas.
+Los nombres y la indexación de las 263 entradas están disponibles sin conexión. Las 116 entradas añadidas son informativas y no aparecen como mallas del modelo. Las 116 ya tienen ficha educativa profunda. No quedan entradas del catálogo sin ficha profunda; las brechas restantes corresponden a geometría 3D y validación del runtime.
 
 ## Compilación Android
 
@@ -110,7 +110,7 @@ VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human 
 - Los catálogos externos usan TA2 solo cuando hay una equivalencia exacta; si no existe, muestran el término latino o inglés de origen y marcan la traducción española como pendiente.
 - La construcción UBERON genera un índice offline de definiciones originales en inglés, identificadores y relaciones jerárquicas, con licencia CC BY 3.0. Estas relaciones ontológicas no se presentan como inserciones, irrigación o inervación.
 - La ficha externa muestra la fuente, nombre del nodo, identificador ontológico y datos del mapeo oficial cuando están disponibles.
-- El catálogo local mantiene 263 entradas y 263 fichas anatómicas profundas con fuente y atribución. Solo queda pendiente una ficha: músculos del suelo pélvico, que requiere una fuente detallada compatible con la licencia del proyecto. Las 116 entradas informativas añadidas ya tienen ficha, pero no por ello adquieren geometría 3D. La nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
+- El catálogo local mantiene 263 entradas y 263 fichas anatómicas profundas con fuente y atribución. Las 263 entradas del catálogo ya tienen ficha profunda; las brechas restantes corresponden a geometría 3D y validación de selección. Las 116 entradas informativas añadidas ya tienen ficha, pero no por ello adquieren geometría 3D. La nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
 
 ### Distribución sin conexión
 
