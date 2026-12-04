@@ -772,8 +772,9 @@
     },
     "system_label_es": "Sistema muscular",
     "model_mapping_status": "mesh_expected_name_equals_catalog_key_requires_runtime_check",
-    "content_status": "catalog_only_needs_expansion",
-    "atlas_system_id": "muscular"
+    "content_status": "reviewed_educational_sample",
+    "atlas_system_id": "muscular",
+    "review_status": "educational_content_reviewed"
   },
   {
     "key": "quadriceps_l",
