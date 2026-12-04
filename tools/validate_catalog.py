@@ -510,13 +510,20 @@ def main() -> None:
             f"Fuente con licencia no aprobada: {key}"
         )
         source_edition = detail.get("source_edition", "")
-        assert (
-            "Douglas College Human Anatomy & Physiology" in source_edition
-            or "Douglas College Human Anatomy and Physiology" in source_edition
-        ), f"Edición de la fuente no verificada: {key}"
-        assert "Download for free at https://pressbooks.bccampus.ca/dcbiol" in detail.get("attribution", ""), (
-            f"Falta atribución digital obligatoria de la fuente: {key}"
-        )
+        if "Douglas College Human Anatomy & Physiology" in source_edition or "Douglas College Human Anatomy and Physiology" in source_edition:
+            assert "Download for free at https://pressbooks.bccampus.ca/dcbiol" in detail.get("attribution", ""), (
+                f"Falta atribución digital obligatoria de Douglas College: {key}"
+            )
+        elif "Journal of Anatomy" in source_edition:
+            assert key == "pelvic_floor", f"Fuente científica adicional no registrada para esta ficha: {key}"
+            assert "10.1111/joa.13968" in source_edition and "PMC10862148" in detail.get("source_url", ""), (
+                f"Referencia bibliográfica no verificada para {key}"
+            )
+            assert "Muro S" in detail.get("attribution", "") and "CC BY 4.0" in detail.get("attribution", ""), (
+                f"Falta atribución CC BY 4.0 de la fuente científica: {key}"
+            )
+        else:
+            raise AssertionError(f"Fuente educativa no autorizada o sin perfil de licencia: {key}")
         assert detail.get("content_origin") == "original_spanish_paraphrase", (
             f"Origen del contenido no declarado: {key}"
         )
