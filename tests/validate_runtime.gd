@@ -117,8 +117,6 @@ func _run_validation() -> void:
 	var external_scenarios := [
 		{"id": "z_anatomy_male", "catalog_path": "res://data/external_atlas_catalog_male_zanatomy.json", "expected": 3478},
 		{"id": "hubmap_hra_female", "catalog_path": "res://data/external_atlas_catalog_female_hra.json", "expected": 264},
-		{"id": "hra_v12_male", "catalog_path": "res://data/external_atlas_catalog_hra_v12_male.json", "expected": 627},
-		{"id": "hra_v12_female", "catalog_path": "res://data/external_atlas_catalog_hra_v12_female.json", "expected": 569},
 		{"id": "visible_human_female_bones", "catalog_path": "res://data/external_atlas_catalog_visible_human_female_bones.json", "expected": 143},
 		{"id": "visible_human_female_lower_limb_muscles", "catalog_path": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json", "expected": 76},
 		{"id": "visible_human_male_bones", "catalog_path": "res://data/external_atlas_catalog_visible_human_male_bones.json", "expected": 142},
@@ -196,5 +194,5 @@ func _run_validation() -> void:
 			external_model.free()
 		print("OK atlas ", external_scenario["id"], ": ", checked, " nodos anatómicos con malla.")
 
-	print("VALIDACIÓN DE MODELOS CORRECTA: modelos base y los ocho atlas externos registrados.")
+	print("VALIDACIÓN DE MODELOS CORRECTA: modelos base y seis atlas externos con GLB importado. HRA v1.2 se valida mediante la prueba dedicada de paquetes offline.")
 	quit(0)
