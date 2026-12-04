@@ -2515,8 +2515,8 @@
     "atlas_system_id": "hematologic",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -2533,8 +2533,8 @@
     "atlas_system_id": "hematologic",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -2551,8 +2551,8 @@
     "atlas_system_id": "hematologic",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -2569,8 +2569,8 @@
     "atlas_system_id": "hematologic",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -2587,8 +2587,8 @@
     "atlas_system_id": "hematologic",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -2605,8 +2605,8 @@
     "atlas_system_id": "hematologic",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -3757,8 +3757,8 @@
     "atlas_system_id": "integumentary",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -3775,8 +3775,8 @@
     "atlas_system_id": "integumentary",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -3793,8 +3793,8 @@
     "atlas_system_id": "integumentary",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -3811,8 +3811,8 @@
     "atlas_system_id": "integumentary",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -3829,8 +3829,8 @@
     "atlas_system_id": "integumentary",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -3847,8 +3847,8 @@
     "atlas_system_id": "integumentary",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
@@ -3865,8 +3865,8 @@
     "atlas_system_id": "integumentary",
     "sex": "both",
     "model_mapping_status": "info_only_no_mesh",
-    "content_status": "planned_needs_research",
-    "review_status": "nomenclature_seed_only",
+    "content_status": "reviewed_educational_sample",
+    "review_status": "educational_content_reviewed",
     "source_model": "not_present_in_open_anatomy_3d_0_1_0"
   },
   {
