@@ -154,11 +154,30 @@ func _run_validation() -> void:
 			var external_stack: Array[Node] = [external_model]
 			while not external_stack.is_empty():
 				var external_node: Node = external_stack.pop_back()
-				external_nodes[str(external_node.name).to_lower().replace(" ", "").replace(".", "").replace("_", "").replace("-", "").replace("+", "").replace("(", "").replace(")", "")] = external_node
+				var normalized_node_name := str(external_node.name).to_lower().replace(" ", "").replace(".", "").replace("_", "").replace("-", "").replace("+", "").replace("(", "").replace(")", "")
+				if external_nodes.has(normalized_node_name):
+					push_error("FALLO: colisión de nombres al normalizar nodos en " + filename + ": " + normalized_node_name)
+					external_model.free()
+					quit(1)
+					return
+				external_nodes[normalized_node_name] = external_node
 				for external_child in external_node.get_children():
 					external_stack.append(external_child)
+			var validated_node_names: Dictionary = {}
 			for external_entry in by_file[filename]:
-				var node_name := str(external_entry.get("node_name", "")).to_lower().replace(" ", "").replace(".", "").replace("_", "").replace("-", "").replace("+", "").replace("(", "").replace(")", "")
+				var raw_node_name := str(external_entry.get("node_name", "")).strip_edges()
+				if raw_node_name.is_empty():
+					push_error("FALLO: entrada sin node_name en " + filename)
+					external_model.free()
+					quit(1)
+					return
+				var node_name := raw_node_name.to_lower().replace(" ", "").replace(".", "").replace("_", "").replace("-", "").replace("+", "").replace("(", "").replace(")", "")
+				if validated_node_names.has(node_name):
+					push_error("FALLO: dos entradas del catálogo apuntan al mismo nodo: " + raw_node_name + " en " + filename)
+					external_model.free()
+					quit(1)
+					return
+				validated_node_names[node_name] = true
 				if not external_nodes.has(node_name):
 					push_error("FALLO: nodo anatómico ausente: " + node_name + " en " + filename)
 					external_model.free()
