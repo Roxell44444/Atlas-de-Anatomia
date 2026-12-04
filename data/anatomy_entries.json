@@ -1,10 +1,10 @@
 {
   "_metadata": {
-    "schema_version": "1.8",
+    "schema_version": "1.9",
     "language": "es",
-    "status": "expanded_integumentary_and_blood_fiches_douglas_college_cc_by_4_0_paraphrases",
+    "status": "complete_263_catalog_fiches_pelvic_floor_added",
     "commercial_use_clearance_required": true,
-    "note": "Se amplía el contenido con 13 fichas: siete del sistema tegumentario y seis de sangre/hematopoyesis. Queda pendiente la ficha del suelo pélvico por requerir una fuente anatómica específica. Fichas educativas sin malla independiente no implican geometría 3D."
+    "note": "Las 263 entradas del catálogo tienen ficha profunda. La disponibilidad de ficha no implica que exista una malla 3D individual ni que la geometría esté validada en ambos modelos."
   },
   "heart": {
     "id": "heart",
@@ -14880,5 +14880,63 @@
       "leukocytes",
       "platelets"
     ]
+  },
+  "pelvic_floor": {
+    "id": "pelvic_floor",
+    "names": {
+      "es": "Músculos del suelo pélvico",
+      "en": "Pelvic Floor Muscles",
+      "la": "Musculi diaphragmatis pelvis"
+    },
+    "description": "Complejo musculofascial que cierra inferiormente la cavidad pélvica y sostiene las vísceras pélvicas. Su componente muscular profundo forma el diafragma pélvico, integrado principalmente por el elevador del ano y el músculo coccígeo.",
+    "sections": [
+      {
+        "title": "Organización anatómica",
+        "items": [
+          "El diafragma pélvico forma una lámina muscular amplia, con disposición en embudo, que se extiende desde la región del pubis hacia el cóccix y las paredes laterales de la pelvis.",
+          "Sus componentes principales son el elevador del ano y el músculo coccígeo (isquiococcígeo). La fascia endopélvica y otras estructuras de tejido conectivo complementan el soporte, pero no deben confundirse con músculo.",
+          "El elevador del ano se describe clásicamente mediante los componentes puborrectal, pubococcígeo e iliococcígeo. Sus fascículos se continúan y superponen; sus límites no siempre corresponden a músculos completamente separados.",
+          "El periné se encuentra inferior al diafragma pélvico y contiene planos musculares superficiales y profundos. Es una región relacionada, pero no es sinónimo de todo el suelo pélvico."
+        ]
+      },
+      {
+        "title": "Componentes y relaciones",
+        "items": [
+          "El puborrectal forma un lazo alrededor de la unión anorrectal y contribuye a mantener el ángulo anorrectal.",
+          "El pubococcígeo se extiende desde la región púbica hacia el plano medio y las estructuras viscerales pélvicas; algunas descripciones agrupan sus fascículos viscerales bajo el término pubovisceral.",
+          "El iliococcígeo se origina en el arco tendinoso del elevador del ano y la región de la espina isquiática, y se dirige hacia el rafe anococcígeo y el cóccix.",
+          "El coccígeo se sitúa posteriormente al elevador del ano y se relaciona con el ligamento sacroespinoso.",
+          "Los hiatos del suelo pélvico permiten el paso de la uretra y del conducto anal; en la anatomía femenina también pasa la vagina."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Sostiene la vejiga, el recto y los órganos genitales internos, contribuyendo al soporte de las vísceras pélvicas.",
+          "Participa en los mecanismos de continencia urinaria y fecal mediante el soporte de los órganos y la regulación de los hiatos pélvicos.",
+          "La actividad coordinada de sus fascículos contribuye a elevar el recto y el periné y a modificar la abertura del hiato elevador.",
+          "Trabaja de forma coordinada con el diafragma respiratorio y la pared abdominal durante cambios de presión intraabdominal, como toser, levantar cargas o evacuar."
+        ]
+      },
+      {
+        "title": "Variación y precisión anatómica",
+        "items": [
+          "La organización del elevador del ano es tridimensional y presenta fascículos superpuestos con orientaciones diferentes; no debe representarse como una placa uniforme y simple.",
+          "Un estudio anatómico tridimensional basado en disecciones de 31 cadáveres femeninos describió fascículos que se fijan al recto y otros que lo rodean por delante y por detrás. Estos hallazgos detallan la arquitectura femenina estudiada y no deben extrapolarse como una descripción cuantitativa universal de todos los individuos.",
+          "La terminología y la delimitación de subdivisiones del elevador del ano varían entre autores. En una representación 3D deben mostrarse las convenciones anatómicas utilizadas y evitar separar artificialmente fascículos que son continuos."
+        ]
+      }
+    ],
+    "source_title": "Twisted orientation of the muscle bundles in the levator ani functional parts in women: Implications for pelvic floor support mechanism",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10862148/",
+    "source_edition": "Journal of Anatomy, 244(3), 486–496 (2024; published online 2023). DOI: 10.1111/joa.13968",
+    "source_publisher": "Wiley / Anatomical Society",
+    "source_editor": "Satoru Muro, Shoko Moue, Keiichi Akita",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Muro S, Moue S, Akita K. Twisted orientation of the muscle bundles in the levator ani functional parts in women: Implications for pelvic floor support mechanism. Journal of Anatomy. 2024;244(3):486–496. doi:10.1111/joa.13968. © 2023 The Authors. Adaptación educativa en español bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa basada en un estudio anatómico tridimensional de disección de especímenes femeninos. El artículo describe anatomía femenina; no aporta por sí solo una base para extrapolar medidas o variaciones a todos los sexos."
   }
 }
