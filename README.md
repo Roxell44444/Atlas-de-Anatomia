@@ -13,7 +13,7 @@ Atlas anatómico educativo e interactivo, Android primero, desarrollado con Godo
 - Filtros por sistema y controles de visibilidad de piel, esqueleto, músculos, órganos, vasos y nervios.
 - Índice local con 263 entradas: 147 entradas originales de Open Anatomy 3D y 116 entradas informativas adicionales sin malla 3D, con nombres en español e inglés, claves estables y cobertura organizada en 13 categorías de sistemas.
 - Panel de ficha y guardado local de modo/selección.
-- 249 fichas anatómicas profundas en español: 25 iniciales, 19 de la ampliación general, 50 musculares, 9 sensoriales, 68 cardiovasculares/urinarias/endocrinas/linfáticas/reproductivas y 78 nuevas nerviosas (12), esqueléticas (43), respiratorias (8) y digestivas (15). Cada ficha conserva fuente, edición, licencia CC BY 4.0 y atribución específica. De las 116 entradas informativas sin malla 3D independiente, 103 ya tienen ficha educativa profunda y 13 conservan contenido pendiente.
+- 262 fichas anatómicas profundas en español: 249 fichas previas más 13 nuevas sobre epidermis, dermis, folículos pilosos, uñas, glándulas sebáceas y sudoríparas, plasma, eritrocitos, leucocitos, plaquetas, médula ósea roja y tejido hematopoyético. Cada ficha conserva fuente, edición, licencia CC BY 4.0 y atribución específica. De las 116 entradas informativas sin malla 3D independiente, las 116 ya tienen ficha educativa profunda; queda pendiente una ficha de una entrada del catálogo base.
 - Tutor anatómico local que busca en los índices y consulta las fichas profundas guardadas en el dispositivo. No necesita internet para ese contenido. La generación de respuestas con Gemini sigue siendo una función online opcional.
 - Dedicatoria en Información: “para amorcito de parte de motito que te ama mucho”.
 
@@ -35,7 +35,7 @@ La fuente declara 147 entradas; 12 son puntos de referencia articulares y no mal
 
 Las veinticinco fichas iniciales usan capítulos específicos de *Douglas College Human Anatomy and Physiology I (1st ed.)* y *II (1st ed.)*, que declaran CC BY 4.0. Cada ficha conserva URL del capítulo y la atribución digital obligatoria “Download for free at…”. Se redactaron como paráfrasis originales en español, sin reutilizar figuras; `docs/ATTRIBUTION_EDUCATIONAL_DATA.md` explica las licencias y sus límites.
 
-Los nombres y la indexación de las 263 entradas están disponibles sin conexión. Las 116 entradas añadidas son informativas y no aparecen como mallas del modelo. De ellas, 103 tienen ficha educativa profunda y 13 conservan contenido pendiente. La información pendiente se identifica explícitamente y no se rellena con afirmaciones genéricas.
+Los nombres y la indexación de las 263 entradas están disponibles sin conexión. Las 116 entradas añadidas son informativas y no aparecen como mallas del modelo. Las 116 ya tienen ficha educativa profunda; queda pendiente una ficha de una entrada del catálogo base. La información pendiente se identifica explícitamente y no se rellena con afirmaciones genéricas.
 
 ## Compilación Android
 
