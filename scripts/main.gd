@@ -1244,9 +1244,9 @@ func _show_local_tutor_answer(question: String) -> void:
 	if not selected_key.is_empty():
 		var selected_entry: Dictionary = catalog.get_entry(selected_key) if active_atlas_id == "base" else _find_external_entry(selected_key)
 		var selected_names: Dictionary = selected_entry.get("names", {})
-		var selected_title := catalog.get_name(selected_entry) if active_atlas_id == "base" else str(selected_names.get("es", selected_names.get("en", selected_key)))
+		var selected_title: String = catalog.get_name(selected_entry) if active_atlas_id == "base" else str(selected_names.get("es", selected_names.get("en", selected_key)))
 		answer += "Estructura seleccionada: [b]" + _escape_bbcode(selected_title) + "[/b].\n"
-		var selected_detail := catalog.get_detail(selected_key)
+		var selected_detail: Dictionary = catalog.get_detail(selected_key)
 		if not selected_detail.is_empty():
 			answer += "\n" + _escape_bbcode(str(selected_detail.get("description", ""))) + "\n"
 			for section in selected_detail.get("sections", []):
@@ -1259,7 +1259,7 @@ func _show_local_tutor_answer(question: String) -> void:
 		if detailed_results >= 5:
 			break
 		var key := str(entry.get("key", ""))
-		var detail := catalog.get_detail(key)
+		var detail: Dictionary = catalog.get_detail(key)
 		if detail.is_empty():
 			continue
 		if key == selected_key:
