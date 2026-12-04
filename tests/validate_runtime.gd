@@ -1,11 +1,44 @@
 extends SceneTree
 
+const MainScript = preload("res://scripts/main.gd")
+
 const CatalogScript = preload("res://scripts/anatomy_catalog.gd")
+const AtlasRegistry = preload("res://scripts/anatomy_atlas_registry.gd")
 
 func _initialize() -> void:
 	call_deferred("_run_validation")
 
 func _run_validation() -> void:
+	# Enforce the sex-specific atlas selector: male references cannot be
+	# opened from female mode and female references cannot be opened from male.
+	var atlas_mode_cases := [
+		{"id": "z_anatomy_male", "sex": "male"},
+		{"id": "visible_human_male_bones", "sex": "male"},
+		{"id": "hra_v12_male", "sex": "male"},
+		{"id": "hubmap_hra_female", "sex": "female"},
+		{"id": "hra_v12_female", "sex": "female"},
+		{"id": "visible_human_female_bones", "sex": "female"},
+		{"id": "visible_human_female_lower_limb_muscles", "sex": "female"},
+		{"id": "hra_v15_female", "sex": "female"}
+	]
+	for atlas_case in atlas_mode_cases:
+		var atlas_id := str(atlas_case["id"])
+		var required_mode := str(atlas_case["sex"])
+		var opposite_mode := "female" if required_mode == "male" else "male"
+		if not AtlasRegistry.is_compatible_with_mode(atlas_id, required_mode):
+			push_error("FALLO: atlas incompatible con su modo anatómico: " + atlas_id)
+			quit(1)
+			return
+		if AtlasRegistry.is_compatible_with_mode(atlas_id, opposite_mode):
+			push_error("FALLO: el atlas " + atlas_id + " se puede abrir en modo " + opposite_mode)
+			quit(1)
+			return
+	if not AtlasRegistry.is_compatible_with_mode("base", "male") or not AtlasRegistry.is_compatible_with_mode("base", "female"):
+		push_error("FALLO: el modelo anatómico base debe admitir ambos modos.")
+		quit(1)
+		return
+	print("OK selector: los 8 atlas externos respetan el modo anatómico masculino/femenino.")
+
 	var catalog = CatalogScript.new()
 	if not catalog.load_all():
 		push_error("FALLO: el catálogo local no se pudo cargar.")
@@ -83,7 +116,11 @@ func _run_validation() -> void:
 	# Validate all external atlas index entries against their imported source meshes.
 	var external_scenarios := [
 		{"id": "z_anatomy_male", "catalog_path": "res://data/external_atlas_catalog_male_zanatomy.json", "expected": 3478},
-		{"id": "hubmap_hra_female", "catalog_path": "res://data/external_atlas_catalog_female_hra.json", "expected": 264}
+		{"id": "hubmap_hra_female", "catalog_path": "res://data/external_atlas_catalog_female_hra.json", "expected": 264},
+		{"id": "visible_human_female_bones", "catalog_path": "res://data/external_atlas_catalog_visible_human_female_bones.json", "expected": 143},
+		{"id": "visible_human_female_lower_limb_muscles", "catalog_path": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json", "expected": 76},
+		{"id": "visible_human_male_bones", "catalog_path": "res://data/external_atlas_catalog_visible_human_male_bones.json", "expected": 142},
+		{"id": "hra_v15_female", "catalog_path": "res://data/external_atlas_catalog_hra_v15_female.json", "expected": 866}
 	]
 	for external_scenario in external_scenarios:
 		var external_data: Variant = JSON.parse_string(FileAccess.get_file_as_string(str(external_scenario["catalog_path"])))
@@ -115,11 +152,30 @@ func _run_validation() -> void:
 			var external_stack: Array[Node] = [external_model]
 			while not external_stack.is_empty():
 				var external_node: Node = external_stack.pop_back()
-				external_nodes[str(external_node.name).to_lower().replace(" ", "").replace(".", "").replace("_", "").replace("-", "").replace("+", "").replace("(", "").replace(")", "")] = external_node
+				var normalized_node_name := str(external_node.name).to_lower().replace(" ", "").replace(".", "").replace("_", "").replace("-", "").replace("+", "").replace("(", "").replace(")", "")
+				if external_nodes.has(normalized_node_name):
+					push_error("FALLO: colisión de nombres al normalizar nodos en " + filename + ": " + normalized_node_name)
+					external_model.free()
+					quit(1)
+					return
+				external_nodes[normalized_node_name] = external_node
 				for external_child in external_node.get_children():
 					external_stack.append(external_child)
+			var validated_node_names: Dictionary = {}
 			for external_entry in by_file[filename]:
-				var node_name := str(external_entry.get("node_name", "")).to_lower().replace(" ", "").replace(".", "").replace("_", "").replace("-", "").replace("+", "").replace("(", "").replace(")", "")
+				var raw_node_name := str(external_entry.get("node_name", "")).strip_edges()
+				if raw_node_name.is_empty():
+					push_error("FALLO: entrada sin node_name en " + filename)
+					external_model.free()
+					quit(1)
+					return
+				var node_name := raw_node_name.to_lower().replace(" ", "").replace(".", "").replace("_", "").replace("-", "").replace("+", "").replace("(", "").replace(")", "")
+				if validated_node_names.has(node_name):
+					push_error("FALLO: dos entradas del catálogo apuntan al mismo nodo: " + raw_node_name + " en " + filename)
+					external_model.free()
+					quit(1)
+					return
+				validated_node_names[node_name] = true
 				if not external_nodes.has(node_name):
 					push_error("FALLO: nodo anatómico ausente: " + node_name + " en " + filename)
 					external_model.free()
@@ -138,5 +194,5 @@ func _run_validation() -> void:
 			external_model.free()
 		print("OK atlas ", external_scenario["id"], ": ", checked, " nodos anatómicos con malla.")
 
-	print("VALIDACIÓN DE MODELOS CORRECTA: modelos base, Z-Anatomy y HuBMAP.")
+	print("VALIDACIÓN DE MODELOS CORRECTA: modelos base y seis atlas externos con GLB importado. HRA v1.2 se valida mediante la prueba dedicada de paquetes offline.")
 	quit(0)

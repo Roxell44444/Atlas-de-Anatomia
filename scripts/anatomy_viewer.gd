@@ -120,7 +120,11 @@ func load_external_atlas(atlas_id: String) -> bool:
 		"z_anatomy_male": "res://data/external_atlas_catalog_male_zanatomy.json",
 		"hubmap_hra_female": "res://data/external_atlas_catalog_female_hra.json",
 		"hra_v12_male": "res://data/external_atlas_catalog_hra_v12_male.json",
-		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json"
+		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json",
+		"visible_human_female_bones": "res://data/external_atlas_catalog_visible_human_female_bones.json",
+		"visible_human_female_lower_limb_muscles": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json",
+		"visible_human_male_bones": "res://data/external_atlas_catalog_visible_human_male_bones.json",
+		"hra_v15_female": "res://data/external_atlas_catalog_hra_v15_female.json"
 	}
 	if not catalog_paths.has(atlas_id):
 		model_status_changed.emit("No se reconoce el identificador del atlas externo.", false)
@@ -185,21 +189,18 @@ func load_external_atlas(atlas_id: String) -> bool:
 		loaded_count += 1
 	_index_model(false)
 	_fit_external_model_to_camera()
-	model_status_changed.emit("Atlas " + _external_atlas_label(atlas_id) + " cargado sin conexión: " + str(meshes_by_key.size()) + " estructuras indexadas en " + str(loaded_count) + " modelos.", true)
+	var atlas_names := {
+		"z_anatomy_male": "Z-Anatomy",
+		"hubmap_hra_female": "Human Reference Atlas femenino",
+		"hra_v12_male": "HRA v1.2 masculino",
+		"hra_v12_female": "HRA v1.2 femenino",
+		"visible_human_female_bones": "Visible Human Female · huesos individuales",
+		"visible_human_female_lower_limb_muscles": "Visible Human Female · músculos de miembro inferior",
+		"visible_human_male_bones": "Visible Human Male · huesos individuales",
+		"hra_v15_female": "HuBMAP / HRA v1.5 · modelo femenino"
+	}
+	model_status_changed.emit("Atlas " + str(atlas_names.get(atlas_id, atlas_id)) + " cargado sin conexión: " + str(meshes_by_key.size()) + " estructuras indexadas en " + str(loaded_count) + " modelos.", true)
 	return true
-
-func _external_atlas_label(atlas_id: String) -> String:
-	match atlas_id:
-		"z_anatomy_male":
-			return "Z-Anatomy masculino"
-		"hubmap_hra_female":
-			return "HuBMAP / HRA femenino"
-		"hra_v12_male":
-			return "HRA CCF v1.2 masculino"
-		"hra_v12_female":
-			return "HRA CCF v1.2 femenino"
-		_:
-			return "atlas externo"
 
 func _extract_bundled_external_pack(atlas_id: String) -> bool:
 	# Complete atlases are bundled inside the APK. Extraction is local and never

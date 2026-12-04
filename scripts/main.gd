@@ -2,6 +2,7 @@ extends Control
 
 const AnatomyCatalogScript = preload("res://scripts/anatomy_catalog.gd")
 const AnatomyViewerScript = preload("res://scripts/anatomy_viewer.gd")
+const AnatomyAtlasRegistry = preload("res://scripts/anatomy_atlas_registry.gd")
 const SAVE_PATH := "user://atlas_progress.cfg"
 const TUTOR_BACKEND_URL := ""
 const DEPTH_STEPS := [
@@ -53,6 +54,7 @@ var progress := ConfigFile.new()
 var ta2_es_by_english: Dictionary = {}
 var ta2_es_by_latin: Dictionary = {}
 var ontology_enrichment: Dictionary = {}
+var mesh_crosswalk: Dictionary = {}
 
 func _ready() -> void:
 	catalog = AnatomyCatalogScript.new()
@@ -64,6 +66,7 @@ func _ready() -> void:
 		model_status.text = "Error al cargar el catálogo anatómico local."
 		_set_detail_text("No se pudo abrir data/anatomy_catalog_es.json. Revisa los archivos locales del atlas.")
 		return
+	_load_mesh_crosswalk()
 	_populate_system_filter()
 	_set_mode(mode, false)
 	_apply_depth_step(0)
@@ -178,6 +181,14 @@ func _build_interface() -> void:
 	atlas_dropdown.set_item_metadata(3, "hra_v12_male")
 	atlas_dropdown.add_item("HRA v1.2 · referencia femenina")
 	atlas_dropdown.set_item_metadata(4, "hra_v12_female")
+	atlas_dropdown.add_item("Visible Human · huesos femeninos")
+	atlas_dropdown.set_item_metadata(5, "visible_human_female_bones")
+	atlas_dropdown.add_item("Visible Human · músculos de piernas")
+	atlas_dropdown.set_item_metadata(6, "visible_human_female_lower_limb_muscles")
+	atlas_dropdown.add_item("Visible Human · huesos masculinos")
+	atlas_dropdown.set_item_metadata(7, "visible_human_male_bones")
+	atlas_dropdown.add_item("HuBMAP / HRA v1.5 · femenino")
+	atlas_dropdown.set_item_metadata(8, "hra_v15_female")
 	atlas_dropdown.item_selected.connect(_on_atlas_changed)
 	layout.add_child(atlas_dropdown)
 
@@ -483,6 +494,7 @@ func _external_system_label(system_id: String) -> String:
 	var labels := {
 		"articular": "Articulaciones",
 		"cardiovascular": "Vasos y corazón",
+		"circulatory": "Sistema circulatorio",
 		"digestive": "Sistema digestivo",
 		"endocrine": "Sistema endocrino",
 		"integumentary": "Piel",
@@ -520,7 +532,7 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		_apply_depth_step(0)
 		_refresh_list()
 		return
-	if (atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male") or (atlas_id in ["hubmap_hra_female", "hra_v12_female"] and mode != "female"):
+	if not AnatomyAtlasRegistry.is_compatible_with_mode(atlas_id, mode):
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 		_populate_system_filter()
@@ -533,7 +545,11 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		"z_anatomy_male": "res://data/external_atlas_catalog_male_zanatomy.json",
 		"hubmap_hra_female": "res://data/external_atlas_catalog_female_hra.json",
 		"hra_v12_male": "res://data/external_atlas_catalog_hra_v12_male.json",
-		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json"
+		"hra_v12_female": "res://data/external_atlas_catalog_hra_v12_female.json",
+		"visible_human_female_bones": "res://data/external_atlas_catalog_visible_human_female_bones.json",
+		"visible_human_female_lower_limb_muscles": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json",
+		"visible_human_male_bones": "res://data/external_atlas_catalog_visible_human_male_bones.json",
+		"hra_v15_female": "res://data/external_atlas_catalog_hra_v15_female.json"
 	}
 	if not catalog_paths.has(atlas_id):
 		model_status.text = "Atlas anatómico desconocido."
@@ -564,7 +580,8 @@ func _load_selected_atlas(atlas_id: String) -> void:
 		if names["es"].is_empty():
 			names["es"] = str(names["la"]) if not str(names["la"]).is_empty() else str(names["en"])
 		var display_name := str(names["es"])
-		var base_detail_key := _find_matching_local_detail_key(names)
+		var external_key := str(source_entry.get("key", source_entry.get("organ_id", "")))
+		var base_detail_key := _find_matching_local_detail_key(names, atlas_id, external_key)
 		external_entries.append({
 			"key": str(source_entry.get("key", source_entry.get("organ_id", ""))),
 			"names": names,
@@ -576,13 +593,18 @@ func _load_selected_atlas(atlas_id: String) -> void:
 			"sex": mode,
 			"external_mesh_file": str(source_entry.get("mesh_file", "")),
 			"external_node_name": str(source_entry.get("node_name", source_entry.get("node", ""))),
+			"source_description": str(source_entry.get("source_description", "")),
+			"fma_id": str(source_entry.get("fma_id", "")),
 			"hierarchy_path": source_entry.get("path", []),
 			"ontology_id": str(source_entry.get("ontology_id", "")),
 			"representation_of": str(source_entry.get("representation_of", "")),
 			"parent_node": str(source_entry.get("parent_node", "")),
 			"source_group": str(source_entry.get("source_group", "")),
 			"ta2_id": str(source_entry.get("ta2_id", "")),
-			"external_atlas_id": atlas_id
+			"external_atlas_id": atlas_id,
+			"limitations": str(source_entry.get("limitations", parsed.get("limitations", ""))),
+			"source_path": str(source_entry.get("source_path", "")),
+			"source_sha256": str(source_entry.get("source_sha256", ""))
 		})
 	_populate_system_filter()
 	if viewer != null:
@@ -600,9 +622,30 @@ func _normalized_name_tokens(value: String) -> String:
 	tokens.sort()
 	return " ".join(PackedStringArray(tokens))
 
-func _find_matching_local_detail_key(names: Dictionary) -> String:
+func _load_mesh_crosswalk() -> void:
+	mesh_crosswalk.clear()
+	var path := "res://data/anatomy_mesh_crosswalk.json"
+	if not FileAccess.file_exists(path):
+		push_warning("No está disponible el cruce de mallas 3D. Se utilizará la búsqueda nominal.")
+		return
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	if parsed is Dictionary:
+		mesh_crosswalk = parsed
+	else:
+		push_warning("El cruce de mallas 3D no tiene un formato válido.")
+
+func _find_matching_local_detail_key(names: Dictionary, atlas_id: String = "", external_key: String = "") -> String:
 	if catalog == null:
 		return ""
+	# Prefer the validated ontology crosswalk over approximate name matching.
+	var all_atlases: Dictionary = mesh_crosswalk.get("external_to_local", {})
+	var atlas_map: Dictionary = all_atlases.get(atlas_id, {})
+	var mapped_record: Dictionary = atlas_map.get(external_key, {})
+	var mapped_key := str(mapped_record.get("local_key", ""))
+	if not mapped_key.is_empty() and not catalog.get_detail(mapped_key).is_empty():
+		return mapped_key
+
+	# Legacy exact-name fallback for external nodes not yet linked by ontology.
 	var candidates := [
 		str(names.get("en", "")),
 		str(names.get("es", "")),
@@ -625,6 +668,25 @@ func _find_matching_local_detail_key(names: Dictionary) -> String:
 						return local_key
 	return ""
 
+func _external_mesh_options(local_key: String) -> Array:
+	var by_sex: Dictionary = mesh_crosswalk.get("local_to_external", {})
+	var current_sex: Dictionary = by_sex.get(mode, {})
+	var options: Variant = current_sex.get(local_key, [])
+	return options if options is Array else []
+
+func _external_atlas_label(atlas_id: String) -> String:
+	var labels := {
+		"z_anatomy_male": "Z-Anatomy masculino",
+		"hubmap_hra_female": "Human Reference Atlas femenino",
+		"hra_v12_male": "HRA v1.2 masculino",
+		"hra_v12_female": "HRA v1.2 femenino",
+		"visible_human_female_bones": "Visible Human femenino · huesos individuales",
+		"visible_human_female_lower_limb_muscles": "Visible Human femenino · músculos de miembro inferior",
+		"visible_human_male_bones": "Visible Human masculino · huesos individuales",
+		"hra_v15_female": "HuBMAP / HRA v1.5 femenino · 866 mallas nombradas"
+	}
+	return str(labels.get(atlas_id, atlas_id))
+
 func _find_external_entry(key: String) -> Dictionary:
 	for entry in external_entries:
 		if str(entry.get("key", "")) == key:
@@ -645,14 +707,13 @@ func _set_mode(next_mode: String, save: bool) -> void:
 	mode = next_mode
 	male_button.text = "✓ Masculino" if mode == "male" else "Masculino"
 	female_button.text = "✓ Femenino" if mode == "female" else "Femenino"
-	atlas_dropdown.set_item_disabled(1, mode != "male")
-	atlas_dropdown.set_item_disabled(2, mode != "female")
-	atlas_dropdown.set_item_disabled(3, mode != "male")
-	atlas_dropdown.set_item_disabled(4, mode != "female")
-	if active_atlas_id in ["z_anatomy_male", "hra_v12_male"] and mode != "male":
-		active_atlas_id = "base"
-		atlas_dropdown.select(0)
-	if active_atlas_id in ["hubmap_hra_female", "hra_v12_female"] and mode != "female":
+	for item_index in range(atlas_dropdown.item_count):
+		var item_atlas_id := str(atlas_dropdown.get_item_metadata(item_index))
+		atlas_dropdown.set_item_disabled(
+			item_index,
+			not AnatomyAtlasRegistry.is_compatible_with_mode(item_atlas_id, mode)
+		)
+	if not AnatomyAtlasRegistry.is_compatible_with_mode(active_atlas_id, mode):
 		active_atlas_id = "base"
 		atlas_dropdown.select(0)
 	if viewer != null:
@@ -768,7 +829,7 @@ func _refresh_list() -> void:
 		item_list.select(index)
 		_update_detail(catalog.get_entry(selected_key) if active_atlas_id == "base" else _find_external_entry(selected_key))
 	elif active_atlas_id != "base":
-		var atlas_name := "Z-Anatomy" if active_atlas_id == "z_anatomy_male" else "HuBMAP / Human Reference Atlas"
+		var atlas_name := _external_atlas_label(active_atlas_id)
 		_set_detail_text("[b]" + atlas_name + "[/b]\n\n" + str(matches.size()) + " estructuras en el filtro actual. Selecciona una para ver su nombre, sistema, nodo 3D y atribución.")
 	elif active_system == "all":
 		_set_detail_text("Selecciona una estructura en la lista o tócala en el modelo 3D.\n\nEl índice local contiene " + str(catalog.entries.size()) + " entradas, entre estructuras de los modelos y entradas informativas sin malla 3D.")
@@ -852,15 +913,31 @@ func _update_detail(entry: Dictionary) -> void:
 				var related_entry: Dictionary = catalog.get_entry(related_key)
 				if not related_entry.is_empty():
 					output += "[url=atlas://structure/" + related_key + "]" + _escape_bbcode(catalog.get_name(related_entry)) + "[/url]  "
+	var external_mesh_options := _external_mesh_options(key)
 	if viewer != null:
 		if viewer.has_mesh(key):
 			output += "\n\n[color=#79d6ad]Malla 3D localizada en el modelo actual.[/color]"
+		elif not external_mesh_options.is_empty():
+			output += "\n\n[color=#91a7c3]Esta estructura no tiene malla en el modelo base, pero existen nodos 3D verificados en otros atlas.[/color]"
 		elif str(entry.get("model_mapping_status", "")) == "info_only_no_mesh":
-			output += "\n\n[color=#91a7c3]Entrada informativa sin malla 3D en los modelos actuales. La ficha profunda está pendiente de documentación.[/color]"
+			output += "\n\n[color=#e6bd76]Todavía no se ha localizado una malla 3D independiente para esta estructura.[/color]"
 		elif str(entry.get("system", "")) == "joints":
-			output += "\n\n[color=#91a7c3]Punto de referencia: no es una malla independiente en esta fuente.[/color]"
+			output += "\n\n[color=#91a7c3]La fuente base solo proporciona un punto de referencia; no una malla articular independiente.[/color]"
 		else:
-			output += "\n\n[color=#e6bd76]La malla no se ha localizado en el modelo actual.[/color]"
+			output += "\n\n[color=#e6bd76]La malla no se ha localizado en los modelos cargados.[/color]"
+	if not external_mesh_options.is_empty():
+		output += "\n\n[b]Modelos 3D alternativos verificados[/b]"
+		var shown_options := 0
+		for mesh_option in external_mesh_options:
+			if shown_options >= 4:
+				break
+			var atlas_id := str(mesh_option.get("atlas_id", ""))
+			var external_key := str(mesh_option.get("external_key", ""))
+			if atlas_id.is_empty() or external_key.is_empty():
+				continue
+			var link := "atlas://mesh/" + atlas_id + "/" + external_key
+			output += "\n[url=" + link + "]Abrir modelo 3D en " + _escape_bbcode(_external_atlas_label(atlas_id)) + "[/url]"
+			shown_options += 1
 	var ontology_record := _get_ontology_record(key)
 	output += _ontology_detail_text(ontology_record)
 	details.clear()
@@ -876,11 +953,21 @@ func _update_external_detail(entry: Dictionary) -> void:
 		"z_anatomy_male": "Z-Anatomy / BodyParts3D",
 		"hubmap_hra_female": "HuBMAP / Human Reference Atlas",
 		"hra_v12_male": "HRA 3D Reference Object Library v1.2 · masculino",
-		"hra_v12_female": "HRA 3D Reference Object Library v1.2 · femenino"
+		"hra_v12_female": "HRA 3D Reference Object Library v1.2 · femenino",
+		"visible_human_female_bones": "Visible Human Female / BoneHub · esqueleto individualizado",
+		"visible_human_female_lower_limb_muscles": "Visible Human Female / músculos de cadera y miembro inferior · referencia separada",
+		"visible_human_male_bones": "Visible Human Male / BoneHub · esqueleto individualizado",
+		"hra_v15_female": "HuBMAP / Human Reference Atlas v1.5 · referencia femenina de 866 mallas nombradas"
 	}
 	output += "[b]Atlas:[/b] " + _escape_bbcode(str(atlas_labels.get(active_atlas_id, active_atlas_id))) + "\n"
 	output += "[b]Clave:[/b] " + _escape_bbcode(str(entry.get("key", ""))) + "\n"
 	output += "[b]Nombre original (EN):[/b] " + _escape_bbcode(str(names.get("en", ""))) + "\n"
+	var source_description := str(entry.get("source_description", "")).strip_edges()
+	if not source_description.is_empty():
+		output += "\n[b]Descripción anatómica de la fuente[/b]\n" + _escape_bbcode(source_description) + "\n"
+	var fma_id := str(entry.get("fma_id", ""))
+	if not fma_id.is_empty():
+		output += "[b]Identificador FMA:[/b] " + _escape_bbcode(fma_id) + "\n"
 	output += "[b]Nodo 3D:[/b] " + _escape_bbcode(str(entry.get("external_node_name", ""))) + "\n"
 	var translation_status := str(entry.get("translation_status", "source_spanish"))
 	if translation_status in ["latin_or_english_fallback", "english_fallback"]:
@@ -905,22 +992,36 @@ func _update_external_detail(entry: Dictionary) -> void:
 	output += "[b]Licencia de la tabla de mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("mapping_license", external_catalog.get("license", "")))) + "\n"
 	if not str(external_catalog.get("terminology_license", "")).is_empty():
 		output += "[b]Licencia de la nomenclatura española:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_license", ""))) + "\n"
-	output += "[b]Atribución de modelos y mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
-	if translation_status == "ta2_cc_by_sa_4_0":
-		output += "\n[b]Atribución de la nomenclatura TA2:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_attribution", "Z-Anatomy Terminologia Anatomica 2 (TA2.csv), CC BY-SA 4.0.")))
+	var limitations := str(entry.get("limitations", ""))
+	if not limitations.is_empty():
+		output += "\n\n[color=#e6bd76][b]Limitaciones documentadas de esta fuente:[/b][/color]\n" + _escape_bbcode(limitations)
+	var source_path := str(entry.get("source_path", ""))
+	if not source_path.is_empty():
+		output += "\n[b]Archivo fuente:[/b] " + _escape_bbcode(source_path)
+	var source_sha := str(entry.get("source_sha256", ""))
+	if not source_sha.is_empty():
+		output += "\n[b]SHA-256 verificado:[/b] " + _escape_bbcode(source_sha)
 	var local_detail_key := str(entry.get("base_detail_key", ""))
 	if local_detail_key.is_empty():
 		local_detail_key = str(entry.get("key", ""))
-	var local_detail := catalog.get_detail(local_detail_key)
-	if not local_detail.is_empty():
-		output += "\n\n[b]Ficha anatómica ampliada[/b]\n"
-		output += _escape_bbcode(str(local_detail.get("description", "")))
-		for section in local_detail.get("sections", []):
-			output += "\n\n[b]" + _escape_bbcode(str(section.get("title", ""))) + "[/b]\n"
-			for line in section.get("items", []):
-				output += "• " + _escape_bbcode(str(line)) + "\n"
-	else:
-		output += "\n\n[color=#e6bd76]La ficha anatómica profunda de esta estructura todavía necesita documentación específica y revisión. La jerarquía y nomenclatura sí están disponibles offline.[/color]"
+	if catalog != null and not local_detail_key.is_empty():
+		var local_entry: Dictionary = catalog.get_entry(local_detail_key)
+		var local_detail: Dictionary = catalog.get_detail(local_detail_key)
+		if not local_detail.is_empty():
+			output += "\n\n[color=#79d6ad][b]Ficha anatómica ampliada[/b][/color]"
+			if not local_entry.is_empty():
+				output += "\n[b]Nombre local:[/b] " + _escape_bbcode(catalog.get_name(local_entry))
+			output += "\n[b]Descripción[/b]\n" + _escape_bbcode(str(local_detail.get("description", "")))
+			for section in local_detail.get("sections", []):
+				output += "\n\n[b]" + _escape_bbcode(str(section.get("title", ""))) + "[/b]\n"
+				for line in section.get("items", []):
+					output += "• " + _escape_bbcode(str(line)) + "\n"
+			output += "\n[color=#91a7c3]Fuente de la ficha: " + _escape_bbcode(str(local_detail.get("source_title", ""))) + "[/color]"
+		else:
+			output += "\n\n[color=#e6bd76]La ficha anatómica profunda de esta estructura todavía necesita documentación específica y revisión.[/color]"
+	output += "\n[b]Atribución de modelos y mapeo:[/b] " + _escape_bbcode(str(external_catalog.get("attribution", "")))
+	if translation_status == "ta2_cc_by_sa_4_0":
+		output += "\n[b]Atribución de la nomenclatura TA2:[/b] " + _escape_bbcode(str(external_catalog.get("terminology_attribution", "Z-Anatomy Terminologia Anatomica 2 (TA2.csv), CC BY-SA 4.0.")))
 	var ontology_record := _get_ontology_record(str(entry.get("key", "")))
 	output += _ontology_detail_text(ontology_record)
 	details.clear()
@@ -1021,6 +1122,26 @@ func _on_details_meta_clicked(meta: Variant) -> void:
 	elif url.begins_with("atlas://structure/"):
 		var key := url.trim_prefix("atlas://structure/")
 		_select_structure(key, true)
+	elif url.begins_with("atlas://mesh/"):
+		var route := url.trim_prefix("atlas://mesh/").split("/", false)
+		if route.size() == 2:
+			_activate_external_mesh(route[0], route[1])
+
+func _activate_external_mesh(atlas_id: String, external_key: String) -> void:
+	for index in range(atlas_dropdown.get_item_count()):
+		if str(atlas_dropdown.get_item_metadata(index)) != atlas_id:
+			continue
+		if atlas_dropdown.is_item_disabled(index):
+			model_status.text = "Ese atlas 3D no corresponde al modelo anatómico seleccionado."
+			return
+		atlas_dropdown.select(index)
+		_load_selected_atlas(atlas_id)
+		if viewer == null or not viewer.has_mesh(external_key):
+			model_status.text = "El atlas reconoce la estructura, pero no pudo cargar su malla 3D."
+			return
+		_select_structure(external_key, true)
+		return
+	model_status.text = "No se encontró un atlas 3D compatible para esta estructura."
 
 func _create_tutor_window() -> void:
 	tutor_window = Window.new()
@@ -1123,9 +1244,9 @@ func _show_local_tutor_answer(question: String) -> void:
 	if not selected_key.is_empty():
 		var selected_entry: Dictionary = catalog.get_entry(selected_key) if active_atlas_id == "base" else _find_external_entry(selected_key)
 		var selected_names: Dictionary = selected_entry.get("names", {})
-		var selected_title := catalog.get_name(selected_entry) if active_atlas_id == "base" else str(selected_names.get("es", selected_names.get("en", selected_key)))
+		var selected_title: String = catalog.get_name(selected_entry) if active_atlas_id == "base" else str(selected_names.get("es", selected_names.get("en", selected_key)))
 		answer += "Estructura seleccionada: [b]" + _escape_bbcode(selected_title) + "[/b].\n"
-		var selected_detail := catalog.get_detail(selected_key)
+		var selected_detail: Dictionary = catalog.get_detail(selected_key)
 		if not selected_detail.is_empty():
 			answer += "\n" + _escape_bbcode(str(selected_detail.get("description", ""))) + "\n"
 			for section in selected_detail.get("sections", []):
@@ -1138,7 +1259,7 @@ func _show_local_tutor_answer(question: String) -> void:
 		if detailed_results >= 5:
 			break
 		var key := str(entry.get("key", ""))
-		var detail := catalog.get_detail(key)
+		var detail: Dictionary = catalog.get_detail(key)
 		if detail.is_empty():
 			continue
 		if key == selected_key:

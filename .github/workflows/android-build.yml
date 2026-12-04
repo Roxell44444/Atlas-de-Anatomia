@@ -34,10 +34,24 @@ jobs:
           node-version: "22"
 
       - name: Install model conversion dependencies
-        run: npm install --ignore-scripts
+        run: |
+          npm install --ignore-scripts
+          python -m pip install trimesh==4.11.1 numpy
 
       - name: Build expanded HRA v1.2 male and female reference atlases
         run: python tools/download_hra_v12_atlases.py
+
+      - name: Build and validate 866 named HRA v1.5 female meshes
+        run: python tools/download_hra_v15_female_atlas.py
+
+      - name: Build real female Visible Human bone meshes
+        run: python tools/download_visible_human_female_bones.py
+
+      - name: Build real male Visible Human bone meshes
+        run: python tools/download_visible_human_male_bones.py
+
+      - name: Build individually selectable female lower-limb muscles
+        run: python tools/download_visible_human_female_lower_limb_muscles.py
 
       - name: Validate offline catalog, detailed fiches and Spanish TA2 nomenclature
         run: python tools/validate_catalog.py
@@ -50,6 +64,15 @@ jobs:
 
       - name: Download and verify separate Z-Anatomy and HRA atlas assets
         run: python tools/download_third_party_atlases.py
+
+      - name: Build local-to-3D anatomy mesh crosswalk
+        run: python tools/build_anatomy_mesh_crosswalk.py
+
+      - name: Validate local-to-3D anatomy mesh crosswalk
+        run: python tools/validate_anatomy_mesh_crosswalk.py
+
+      - name: Build Phase 1 anatomy coverage inventory
+        run: python tools/build_phase1_inventory.py
 
       - name: Download and verify licensed male and female GLB models
         run: python tools/download_anatomy_models.py
@@ -75,6 +98,10 @@ jobs:
           - z_anatomy_male.zip: Z-Anatomy / BodyParts3D, CC BY-SA 4.0.
           - hubmap_hra_female.zip: HuBMAP / Human Reference Atlas, CC BY 4.0.
           - hra_v12_male.zip and hra_v12_female.zip: HuBMAP CCF HRA v1.2 reference object library, CC BY 4.0; Allen Institute brain assets are excluded.
+          - visible_human_female_bones.zip: BoneHub Visible Human Female, 143 individual bone meshes, CC BY 4.0.
+          - hra_v15_female.zip: HuBMAP/HRA v1.5 female reference atlas, 866 named selectable meshes, CC BY 4.0.
+          - visible_human_male_bones.zip: BoneHub Visible Human Male, 142 individual bone meshes, CC BY 4.0.
+          - visible_human_female_lower_limb_muscles.zip: Andreassen et al. Visible Human Female, 76 lower-limb muscle meshes, CC BY 4.0.
           
           Cada paquete incluye los avisos de licencia y atribución originales.
           EOF
@@ -136,6 +163,10 @@ jobs:
           cp build/model-packs/hubmap_hra_female.zip assets/offline_packs/
           cp build/model-packs/hra_v12_male.zip assets/offline_packs/
           cp build/model-packs/hra_v12_female.zip assets/offline_packs/
+          cp build/model-packs/visible_human_female_bones.zip assets/offline_packs/
+          cp build/model-packs/hra_v15_female.zip assets/offline_packs/
+          cp build/model-packs/visible_human_male_bones.zip assets/offline_packs/
+          cp build/model-packs/visible_human_female_lower_limb_muscles.zip assets/offline_packs/
           # Keep only the compressed, license-preserving packages in the APK.
           # The GLBs remain separate inside each ZIP and are extracted to user://
           # on first use, avoiding duplicate copies in the install package.
@@ -155,6 +186,16 @@ jobs:
 
       - name: Verify offline atlas archives are inside the exported APK
         run: python tools/validate_apk_offline_assets.py build/atlas-anatomia-debug.apk
+
+      - name: Upload Phase 1 anatomy inventory report
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase1-anatomy-inventory
+          path: |
+            data/phase1_anatomy_inventory.json
+            docs/INVENTARIO_ANATOMICO_FASE1.md
+          if-no-files-found: error
+          retention-days: 30
 
       - name: Upload Android APK
         uses: actions/upload-artifact@v4

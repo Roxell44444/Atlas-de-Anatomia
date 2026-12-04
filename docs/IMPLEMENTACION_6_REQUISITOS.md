@@ -142,17 +142,40 @@ Los IDs no cambian al traducir. Las mallas se enlazan mediante IDs verificados, 
 8. Automatizar validación de datos, licencias, enlaces, importación y pruebas Android.
 9. Generar APK candidata, probar en Android físico en modo avión y conectado, corregir fallos y publicar créditos.
 
-## Bloqueos y límites actuales confirmados
+## Estado verificado del proyecto — 4 de diciembre de 2026
 
-- El repositorio ya contiene un proyecto Godot inicial: `project.godot`, escena principal y scripts GDScript de catálogo, interfaz y visor. La importación y ejecución del proyecto todavía no se han validado con el motor.
-- El catálogo de origen Open Anatomy 3D tiene 147 entradas: 12 son hotspots articulares y no mallas; declara 140 estructuras masculinas y 145 femeninas. Se amplió el índice de la aplicación a 263 entradas (147 de la fuente y 116 informativas sin malla 3D), distribuidas en 13 categorías de sistemas. Las entradas adicionales están marcadas con contenido pendiente; no se presentan como mallas.
-- El flujo de CI descarga, comprueba y convierte los dos GLB para empaquetarlos con la exportación Android. La descarga y la importación aún necesitan un resultado de CI satisfactorio.
-- El paquete Visible Human es un piloto de 20 mallas óseas y no un esqueleto completo.
-- La cobertura exhaustiva de todo el cuerpo requiere incorporar más fuentes abiertas, revisar licencias y validar cada estructura; no puede declararse terminada por el mero hecho de listar sistemas.
-- Hay un flujo GitHub Actions para validar catálogo, importar los modelos y exportar una APK de depuración; su ejecución y resultado no están confirmados. No hay todavía APK validada ni pruebas de modo avión.
-- Hay veinticinco fichas profundas iniciales activas, basadas en capítulos específicos de las primeras ediciones de Douglas College I y II, que declaran CC BY 4.0. Cada ficha incluye la atribución digital exigida. Las demás entradas siguen pendientes de documentación. Histología y embriología completas todavía no están desarrolladas.
-- La base del tutor ofrece búsqueda local; la conexión segura a Gemini y su servicio todavía no están configurados.
+Este estado distingue el contenido existente de la implementación validada en ejecución. No se considera una declaración de finalización global.
 
+| Requisito | Estado | Evidencia / brecha |
+|---|---|---|
+| 1. Modelos masculino y femenino | Parcial | GLB base masculino y femenino declarados; 128 y 133 mallas seleccionables según catálogo. Los atlas externos están separados por espécimen/sexo. Falta validar importación y uso en Android físico. |
+| 2. Cobertura anatómica | Parcial | 263 entradas en 13 sistemas y 263 fichas profundas. 116 entradas informativas no tienen malla propia. La base no equivale a anatomía completa. |
+| 3. Selección individual 3D | Parcial | Se conserva un crosswalk local↔atlas externo y pruebas de nombre/nodo. Solo cuentan como seleccionables las mallas que superen validación de nodo y geometría. Hay regiones y estructuras todavía sin malla independiente. |
+| 4. Fichas anatómicas profundas | Catálogo completo | 263/263 entradas tienen ficha con fuente y licencia. 262 fichas usan Douglas College CC BY 4.0; la ficha del suelo pélvico usa un estudio anatómico de *Journal of Anatomy* CC BY 4.0 (DOI 10.1111/joa.13968), con limitación explícita de que el estudio se basa en especímenes femeninos. |
+| 5. Funcionamiento sin internet | Parcial / pendiente de CI | Hay paquetes ZIP independientes con manifiestos y avisos de licencia previstos para uso offline. La prueba de CI debe confirmar que todos los paquetes están dentro del proyecto/exportación y se extraen/cargan sin red. No hay todavía evidencia de prueba en Android físico en modo avión. |
+| 6. Tutor y aprendizaje | Parcial | Existe búsqueda local y base de contenidos. El servicio Gemini y el tutor contextual conectado aún no están configurados; no se declara como función terminada. |
+
+### Cobertura 3D externa registrada
+
+- Z-Anatomy masculino: 3.478 estructuras catalogadas.
+- HuBMAP/HRA femenino anterior: 264 estructuras catalogadas.
+- HRA CCF v1.2: paquetes masculino y femenino con validación específica de descarga.
+- Visible Human masculino: 142 huesos.
+- Visible Human femenino: 143 huesos.
+- Visible Human femenino: 76 músculos de miembro inferior.
+- HuBMAP/HRA v1.5 femenino: 866 mallas nombradas.
+
+Estos números pertenecen a atlas independientes. No se suman como si fueran un único cuerpo, ni demuestran que todas las piezas puedan superponerse o seleccionarse desde el modelo base. El conjunto femenino de músculos Visible Human solo cubre miembro inferior; no completa la musculatura femenina.
+
+### Brechas estructurales conocidas
+
+- El modelo base continúa en 128 mallas seleccionables masculinas y 133 femeninas; no representa individualmente todas las estructuras humanas.
+- La musculatura femenina de tronco y miembros superiores sigue siendo una brecha relevante.
+- Los atlas HRA son referencias independientes y no sustituyen automáticamente al cuerpo base ni completan todos los tejidos.
+- VOXEL-MAN conserva 232 objetos etiquetados en volumen, pero no está integrado como atlas de superficies seleccionables.
+- Histología, microfotografías y embriología por etapas no están completas.
+- La app aún necesita pruebas de importación Godot, exportación APK y funcionamiento real en Android conectado y en modo avión.
+- El tutor contextual local y la conexión opcional a Gemini necesitan implementación y validación adicional.
 
 ## Regla de finalización
 

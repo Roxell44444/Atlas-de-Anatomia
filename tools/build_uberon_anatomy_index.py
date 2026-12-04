@@ -221,6 +221,10 @@ def main() -> None:
         "hubmap_hra_female": ROOT / "data" / "external_atlas_catalog_female_hra.json",
         "hra_v12_male": ROOT / "data" / "external_atlas_catalog_hra_v12_male.json",
         "hra_v12_female": ROOT / "data" / "external_atlas_catalog_hra_v12_female.json",
+        "visible_human_female_bones": ROOT / "data" / "external_atlas_catalog_visible_human_female_bones.json",
+        "visible_human_female_lower_limb_muscles": ROOT / "data" / "external_atlas_catalog_visible_human_female_lower_limb_muscles.json",
+        "visible_human_male_bones": ROOT / "data" / "external_atlas_catalog_visible_human_male_bones.json",
+        "hra_v15_female": ROOT / "data" / "external_atlas_catalog_hra_v15_female.json",
     }
     atlas_records: dict[str, dict] = {}
     audit: dict[str, dict] = {}
@@ -249,6 +253,23 @@ def main() -> None:
             "catalog_entries": len(selected),
             "uberon_matches": len(matched),
             "without_match": len(selected) - len(matched),
+        }
+
+    # Separate ontology index for every local catalog entry, including entries
+    # that do not yet have a mesh in the primary Open Anatomy body model.
+    # This is a terminology cross-reference only, not a geometry assertion.
+    for atlas_id, sex in (("local_male", "male"), ("local_female", "female")):
+        selected = [
+            item for item in local_entries
+            if str(item.get("sex", "both")) in {"both", sex}
+        ]
+        matched = enrich_entries(selected, terms, primary, synonyms, xref_to_uberon)
+        atlas_records[atlas_id] = matched
+        audit[atlas_id] = {
+            "catalog_entries": len(selected),
+            "uberon_matches": len(matched),
+            "without_match": len(selected) - len(matched),
+            "scope": "all_local_catalog_entries_not_a_mesh_availability_assertion",
         }
 
     payload = {

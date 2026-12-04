@@ -1,6 +1,6 @@
 extends SceneTree
 
-# Verifica los cuatro paquetes offline y la correspondencia entre los nodos
+# Verifica los paquetes offline y la correspondencia entre los nodos
 # del índice de estructuras y las mallas reales de cada GLB.
 const PACKS := [
 	{
@@ -24,6 +24,30 @@ const PACKS := [
 		"id": "hra_v12_female",
 		"catalog": "res://data/external_atlas_catalog_hra_v12_female.json",
 		"minimum_structures": 200
+	},
+	{
+		"id": "visible_human_female_bones",
+		"catalog": "res://data/external_atlas_catalog_visible_human_female_bones.json",
+		"expected_structures": 143,
+		"expected_models": 1
+	},
+	{
+		"id": "visible_human_female_lower_limb_muscles",
+		"catalog": "res://data/external_atlas_catalog_visible_human_female_lower_limb_muscles.json",
+		"expected_structures": 76,
+		"expected_models": 1
+	},
+	{
+		"id": "visible_human_male_bones",
+		"catalog": "res://data/external_atlas_catalog_visible_human_male_bones.json",
+		"expected_structures": 142,
+		"expected_models": 1
+	},
+	{
+		"id": "hra_v15_female",
+		"catalog": "res://data/external_atlas_catalog_hra_v15_female.json",
+		"expected_structures": 866,
+		"expected_models": 1
 	}
 ]
 
@@ -61,12 +85,32 @@ func _run() -> void:
 			return
 
 		var expected_files: Dictionary = {}
+		var seen_structure_keys: Dictionary = {}
+		# Runtime indexes external GLTF nodes by normalized name across the
+		# whole atlas, so names must be unique across all model files in a pack.
+		var seen_runtime_node_names: Dictionary = {}
 		for entry in structures:
+			var structure_key := str(entry.get("key", "")).strip_edges()
+			var node_name := str(entry.get("node_name", "")).strip_edges()
 			var filename := str(entry.get("mesh_file", "")).replace(".glb", ".godot.glb")
+			if structure_key.is_empty() or node_name.is_empty():
+				push_error("FALLO: estructura sin clave o nombre de nodo 3D en " + pack_id)
+				quit(1)
+				return
+			if seen_structure_keys.has(structure_key):
+				push_error("FALLO: clave anatómica duplicada " + structure_key + " en " + pack_id)
+				quit(1)
+				return
+			seen_structure_keys[structure_key] = true
 			if filename.is_empty() or filename == ".godot.glb":
 				push_error("FALLO: estructura sin archivo GLB en " + pack_id)
 				quit(1)
+			var normalized_node := _normalize_node_name(node_name)
+			if seen_runtime_node_names.has(normalized_node):
+				push_error("FALLO: nombre de nodo GLB duplicado en el atlas: " + node_name + " (" + filename + ")")
+				quit(1)
 				return
+			seen_runtime_node_names[normalized_node] = filename
 			expected_files[filename] = true
 
 		var models_metadata: Array = parsed.get("models", [])
@@ -190,5 +234,5 @@ func _run() -> void:
 		reader.close()
 		print("OK paquete ", pack_id, ": ", expected_files.size(), " GLB; ", validated_meshes, " MeshInstance3D; ", validated_nodes, " nodos de mapeo con geometría; ", structures.size(), " estructuras; licencias incluidas.")
 
-	print("VALIDACIÓN OFFLINE CORRECTA: los cuatro atlas están empaquetados y sus mallas/nodos se reconstruyen sin internet.")
+	print("VALIDACIÓN OFFLINE CORRECTA: todos los atlas están empaquetados y sus mallas/nodos se reconstruyen sin internet.")
 	quit(0)

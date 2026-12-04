@@ -89,7 +89,36 @@ def main() -> None:
 
     external_sources = read_json("data/third_party_anatomy_sources.json")
     source_by_id = {item["id"]: item for item in external_sources["sources"]}
-    assert set(source_by_id) == {"z_anatomy_male", "hubmap_hra_female", "voxel_man_sio"}
+    expected_external_sources = {
+        "z_anatomy_male",
+        "hubmap_hra_female",
+        "voxel_man_sio",
+        "visible_human_male_bones",
+        "visible_human_female_bones",
+        "visible_human_female_lower_limb_muscles",
+        "hra_v15_female",
+    }
+    assert set(source_by_id) == expected_external_sources, (
+        f"El registro de atlas externos no coincide: {sorted(source_by_id)}"
+    )
+    for source_id, expected_sex, expected_count in (
+        ("visible_human_male_bones", "male", 142),
+        ("visible_human_female_bones", "female", 143),
+        ("visible_human_female_lower_limb_muscles", "female", 76),
+    ):
+        item = source_by_id[source_id]
+        assert item["license"] == "CC BY 4.0", f"Licencia inesperada en {source_id}"
+        assert item["sex"] == expected_sex, f"Sexo incorrecto en {source_id}"
+        assert item["structures"] == expected_count, f"Recuento incorrecto en {source_id}"
+        assert item.get("source_repository"), f"Falta la procedencia en {source_id}"
+        assert item.get("attribution"), f"Falta la atribución en {source_id}"
+        assert item.get("limitations"), f"Faltan las limitaciones en {source_id}"
+    hra15 = source_by_id["hra_v15_female"]
+    assert hra15["license"] == "CC BY 4.0"
+    assert hra15["sex"] == "female"
+    assert hra15["structures"] == 866
+    assert "10.48539/HBM352.BTSQ.586" in hra15["source_doi"]
+    assert "22" in hra15["limitations"]
     assert source_by_id["z_anatomy_male"]["license"] == "CC BY-SA 4.0"
     assert len(source_by_id["z_anatomy_male"]["models"]) == 13
     assert source_by_id["hubmap_hra_female"]["license"] == "CC BY 4.0"
@@ -126,6 +155,23 @@ def main() -> None:
     assert len(source_keys) == len(set(source_keys)), "Claves repetidas en catálogo fuente"
     assert len(localized_keys) == len(set(localized_keys)), "Claves repetidas en catálogo ES"
     assert set(source_keys).issubset(set(localized_keys)), "Faltan claves de la fuente en el catálogo español"
+    catalog_keys = set(localized_keys)
+    detail_keys = set(details) - {"_metadata"}
+    orphan_detail_keys = detail_keys - catalog_keys
+    assert not orphan_detail_keys, (
+        "Hay fichas anatómicas sin una estructura correspondiente en el catálogo: "
+        + ", ".join(sorted(orphan_detail_keys))
+    )
+    assert all(str(key).strip() for key in detail_keys), "Hay fichas con claves vacías"
+    assert len(detail_keys) >= 249, (
+        f"Se esperaba conservar al menos 249 fichas anatómicas profundas; hay {len(detail_keys)}"
+    )
+    catalog_by_key = {str(item["key"]): item for item in localized}
+    for detail_key in detail_keys:
+        scoped_sex = str(catalog_by_key[detail_key].get("sex", "both"))
+        assert scoped_sex in {"both", "male", "female"}, (
+            f"Ámbito sexual no válido para la ficha {detail_key}: {scoped_sex}"
+        )
     extras = set(localized_keys) - set(source_keys)
     for item in localized:
         if item["key"] in extras:
@@ -464,13 +510,20 @@ def main() -> None:
             f"Fuente con licencia no aprobada: {key}"
         )
         source_edition = detail.get("source_edition", "")
-        assert (
-            "Douglas College Human Anatomy & Physiology" in source_edition
-            or "Douglas College Human Anatomy and Physiology" in source_edition
-        ), f"Edición de la fuente no verificada: {key}"
-        assert "Download for free at https://pressbooks.bccampus.ca/dcbiol" in detail.get("attribution", ""), (
-            f"Falta atribución digital obligatoria de la fuente: {key}"
-        )
+        if "Douglas College Human Anatomy & Physiology" in source_edition or "Douglas College Human Anatomy and Physiology" in source_edition:
+            assert "Download for free at https://pressbooks.bccampus.ca/dcbiol" in detail.get("attribution", ""), (
+                f"Falta atribución digital obligatoria de Douglas College: {key}"
+            )
+        elif "Journal of Anatomy" in source_edition:
+            assert key == "pelvic_floor", f"Fuente científica adicional no registrada para esta ficha: {key}"
+            assert "10.1111/joa.13968" in source_edition and "PMC10862148" in detail.get("source_url", ""), (
+                f"Referencia bibliográfica no verificada para {key}"
+            )
+            assert "Muro S" in detail.get("attribution", "") and "CC BY 4.0" in detail.get("attribution", ""), (
+                f"Falta atribución CC BY 4.0 de la fuente científica: {key}"
+            )
+        else:
+            raise AssertionError(f"Fuente educativa no autorizada o sin perfil de licencia: {key}")
         assert detail.get("content_origin") == "original_spanish_paraphrase", (
             f"Origen del contenido no declarado: {key}"
         )

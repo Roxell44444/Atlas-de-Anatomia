@@ -1,10 +1,10 @@
 {
   "_metadata": {
-    "schema_version": "1.7",
+    "schema_version": "1.9",
     "language": "es",
-    "status": "expanded_nervous_skeletal_respiratory_digestive_douglas_college_cc_by_4_0_paraphrases",
+    "status": "complete_263_catalog_fiches_pelvic_floor_added",
     "commercial_use_clearance_required": true,
-    "note": "Se incorporan 78 fichas nuevas: 12 nerviosas, 43 esqueléticas, 8 respiratorias y 15 digestivas. Paráfrasis originales en español con atribución CC BY 4.0 de las primeras ediciones abiertas de Douglas College. Una ficha informativa no implica una malla 3D independiente. No se reutilizan ilustraciones ni figuras."
+    "note": "Las 263 entradas del catálogo tienen ficha profunda. La disponibilidad de ficha no implica que exista una malla 3D individual ni que la geometría esté validada en ambos modelos."
   },
   "heart": {
     "id": "heart",
@@ -14224,5 +14224,719 @@
     "content_origin": "original_spanish_paraphrase",
     "review_status": "approved_for_distribution",
     "review_scope": "Paráfrasis original contrastada con la sección 23.6 Accessory Organs in Digestion. Contenido educativo descriptivo; no equivale a validación clínica independiente."
+  },
+  "epidermis": {
+    "id": "epidermis",
+    "names": {
+      "es": "Epidermis",
+      "en": "Epidermis",
+      "la": "Epidermis"
+    },
+    "description": "Capa epitelial superficial de la piel, formada por epitelio plano estratificado queratinizado y sin vasos sanguíneos propios.",
+    "sections": [
+      {
+        "title": "Organización",
+        "items": [
+          "La epidermis se apoya sobre la membrana basal que la separa de la dermis.",
+          "Está formada principalmente por queratinocitos organizados en estratos.",
+          "En la piel gruesa se distinguen los estratos basal, espinoso, granuloso, lúcido y córneo; en la piel fina suele faltar el lúcido."
+        ]
+      },
+      {
+        "title": "Células y renovación",
+        "items": [
+          "Los queratinocitos se originan en el estrato basal y migran hacia la superficie mientras cambian y acumulan queratina.",
+          "Los melanocitos producen melanina y la transfieren a queratinocitos vecinos.",
+          "Las células de Merkel participan en la sensibilidad táctil y las células dendríticas contribuyen a la defensa local."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Constituye una barrera física y reduce la pérdida de agua.",
+          "La queratinización y la descamación continua ayudan a renovar la superficie.",
+          "La melanina contribuye a proteger el material genético frente a radiación ultravioleta."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 5.1 Layers of the Skin",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/5-1-layers-of-the-skin/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "skin",
+      "dermis"
+    ]
+  },
+  "dermis": {
+    "id": "dermis",
+    "names": {
+      "es": "Dermis",
+      "en": "Dermis",
+      "la": "Dermis"
+    },
+    "description": "Capa de tejido conectivo situada bajo la epidermis; aporta resistencia, elasticidad, vascularización y soporte a los anexos cutáneos.",
+    "sections": [
+      {
+        "title": "Capas y composición",
+        "items": [
+          "La capa papilar superficial está formada por tejido conectivo laxo y forma papilas que se interdigitan con la epidermis.",
+          "La capa reticular profunda contiene tejido conectivo denso irregular con abundantes fibras de colágeno y elastina.",
+          "Fibroblastos mantienen la matriz extracelular; también hay células inmunitarias, vasos y terminaciones nerviosas."
+        ]
+      },
+      {
+        "title": "Estructuras alojadas",
+        "items": [
+          "En la dermis se encuentran folículos pilosos, glándulas sebáceas, glándulas sudoríparas, vasos sanguíneos, vasos linfáticos y receptores sensoriales.",
+          "La epidermis carece de vasos propios y recibe nutrientes por difusión desde la vascularización dérmica."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "El colágeno aporta resistencia a la tensión y la elastina permite cierto estiramiento y retroceso.",
+          "La vascularización participa en la nutrición de tejidos superficiales y en la regulación térmica.",
+          "Los receptores y nervios dérmicos permiten detectar estímulos del entorno."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 5.1 Layers of the Skin",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/5-1-layers-of-the-skin/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "skin",
+      "epidermis",
+      "hair_follicle",
+      "sebaceous_glands",
+      "eccrine_sweat_glands"
+    ]
+  },
+  "hair_follicle": {
+    "id": "hair_follicle",
+    "names": {
+      "es": "Folículo piloso",
+      "en": "Hair Follicle",
+      "la": "Folliculus pili"
+    },
+    "description": "Invaginación de la epidermis hacia la dermis que rodea la raíz del pelo y organiza su formación y crecimiento.",
+    "sections": [
+      {
+        "title": "Estructura",
+        "items": [
+          "El folículo forma un conducto epitelial que se extiende desde la superficie cutánea hacia la dermis y, en algunos sitios, la hipodermis.",
+          "La raíz del pelo se aloja en el folículo; en su extremo profundo se encuentra el bulbo con células de la matriz que proliferan.",
+          "La papila dérmica aporta soporte vascular y señales al bulbo piloso."
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "items": [
+          "Las glándulas sebáceas suelen desembocar en el folículo y liberan sebo hacia el conducto piloso.",
+          "El músculo erector del pelo se inserta en el tejido conectivo asociado al folículo.",
+          "La unidad pilosebácea integra pelo, folículo, glándula sebácea y músculo erector."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Protege y contribuye a la sensibilidad y al aislamiento térmico según la región corporal.",
+          "El ciclo folicular alterna fases de crecimiento, regresión y reposo; su duración varía según la región."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 5.1 Layers of the Skin",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/5-1-layers-of-the-skin/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "skin",
+      "dermis",
+      "sebaceous_glands"
+    ]
+  },
+  "nail_unit": {
+    "id": "nail_unit",
+    "names": {
+      "es": "Unidad ungueal",
+      "en": "Nail Unit",
+      "la": "Apparatus unguinalis"
+    },
+    "description": "Conjunto de estructuras epidérmicas especializadas que producen y sostienen la lámina ungueal en los extremos de los dedos.",
+    "sections": [
+      {
+        "title": "Componentes",
+        "items": [
+          "La lámina ungueal es una placa de queratina dura apoyada sobre el lecho ungueal.",
+          "La matriz ungueal, situada en la región proximal, contiene células que proliferan y forman la mayor parte de la lámina.",
+          "Los pliegues ungueales rodean los márgenes; el eponiquio o cutícula protege la región proximal y el hiponiquio sella el borde distal."
+        ]
+      },
+      {
+        "title": "Crecimiento y relaciones",
+        "items": [
+          "La lámina avanza distalmente a medida que las células de la matriz se queratinizan.",
+          "El lecho ungueal proporciona soporte y está unido a la lámina.",
+          "Las uñas son anexos cutáneos; no contienen músculo ni hueso propio."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Protegen las puntas de los dedos y ofrecen una superficie firme para manipular objetos pequeños.",
+          "Contribuyen a la precisión del tacto al proporcionar contrapresión a la yema digital."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 5.1 Layers of the Skin",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/5-1-layers-of-the-skin/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "skin",
+      "epidermis"
+    ]
+  },
+  "sebaceous_glands": {
+    "id": "sebaceous_glands",
+    "names": {
+      "es": "Glándulas sebáceas",
+      "en": "Sebaceous Glands",
+      "la": "Glandulae sebaceae"
+    },
+    "description": "Glándulas exocrinas cutáneas que secretan sebo, una mezcla lipídica que lubrica la piel y el pelo.",
+    "sections": [
+      {
+        "title": "Localización y estructura",
+        "items": [
+          "Se encuentran en la dermis y habitualmente se asocian a folículos pilosos.",
+          "Su porción secretora está formada por células que acumulan lípidos y liberan su contenido por secreción holocrina.",
+          "Son abundantes en cara y cuero cabelludo y están ausentes en palmas y plantas."
+        ]
+      },
+      {
+        "title": "Secreción",
+        "items": [
+          "El sebo llega al conducto folicular y alcanza la superficie junto con el pelo.",
+          "La secreción holocrina implica la desintegración de la célula secretora al liberar su contenido.",
+          "La actividad sebácea está influida por señales hormonales, especialmente andrógenos."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Lubrica y ayuda a reducir la desecación de la superficie cutánea y del pelo.",
+          "Los lípidos superficiales contribuyen a la barrera cutánea; no sustituyen la función de la epidermis."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 5.1 Layers of the Skin",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/5-1-layers-of-the-skin/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "skin",
+      "dermis",
+      "hair_follicle"
+    ]
+  },
+  "eccrine_sweat_glands": {
+    "id": "eccrine_sweat_glands",
+    "names": {
+      "es": "Glándulas sudoríparas ecrinas",
+      "en": "Eccrine Sweat Glands",
+      "la": "Glandulae sudoriferae eccrinae"
+    },
+    "description": "Glándulas tubulares simples enrolladas que producen sudor acuoso y lo conducen directamente a la superficie cutánea.",
+    "sections": [
+      {
+        "title": "Distribución y conductos",
+        "items": [
+          "Se distribuyen por gran parte de la superficie corporal y son especialmente numerosas en palmas, plantas y frente.",
+          "La porción secretora se localiza en dermis profunda o hipodermis; un conducto atraviesa la dermis y la epidermis hasta un poro.",
+          "A diferencia de las apocrinas, no suelen desembocar en un folículo piloso."
+        ]
+      },
+      {
+        "title": "Secreción",
+        "items": [
+          "El sudor ecrino es principalmente agua con electrolitos y pequeñas cantidades de otras sustancias.",
+          "La composición final se modifica durante el paso por el conducto, donde se reabsorben parte de los electrolitos.",
+          "La secreción aumenta con el calor y durante la actividad física."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "La evaporación del sudor en la superficie ayuda a disipar calor y regular la temperatura corporal.",
+          "La sudoración también participa en la excreción de cantidades pequeñas de solutos, aunque no es la vía principal de eliminación de desechos."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 5.1 Layers of the Skin",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/5-1-layers-of-the-skin/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "skin",
+      "dermis"
+    ]
+  },
+  "apocrine_sweat_glands": {
+    "id": "apocrine_sweat_glands",
+    "names": {
+      "es": "Glándulas sudoríparas apocrinas",
+      "en": "Apocrine Sweat Glands",
+      "la": "Glandulae sudoriferae apocrinae"
+    },
+    "description": "Glándulas sudoríparas de distribución regional que suelen desembocar en folículos pilosos y producen una secreción más viscosa que la ecrina.",
+    "sections": [
+      {
+        "title": "Distribución y estructura",
+        "items": [
+          "Se localizan principalmente en axilas, areolas y regiones anogenitales.",
+          "Sus conductos suelen abrirse en folículos pilosos, por encima de la desembocadura de las glándulas sebáceas.",
+          "La porción secretora se sitúa en dermis profunda o hipodermis y presenta una luz relativamente amplia."
+        ]
+      },
+      {
+        "title": "Actividad secretora",
+        "items": [
+          "La secreción contiene agua, sales, lípidos y proteínas; al principio suele ser poco olorosa.",
+          "El olor característico aparece cuando microorganismos de la superficie metabolizan componentes de la secreción.",
+          "Su actividad aumenta desde la pubertad y puede responder a estímulos emocionales."
+        ]
+      },
+      {
+        "title": "Diferencias funcionales",
+        "items": [
+          "No son el mecanismo principal de enfriamiento corporal; esa función corresponde sobre todo a las glándulas ecrinas.",
+          "Su distribución es más limitada y su secreción está relacionada con señales hormonales y autonómicas."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 5.1 Layers of the Skin",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/5-1-layers-of-the-skin/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "skin",
+      "dermis",
+      "hair_follicle"
+    ]
+  },
+  "blood_plasma": {
+    "id": "blood_plasma",
+    "names": {
+      "es": "Plasma sanguíneo",
+      "en": "Blood Plasma",
+      "la": "Plasma sanguinis"
+    },
+    "description": "Fracción líquida extracelular de la sangre en la que circulan las células y fragmentos celulares; está compuesta principalmente por agua y solutos.",
+    "sections": [
+      {
+        "title": "Composición",
+        "items": [
+          "El agua constituye aproximadamente nueve décimas partes del plasma y actúa como medio de transporte.",
+          "Las proteínas principales incluyen albúmina, globulinas y fibrinógeno; también circulan electrolitos, nutrientes, gases, hormonas y productos de desecho.",
+          "El plasma contiene los factores solubles necesarios para la coagulación; el suero es el líquido que queda tras formarse el coágulo y carece de fibrinógeno funcional consumido."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Transporta nutrientes desde el tubo digestivo, hormonas desde glándulas endocrinas y productos de desecho hacia órganos de eliminación.",
+          "La albúmina contribuye a mantener la presión oncótica intravascular y transporta diversas moléculas.",
+          "Las inmunoglobulinas participan en la defensa y el fibrinógeno interviene en la formación del coágulo."
+        ]
+      },
+      {
+        "title": "Equilibrio interno",
+        "items": [
+          "Los electrolitos y sistemas tampón plasmáticos ayudan a mantener el volumen y el pH del medio interno.",
+          "La distribución del calor por la sangre contribuye a la regulación de la temperatura."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 18.1 An Overview of Blood",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/18-1-an-overview-of-blood/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "erythrocytes",
+      "leukocytes",
+      "platelets"
+    ]
+  },
+  "erythrocytes": {
+    "id": "erythrocytes",
+    "names": {
+      "es": "Eritrocitos (glóbulos rojos)",
+      "en": "Erythrocytes",
+      "la": "Erythrocytus"
+    },
+    "description": "Elementos formes más abundantes de la sangre, especializados en transportar oxígeno mediante hemoglobina y colaborar en el transporte de dióxido de carbono.",
+    "sections": [
+      {
+        "title": "Morfología y composición",
+        "items": [
+          "En el adulto, el eritrocito maduro humano tiene forma de disco bicóncavo y carece de núcleo y de la mayoría de los orgánulos.",
+          "Su citoplasma contiene hemoglobina, proteína que se une reversiblemente al oxígeno.",
+          "La forma flexible facilita el paso por capilares estrechos y aumenta la superficie disponible para el intercambio gaseoso."
+        ]
+      },
+      {
+        "title": "Formación y vida",
+        "items": [
+          "Se producen en la médula ósea roja a partir de progenitores hematopoyéticos mediante eritropoyesis.",
+          "La eritropoyetina, producida principalmente por el riñón en respuesta a la disponibilidad de oxígeno, estimula la producción eritroide.",
+          "Su vida circulante media es cercana a 120 días; los macrófagos retiran los eritrocitos envejecidos, sobre todo en bazo e hígado."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "La hemoglobina capta oxígeno en los pulmones y lo libera en los tejidos según las condiciones locales.",
+          "Participan en el transporte de dióxido de carbono y en el amortiguamiento del pH sanguíneo.",
+          "El hematocrito expresa la proporción del volumen sanguíneo ocupada por eritrocitos."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 18.3 Erythrocytes",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/18-3-erythrocytes/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "blood_plasma",
+      "red_bone_marrow",
+      "hematopoietic_tissue"
+    ]
+  },
+  "leukocytes": {
+    "id": "leukocytes",
+    "names": {
+      "es": "Leucocitos (glóbulos blancos)",
+      "en": "Leukocytes",
+      "la": "Leukocyti"
+    },
+    "description": "Células nucleadas de la sangre que participan en la defensa inmunitaria, la inflamación y la vigilancia de tejidos.",
+    "sections": [
+      {
+        "title": "Tipos principales",
+        "items": [
+          "Los granulocitos incluyen neutrófilos, eosinófilos y basófilos; se distinguen por sus gránulos y características nucleares.",
+          "Los agranulocitos incluyen linfocitos y monocitos; los monocitos pueden diferenciarse en macrófagos y células dendríticas en tejidos.",
+          "Los linfocitos B, T y células NK cumplen funciones distintas en la inmunidad adaptativa e innata."
+        ]
+      },
+      {
+        "title": "Circulación y tejidos",
+        "items": [
+          "Los leucocitos circulan por la sangre y pueden atravesar el endotelio para llegar a tejidos.",
+          "La quimiotaxis y las moléculas de adhesión orientan su desplazamiento hacia zonas de infección o lesión.",
+          "Muchos leucocitos ejercen sus funciones principales fuera del torrente sanguíneo, en tejidos y órganos linfoides."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Los neutrófilos y monocitos participan en fagocitosis y respuesta inflamatoria.",
+          "Los linfocitos reconocen antígenos y coordinan respuestas específicas; algunos producen anticuerpos.",
+          "Los eosinófilos participan en respuestas frente a parásitos y alergias; los basófilos liberan mediadores inflamatorios."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 18.4 Leukocytes and Platelets",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/18-4-leukocytes-and-platelets/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "blood_plasma",
+      "platelets",
+      "hematopoietic_tissue"
+    ]
+  },
+  "platelets": {
+    "id": "platelets",
+    "names": {
+      "es": "Plaquetas",
+      "en": "Platelets",
+      "la": "Thrombocyti"
+    },
+    "description": "Fragmentos citoplasmáticos anucleados derivados de megacariocitos que circulan en la sangre y participan en la hemostasia.",
+    "sections": [
+      {
+        "title": "Origen y estructura",
+        "items": [
+          "Se forman en la médula ósea por fragmentación del citoplasma de megacariocitos.",
+          "No son células completas y carecen de núcleo, pero contienen gránulos y receptores de membrana.",
+          "Circulan en reposo y pueden activarse rápidamente cuando se altera el endotelio vascular."
+        ]
+      },
+      {
+        "title": "Hemostasia primaria",
+        "items": [
+          "Se adhieren a componentes expuestos de la pared vascular lesionada mediante proteínas de adhesión.",
+          "La activación produce cambio de forma y liberación de mediadores que reclutan y activan otras plaquetas.",
+          "La agregación plaquetaria forma un tapón inicial que ayuda a limitar la pérdida de sangre."
+        ]
+      },
+      {
+        "title": "Interacción con la coagulación",
+        "items": [
+          "La superficie plaquetaria activada facilita reacciones de la cascada de coagulación.",
+          "La fibrina estabiliza el tapón plaquetario y contribuye a formar un coágulo resistente.",
+          "Las plaquetas también participan en la retracción del coágulo y en la reparación vascular."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 18.4 Leukocytes and Platelets",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/18-4-leukocytes-and-platelets/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "blood_plasma",
+      "erythrocytes",
+      "red_bone_marrow"
+    ]
+  },
+  "red_bone_marrow": {
+    "id": "red_bone_marrow",
+    "names": {
+      "es": "Médula ósea roja",
+      "en": "Red Bone Marrow",
+      "la": "Medulla ossium rubra"
+    },
+    "description": "Tejido hematopoyético muy vascularizado situado en espacios del hueso esponjoso donde se producen las células sanguíneas.",
+    "sections": [
+      {
+        "title": "Localización",
+        "items": [
+          "En el adulto se encuentra principalmente en huesos planos y en regiones proximales de algunos huesos largos.",
+          "Está organizada alrededor de sinusoides vasculares y cordones de células hematopoyéticas.",
+          "Su distribución cambia con la edad: parte de la médula roja se convierte progresivamente en médula amarilla rica en grasa."
+        ]
+      },
+      {
+        "title": "Microambiente",
+        "items": [
+          "Células estromales, vasos, matriz extracelular y señales locales forman un nicho que sostiene a las células madre hematopoyéticas.",
+          "Las células maduras atraviesan el endotelio de los sinusoides para incorporarse a la circulación.",
+          "La médula contiene precursores de eritrocitos, leucocitos y plaquetas en diferentes etapas de maduración."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Mantiene la producción continua de elementos formes mediante hematopoyesis.",
+          "La actividad eritropoyética, leucopoyética y megacariocítica se ajusta a las necesidades fisiológicas del organismo."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 18.2 Production of the Formed Elements",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/18-2-production-of-the-formed-elements/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "erythrocytes",
+      "leukocytes",
+      "platelets",
+      "hematopoietic_tissue"
+    ]
+  },
+  "hematopoietic_tissue": {
+    "id": "hematopoietic_tissue",
+    "names": {
+      "es": "Tejido hematopoyético",
+      "en": "Hematopoietic Tissue",
+      "la": "Textus haematopoieticus"
+    },
+    "description": "Tejido especializado que genera los elementos formes de la sangre a partir de células madre hematopoyéticas y progenitores comprometidos.",
+    "sections": [
+      {
+        "title": "Células de origen",
+        "items": [
+          "Las células madre hematopoyéticas poseen capacidad de autorrenovación y pueden originar múltiples linajes sanguíneos.",
+          "Los progenitores mieloides y linfoides se diferencian en precursores que darán lugar a eritrocitos, leucocitos y megacariocitos.",
+          "La diferenciación ocurre en un microambiente regulado por células estromales y factores de crecimiento."
+        ]
+      },
+      {
+        "title": "Lugares de hematopoyesis",
+        "items": [
+          "Durante la vida fetal la producción sanguínea cambia de localización y pasa por etapas en saco vitelino, hígado, bazo y médula ósea.",
+          "Después del nacimiento, la médula ósea roja constituye el principal sitio de hematopoyesis normal.",
+          "En determinadas enfermedades puede reactivarse hematopoyesis extramedular, especialmente en hígado y bazo."
+        ]
+      },
+      {
+        "title": "Regulación y función",
+        "items": [
+          "La eritropoyetina favorece la línea eritroide; otras citocinas y factores regulan la producción de leucocitos y plaquetas.",
+          "La hematopoyesis mantiene el recambio de células sanguíneas con vidas medias diferentes.",
+          "El proceso permite responder a necesidades de transporte de gases, defensa y hemostasia."
+        ]
+      }
+    ],
+    "source_title": "Douglas College Human Anatomy & Physiology I (1st ed.) — 18.2 Production of the Formed Elements",
+    "source_url": "https://pressbooks.bccampus.ca/dcbiol11031109/chapter/18-2-production-of-the-formed-elements/",
+    "source_edition": "Douglas College Human Anatomy & Physiology I (1st ed.)",
+    "source_publisher": "Douglas College, New Westminster, BC",
+    "source_editor": "Jennifer M. Barker",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Adaptado de Douglas College Human Anatomy & Physiology I (1st ed.), ed. Jennifer M. Barker, Douglas College, bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). Texto en español redactado como paráfrasis original; no se reutilizan imágenes. Download for free at https://pressbooks.bccampus.ca/dcbiol11031109",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis anatómica educativa contrastada con la sección de la primera edición indicada. No equivale a validación clínica independiente.",
+    "related_structures": [
+      "red_bone_marrow",
+      "erythrocytes",
+      "leukocytes",
+      "platelets"
+    ]
+  },
+  "pelvic_floor": {
+    "id": "pelvic_floor",
+    "names": {
+      "es": "Músculos del suelo pélvico",
+      "en": "Pelvic Floor Muscles",
+      "la": "Musculi diaphragmatis pelvis"
+    },
+    "description": "Complejo musculofascial que cierra inferiormente la cavidad pélvica y sostiene las vísceras pélvicas. Su componente muscular profundo forma el diafragma pélvico, integrado principalmente por el elevador del ano y el músculo coccígeo.",
+    "sections": [
+      {
+        "title": "Organización anatómica",
+        "items": [
+          "El diafragma pélvico forma una lámina muscular amplia, con disposición en embudo, que se extiende desde la región del pubis hacia el cóccix y las paredes laterales de la pelvis.",
+          "Sus componentes principales son el elevador del ano y el músculo coccígeo (isquiococcígeo). La fascia endopélvica y otras estructuras de tejido conectivo complementan el soporte, pero no deben confundirse con músculo.",
+          "El elevador del ano se describe clásicamente mediante los componentes puborrectal, pubococcígeo e iliococcígeo. Sus fascículos se continúan y superponen; sus límites no siempre corresponden a músculos completamente separados.",
+          "El periné se encuentra inferior al diafragma pélvico y contiene planos musculares superficiales y profundos. Es una región relacionada, pero no es sinónimo de todo el suelo pélvico."
+        ]
+      },
+      {
+        "title": "Componentes y relaciones",
+        "items": [
+          "El puborrectal forma un lazo alrededor de la unión anorrectal y contribuye a mantener el ángulo anorrectal.",
+          "El pubococcígeo se extiende desde la región púbica hacia el plano medio y las estructuras viscerales pélvicas; algunas descripciones agrupan sus fascículos viscerales bajo el término pubovisceral.",
+          "El iliococcígeo se origina en el arco tendinoso del elevador del ano y la región de la espina isquiática, y se dirige hacia el rafe anococcígeo y el cóccix.",
+          "El coccígeo se sitúa posteriormente al elevador del ano y se relaciona con el ligamento sacroespinoso.",
+          "Los hiatos del suelo pélvico permiten el paso de la uretra y del conducto anal; en la anatomía femenina también pasa la vagina."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "items": [
+          "Sostiene la vejiga, el recto y los órganos genitales internos, contribuyendo al soporte de las vísceras pélvicas.",
+          "Participa en los mecanismos de continencia urinaria y fecal mediante el soporte de los órganos y la regulación de los hiatos pélvicos.",
+          "La actividad coordinada de sus fascículos contribuye a elevar el recto y el periné y a modificar la abertura del hiato elevador.",
+          "Trabaja de forma coordinada con el diafragma respiratorio y la pared abdominal durante cambios de presión intraabdominal, como toser, levantar cargas o evacuar."
+        ]
+      },
+      {
+        "title": "Variación y precisión anatómica",
+        "items": [
+          "La organización del elevador del ano es tridimensional y presenta fascículos superpuestos con orientaciones diferentes; no debe representarse como una placa uniforme y simple.",
+          "Un estudio anatómico tridimensional basado en disecciones de 31 cadáveres femeninos describió fascículos que se fijan al recto y otros que lo rodean por delante y por detrás. Estos hallazgos detallan la arquitectura femenina estudiada y no deben extrapolarse como una descripción cuantitativa universal de todos los individuos.",
+          "La terminología y la delimitación de subdivisiones del elevador del ano varían entre autores. En una representación 3D deben mostrarse las convenciones anatómicas utilizadas y evitar separar artificialmente fascículos que son continuos."
+        ]
+      }
+    ],
+    "source_title": "Twisted orientation of the muscle bundles in the levator ani functional parts in women: Implications for pelvic floor support mechanism",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10862148/",
+    "source_edition": "Journal of Anatomy, 244(3), 486–496 (2024; published online 2023). DOI: 10.1111/joa.13968",
+    "source_publisher": "Wiley / Anatomical Society",
+    "source_editor": "Satoru Muro, Shoko Moue, Keiichi Akita",
+    "source_license": "CC BY 4.0",
+    "license": "CC BY 4.0",
+    "attribution": "Muro S, Moue S, Akita K. Twisted orientation of the muscle bundles in the levator ani functional parts in women: Implications for pelvic floor support mechanism. Journal of Anatomy. 2024;244(3):486–496. doi:10.1111/joa.13968. © 2023 The Authors. Adaptación educativa en español bajo licencia Creative Commons Attribution 4.0 International (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/",
+    "content_origin": "original_spanish_paraphrase",
+    "review_status": "approved_for_distribution",
+    "review_scope": "Paráfrasis educativa basada en un estudio anatómico tridimensional de disección de especímenes femeninos. El artículo describe anatomía femenina; no aporta por sí solo una base para extrapolar medidas o variaciones a todos los sexos."
   }
 }
