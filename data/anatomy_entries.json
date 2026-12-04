@@ -14236,7 +14236,11 @@
     "sections": [
       {
         "title": "Organización",
-        "items": "La epidermis se apoya sobre la membrana basal que la separa de la dermis."
+        "items": [
+          "La epidermis se apoya sobre la membrana basal que la separa de la dermis.",
+          "Está formada principalmente por queratinocitos organizados en estratos.",
+          "En la piel gruesa se distinguen los estratos basal, espinoso, granuloso, lúcido y córneo; en la piel fina suele faltar el lúcido."
+        ]
       },
       {
         "title": "Células y renovación",
