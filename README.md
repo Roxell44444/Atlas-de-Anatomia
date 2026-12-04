@@ -13,7 +13,7 @@ Atlas anatómico educativo e interactivo, Android primero, desarrollado con Godo
 - Filtros por sistema y controles de visibilidad de piel, esqueleto, músculos, órganos, vasos y nervios.
 - Índice local con 263 entradas: 147 entradas originales de Open Anatomy 3D y 116 entradas informativas adicionales sin malla 3D, con nombres en español e inglés, claves estables y cobertura organizada en 13 categorías de sistemas.
 - Panel de ficha y guardado local de modo/selección.
-- 262 fichas anatómicas profundas en español: 249 fichas previas más 13 nuevas sobre epidermis, dermis, folículos pilosos, uñas, glándulas sebáceas y sudoríparas, plasma, eritrocitos, leucocitos, plaquetas, médula ósea roja y tejido hematopoyético. Cada ficha conserva fuente, edición, licencia CC BY 4.0 y atribución específica. De las 116 entradas informativas sin malla 3D independiente, las 116 ya tienen ficha educativa profunda; queda pendiente una ficha de una entrada del catálogo base.
+- 263 fichas anatómicas profundas en español: las 262 fichas anteriores más la ficha del suelo pélvico, con distinción explícita entre anatomía general y hallazgos tridimensionales descritos en especímenes femeninos. Cada ficha conserva fuente, edición, licencia CC BY 4.0 y atribución específica. De las 116 entradas informativas sin malla 3D independiente, las 116 ya tienen ficha educativa profunda; no quedan entradas del catálogo sin ficha profunda.
 - Tutor anatómico local que busca en los índices y consulta las fichas profundas guardadas en el dispositivo. No necesita internet para ese contenido. La generación de respuestas con Gemini sigue siendo una función online opcional.
 - Dedicatoria en Información: “para amorcito de parte de motito que te ama mucho”.
 
@@ -110,7 +110,7 @@ VOXEL-MAN sigue pendiente: sus 232 objetos proceden de un volumen Visible Human 
 - Los catálogos externos usan TA2 solo cuando hay una equivalencia exacta; si no existe, muestran el término latino o inglés de origen y marcan la traducción española como pendiente.
 - La construcción UBERON genera un índice offline de definiciones originales en inglés, identificadores y relaciones jerárquicas, con licencia CC BY 3.0. Estas relaciones ontológicas no se presentan como inserciones, irrigación o inervación.
 - La ficha externa muestra la fuente, nombre del nodo, identificador ontológico y datos del mapeo oficial cuando están disponibles.
-- El catálogo local mantiene 263 entradas y 262 fichas anatómicas profundas con fuente y atribución. Solo queda pendiente una ficha: músculos del suelo pélvico, que requiere una fuente detallada compatible con la licencia del proyecto. Las 116 entradas informativas añadidas ya tienen ficha, pero no por ello adquieren geometría 3D. La nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
+- El catálogo local mantiene 263 entradas y 263 fichas anatómicas profundas con fuente y atribución. Solo queda pendiente una ficha: músculos del suelo pélvico, que requiere una fuente detallada compatible con la licencia del proyecto. Las 116 entradas informativas añadidas ya tienen ficha, pero no por ello adquieren geometría 3D. La nomenclatura, el índice ontológico y una malla 3D no equivalen por sí solos a una ficha anatómica completa.
 
 ### Distribución sin conexión
 
